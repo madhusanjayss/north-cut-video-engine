@@ -1,0 +1,1811 @@
+[
+  {
+    "id": "expression.neutral",
+    "name": "neutral",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.happy",
+    "name": "happy",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      0,
+      0.87,
+      14,
+      0,
+      -3,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.excited",
+    "name": "excited",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -6,
+      1,
+      1.15,
+      15,
+      12,
+      3,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.extremely_happy",
+    "name": "extremely happy",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -6,
+      0,
+      0.14,
+      19,
+      14,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.proud",
+    "name": "proud",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      -2,
+      0.67,
+      10,
+      0,
+      8,
+      3,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.confident",
+    "name": "confident",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      0,
+      2,
+      0.76,
+      11,
+      0,
+      11,
+      5,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.relieved",
+    "name": "relieved",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      2,
+      0,
+      0.22,
+      9,
+      3,
+      -6,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.amused",
+    "name": "amused",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      4,
+      0.67,
+      13,
+      0,
+      3,
+      4,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.laughing",
+    "name": "laughing",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -5,
+      0,
+      0,
+      18,
+      16,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.hopeful",
+    "name": "hopeful",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -4,
+      0,
+      1.07,
+      7,
+      0,
+      -10,
+      0,
+      0,
+      0,
+      1.3
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.grateful",
+    "name": "grateful",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      0,
+      0.6,
+      10,
+      0,
+      -13,
+      0,
+      0.45,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.curious",
+    "name": "curious",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      6,
+      1.04,
+      5,
+      0,
+      6,
+      3,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.inspired",
+    "name": "inspired",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -7,
+      1,
+      1.12,
+      10,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      1.3
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.playful",
+    "name": "playful",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      -6,
+      0.84,
+      14,
+      0,
+      7,
+      6,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.satisfied",
+    "name": "satisfied",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      0,
+      0.34,
+      11,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.sad",
+    "name": "sad",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      0,
+      0,
+      0.82,
+      -12,
+      0,
+      18,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.extremely_sad",
+    "name": "extremely sad",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      2,
+      0,
+      0.55,
+      -18,
+      5,
+      24,
+      0,
+      0.6,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.crying",
+    "name": "crying",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      0,
+      0.09,
+      -14,
+      13,
+      22,
+      0,
+      1,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.angry",
+    "name": "angry",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      5,
+      0,
+      0.72,
+      -11,
+      0,
+      -24,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.furious",
+    "name": "furious",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      6,
+      0,
+      0.85,
+      -16,
+      12,
+      -32,
+      0,
+      0,
+      0,
+      0.7
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.frustrated",
+    "name": "frustrated",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      2,
+      0.52,
+      -9,
+      5,
+      -19,
+      4,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.annoyed",
+    "name": "annoyed",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      -2,
+      0.56,
+      -7,
+      0,
+      -13,
+      4,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.disappointed",
+    "name": "disappointed",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      0,
+      0.53,
+      -9,
+      0,
+      9,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.embarrassed",
+    "name": "embarrassed",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      0,
+      4,
+      0.71,
+      -3,
+      0,
+      10,
+      -5,
+      0,
+      0.5,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.guilty",
+    "name": "guilty",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      2,
+      3,
+      0.54,
+      -6,
+      0,
+      15,
+      5,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.jealous",
+    "name": "jealous",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      -4,
+      0.61,
+      -5,
+      0,
+      -18,
+      -5,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.lonely",
+    "name": "lonely",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      3,
+      0.79,
+      -8,
+      0,
+      14,
+      -2,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.exhausted",
+    "name": "exhausted",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      5,
+      0,
+      0.34,
+      -6,
+      7,
+      4,
+      0,
+      0,
+      0.6,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.disgusted",
+    "name": "disgusted",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      -5,
+      0.48,
+      -14,
+      4,
+      -14,
+      6,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.hopeless",
+    "name": "hopeless",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      0,
+      0.3,
+      -14,
+      0,
+      16,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.scared",
+    "name": "scared",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -5,
+      0,
+      1.14,
+      -11,
+      7,
+      16,
+      0,
+      0,
+      0,
+      0.72
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.terrified",
+    "name": "terrified",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -7,
+      0,
+      1.22,
+      -15,
+      14,
+      15,
+      0,
+      0,
+      0.7,
+      0.55
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.nervous",
+    "name": "nervous",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      4,
+      0.98,
+      -5,
+      0,
+      11,
+      3,
+      0,
+      0.8,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.anxious",
+    "name": "anxious",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -3,
+      2,
+      1.07,
+      -8,
+      4,
+      14,
+      0,
+      0,
+      0.6,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.suspicious",
+    "name": "suspicious",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      -4,
+      0.49,
+      -2,
+      0,
+      -10,
+      5,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.worried",
+    "name": "worried",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      1,
+      0.94,
+      -10,
+      0,
+      16,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.shocked",
+    "name": "shocked",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -8,
+      0,
+      1.2,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0.53
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.panicked",
+    "name": "panicked",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -7,
+      4,
+      1.16,
+      -13,
+      12,
+      12,
+      -3,
+      0,
+      1,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.horrified",
+    "name": "horrified",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -6,
+      1,
+      1.13,
+      -18,
+      15,
+      21,
+      0,
+      0.28,
+      0,
+      0.65
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.alert",
+    "name": "alert",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -4,
+      0,
+      1.13,
+      0,
+      0,
+      -7,
+      0,
+      0,
+      0,
+      0.8
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.uncomfortable",
+    "name": "uncomfortable",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      -3,
+      0.76,
+      -6,
+      0,
+      8,
+      -5,
+      0,
+      0.4,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.frozen_in_fear",
+    "name": "frozen in fear",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -6,
+      0,
+      1.24,
+      -2,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0.48
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.thinking",
+    "name": "thinking",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      -5,
+      0.74,
+      -1,
+      0,
+      5,
+      6,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.confused",
+    "name": "confused",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      6,
+      0.92,
+      -6,
+      4,
+      5,
+      -4,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.questioning",
+    "name": "questioning",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -4,
+      -6,
+      1,
+      2,
+      5,
+      -4,
+      4,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.focused",
+    "name": "focused",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      0,
+      0.71,
+      0,
+      0,
+      -10,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.concentrating",
+    "name": "concentrating",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      0,
+      0.57,
+      -2,
+      0,
+      -14,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.determined",
+    "name": "determined",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      0,
+      0.89,
+      1,
+      0,
+      -21,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.serious",
+    "name": "serious",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      0,
+      0.87,
+      -2,
+      0,
+      -6,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.doubtful",
+    "name": "doubtful",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      5,
+      0.62,
+      -4,
+      0,
+      3,
+      -5,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.surprised",
+    "name": "surprised",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -6,
+      0,
+      1.13,
+      3,
+      8,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.realization",
+    "name": "realization",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -7,
+      -2,
+      1.12,
+      6,
+      5,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.listening",
+    "name": "listening",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      2,
+      1,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.explaining",
+    "name": "explaining",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      -3,
+      0.95,
+      8,
+      6,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.sarcastic",
+    "name": "sarcastic",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      2,
+      -6,
+      0.52,
+      8,
+      0,
+      5,
+      7,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.bored",
+    "name": "bored",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      0,
+      0.37,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.unimpressed",
+    "name": "unimpressed",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      2,
+      0.44,
+      0,
+      0,
+      -4,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.sleeping",
+    "name": "sleeping",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      3,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.sleepy",
+    "name": "sleepy",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      1,
+      0.24,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.dizzy",
+    "name": "dizzy",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -1,
+      -5,
+      0.68,
+      -3,
+      7,
+      7,
+      4,
+      0,
+      0,
+      0.5
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.tired",
+    "name": "tired",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      4,
+      0,
+      0.42,
+      -5,
+      0,
+      6,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.out_of_breath",
+    "name": "out of breath",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      2,
+      0,
+      0.62,
+      -3,
+      10,
+      8,
+      0,
+      0,
+      0.8,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.shivering",
+    "name": "shivering",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      2,
+      0.8,
+      -9,
+      3,
+      14,
+      0,
+      0,
+      0.35,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.sweating",
+    "name": "sweating",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      1,
+      1,
+      0.88,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.sneezing",
+    "name": "sneezing",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      5,
+      0,
+      0,
+      -9,
+      9,
+      -18,
+      -3,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.yawning",
+    "name": "yawning",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      -2,
+      0,
+      0.08,
+      0,
+      15,
+      7,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "expression.straining",
+    "name": "straining",
+    "type": "expression",
+    "tags": [
+      "facial",
+      "emotion"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "channels": [
+      6,
+      0,
+      0.23,
+      -12,
+      0,
+      -26,
+      0,
+      0,
+      0.8,
+      1
+    ],
+    "rig": "human.v1"
+  }
+]

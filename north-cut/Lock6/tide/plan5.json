@@ -1,0 +1,4339 @@
+{
+  "source": "R4_Film.mp4",
+  "fps": 30,
+  "range_rule": "Inclusive start, exclusive end. Each review interval is a sample window, not necessarily an edit.",
+  "beats": [
+    {
+      "id": "NC000",
+      "frames": [
+        0,
+        157
+      ],
+      "time": "00:00.00",
+      "priority": "Full pass",
+      "voice": "At three in the morning, somebody rings the bell at the bottom of your stairs.",
+      "asset_work": "Stair section, submerged landing, rail brackets",
+      "animation_work": "Replace the long flat exterior hold with a submerged detail, a ripple up the rail and the illuminated cabin high above.",
+      "intervals": [
+        {
+          "id": "NC000-1",
+          "frames": [
+            0,
+            80
+          ],
+          "sample": "00:01.33"
+        },
+        {
+          "id": "NC000-2",
+          "frames": [
+            80,
+            157
+          ],
+          "sample": "00:03.95"
+        }
+      ]
+    },
+    {
+      "id": "NC001",
+      "frames": [
+        157,
+        361
+      ],
+      "time": "00:05.23",
+      "priority": "Full pass",
+      "voice": "You sleep in a glass box above the harbor. The bottom of your stairs is under sixteen feet of water.",
+      "asset_work": "Glass corner, bunk or reclining chair, depth bracket",
+      "animation_work": "Cut through the booth wall. Show the sleeper relative to the bottom step. Pin 16 FT to the waterline and its endpoint.",
+      "intervals": [
+        {
+          "id": "NC001-1",
+          "frames": [
+            157,
+            259
+          ],
+          "sample": "00:06.93"
+        },
+        {
+          "id": "NC001-2",
+          "frames": [
+            259,
+            361
+          ],
+          "sample": "00:10.33"
+        }
+      ]
+    },
+    {
+      "id": "NC002",
+      "frames": [
+        361,
+        548
+      ],
+      "time": "00:12.03",
+      "priority": "Full pass",
+      "voice": "You sit up. Two more rings. A pause. Then three.",
+      "asset_work": "Seated listening pose, chair back, expression keys",
+      "animation_work": "The standing ear gesture misses waking. Push off the armrest, sit upright, track each ring with eyes and hold the pause.",
+      "intervals": [
+        {
+          "id": "NC002-1",
+          "frames": [
+            361,
+            459
+          ],
+          "sample": "00:13.67"
+        },
+        {
+          "id": "NC002-2",
+          "frames": [
+            459,
+            548
+          ],
+          "sample": "00:16.78"
+        }
+      ]
+    },
+    {
+      "id": "NC003",
+      "frames": [
+        548,
+        695
+      ],
+      "time": "00:18.27",
+      "priority": "First",
+      "voice": "Out in the dark, a thousand dead people are standing on the old ferry pier.",
+      "asset_work": "Long pier, pilings, depth crowd layers",
+      "animation_work": "The small diagonal formation cannot suggest a thousand. Lead into receding banks of silhouettes with foreground occlusion.",
+      "intervals": [
+        {
+          "id": "NC003-1",
+          "frames": [
+            548,
+            660
+          ],
+          "sample": "00:20.13"
+        },
+        {
+          "id": "NC003-2",
+          "frames": [
+            660,
+            695
+          ],
+          "sample": "00:22.58"
+        }
+      ]
+    },
+    {
+      "id": "NC004",
+      "frames": [
+        695,
+        809
+      ],
+      "time": "00:23.17",
+      "priority": "First",
+      "voice": "Every single one of them turns toward you.",
+      "asset_work": "Turning heads and torsos, planted shoes",
+      "animation_work": "Replace tilting a profile with front-to-three-quarter-to-cabin turns. Trigger near to far, keep most feet still.",
+      "intervals": [
+        {
+          "id": "NC004-1",
+          "frames": [
+            695,
+            780
+          ],
+          "sample": "00:24.58"
+        },
+        {
+          "id": "NC004-2",
+          "frames": [
+            780,
+            809
+          ],
+          "sample": "00:26.48"
+        }
+      ]
+    },
+    {
+      "id": "NC005",
+      "frames": [
+        809,
+        987
+      ],
+      "time": "00:26.97",
+      "priority": "Full pass",
+      "voice": "You reach for the switch that kills the bell. Your fingers are an inch away when you remember something.",
+      "asset_work": "Glove side view, housing, cable outlet",
+      "animation_work": "Keep the improved stop short. Give the wrist a bend, halt with daylight visible, then withdraw slightly.",
+      "intervals": [
+        {
+          "id": "NC005-1",
+          "frames": [
+            809,
+            900
+          ],
+          "sample": "00:28.48"
+        },
+        {
+          "id": "NC005-2",
+          "frames": [
+            900,
+            987
+          ],
+          "sample": "00:31.45"
+        }
+      ]
+    },
+    {
+      "id": "NC006",
+      "frames": [
+        987,
+        1081
+      ],
+      "time": "00:32.90",
+      "priority": "Full pass",
+      "voice": "You cut that wire yesterday.",
+      "asset_work": "Removable cover, stripped copper and screws",
+      "animation_work": "Match the switch position to the wire cavity. Show separated strands and damage in the same housing.",
+      "intervals": [
+        {
+          "id": "NC006-1",
+          "frames": [
+            987,
+            990
+          ],
+          "sample": "00:32.95"
+        },
+        {
+          "id": "NC006-2",
+          "frames": [
+            990,
+            1081
+          ],
+          "sample": "00:34.52"
+        }
+      ]
+    },
+    {
+      "id": "NC007",
+      "frames": [
+        1081,
+        1259
+      ],
+      "time": "00:36.03",
+      "priority": "Full pass",
+      "voice": "Day one. Sixty days before the bell rings, you take the worst job in the city.",
+      "asset_work": "Day-one intact panel, work bag, doorway",
+      "animation_work": "Use a matching switch with its wire intact. Let the keeper arrive, unlock and enter instead of idling in the standard wide.",
+      "intervals": [
+        {
+          "id": "NC007-1",
+          "frames": [
+            1081,
+            1169
+          ],
+          "sample": "00:37.50"
+        },
+        {
+          "id": "NC007-2",
+          "frames": [
+            1169,
+            1259
+          ],
+          "sample": "00:40.47"
+        }
+      ]
+    },
+    {
+      "id": "NC008",
+      "frames": [
+        1259,
+        1413
+      ],
+      "time": "00:41.97",
+      "priority": "Full pass",
+      "voice": "You're the night operator at the North Cut. A shipping lock between the river and the sea.",
+      "asset_work": "Oblique lock, booth supports and steel catwalk",
+      "animation_work": "Reveal the night shift in the actual work space. Track from the keeper through the window to the gate leaves.",
+      "intervals": [
+        {
+          "id": "NC008-1",
+          "frames": [
+            1259,
+            1330
+          ],
+          "sample": "00:43.15"
+        },
+        {
+          "id": "NC008-2",
+          "frames": [
+            1330,
+            1413
+          ],
+          "sample": "00:45.72"
+        }
+      ]
+    },
+    {
+      "id": "NC009",
+      "frames": [
+        1413,
+        1632
+      ],
+      "time": "00:47.10",
+      "priority": "Full pass",
+      "voice": "On your left, a city of four million people. On your right, open water. In the middle, you.",
+      "asset_work": "Projected harbor plan and city light field",
+      "animation_work": "Keep the city-left convention. Match the map to visible landmarks and let the projected path end at the booth.",
+      "intervals": [
+        {
+          "id": "NC009-1",
+          "frames": [
+            1413,
+            1516
+          ],
+          "sample": "00:48.82"
+        },
+        {
+          "id": "NC009-2",
+          "frames": [
+            1516,
+            1632
+          ],
+          "sample": "00:52.47"
+        }
+      ]
+    },
+    {
+      "id": "NC010",
+      "frames": [
+        1632,
+        1867
+      ],
+      "time": "00:54.40",
+      "priority": "Full pass",
+      "voice": "Two steel gates. A concrete chamber long enough to park a football field inside. And a little blue cabin up on legs.",
+      "asset_work": "Paired gates, long chamber, scale person",
+      "animation_work": "Do a high tracking reveal down the chamber. Two adjacent wheels alone do not communicate length.",
+      "intervals": [
+        {
+          "id": "NC010-1",
+          "frames": [
+            1632,
+            1752
+          ],
+          "sample": "00:56.40"
+        },
+        {
+          "id": "NC010-2",
+          "frames": [
+            1752,
+            1867
+          ],
+          "sample": "01:00.32"
+        }
+      ]
+    },
+    {
+      "id": "NC011",
+      "frames": [
+        1867,
+        2074
+      ],
+      "time": "01:02.23",
+      "priority": "First",
+      "voice": "The chair squeaks. The kettle leaks. The radio only works if you lean a screwdriver against the back of it.",
+      "asset_work": "Chair spring, kettle, drip, screwdriver slot",
+      "animation_work": "Use three short contact inserts. Compress the chair, drop water from the spout and restore the radio as the tool seats.",
+      "intervals": [
+        {
+          "id": "NC011-1",
+          "frames": [
+            1867,
+            1968
+          ],
+          "sample": "01:03.92"
+        },
+        {
+          "id": "NC011-2",
+          "frames": [
+            1968,
+            2074
+          ],
+          "sample": "01:07.37"
+        }
+      ]
+    },
+    {
+      "id": "NC012",
+      "frames": [
+        2074,
+        2220
+      ],
+      "time": "01:09.13",
+      "priority": "Full pass",
+      "voice": "You're twenty minutes into your shift when the last ferry comes in sideways.",
+      "asset_work": "Full ferry hull and superstructure, foam",
+      "animation_work": "Avoid chopping the roof. Swing broadside off the approach line with a wake showing momentum.",
+      "intervals": [
+        {
+          "id": "NC012-1",
+          "frames": [
+            2074,
+            2150
+          ],
+          "sample": "01:10.40"
+        },
+        {
+          "id": "NC012-2",
+          "frames": [
+            2150,
+            2220
+          ],
+          "sample": "01:12.83"
+        }
+      ]
+    },
+    {
+      "id": "NC013",
+      "frames": [
+        2220,
+        2440
+      ],
+      "time": "01:14.00",
+      "priority": "Full pass",
+      "voice": "The captain misses the landing by fifty yards. He hits a row of wooden pilings and the passenger doors spring open.",
+      "asset_work": "Opening doors, flexible piles, cabin passengers",
+      "animation_work": "Tilt the ferry around the collision point. Show impact, bent post, latch release and people in the opening.",
+      "intervals": [
+        {
+          "id": "NC013-1",
+          "frames": [
+            2220,
+            2329
+          ],
+          "sample": "01:15.82"
+        },
+        {
+          "id": "NC013-2",
+          "frames": [
+            2329,
+            2440
+          ],
+          "sample": "01:19.48"
+        }
+      ]
+    },
+    {
+      "id": "NC014",
+      "frames": [
+        2440,
+        2680
+      ],
+      "time": "01:21.33",
+      "priority": "Full pass",
+      "voice": "People pour out. A few of them run. Most of them walk. The ones walking catch the ones who fall.",
+      "asset_work": "Two living runner rigs, staggered walkers, obstruction",
+      "animation_work": "Break the stock zombie march. Give the runners a different velocity and show where the stream divides.",
+      "intervals": [
+        {
+          "id": "NC014-1",
+          "frames": [
+            2440,
+            2548
+          ],
+          "sample": "01:23.13"
+        },
+        {
+          "id": "NC014-2",
+          "frames": [
+            2548,
+            2680
+          ],
+          "sample": "01:27.13"
+        }
+      ]
+    },
+    {
+      "id": "NC015",
+      "frames": [
+        2680,
+        2857
+      ],
+      "time": "01:29.33",
+      "priority": "First",
+      "voice": "A woman in an orange coat sprints along the wall. She's carrying a red metal toolbox.",
+      "asset_work": "Two-hand carry rig, handle hinge, weighted run",
+      "animation_work": "The red box stays level at the waist while the arms swing. Anchor both palms, pitch the torso and let the load lag.",
+      "intervals": [
+        {
+          "id": "NC015-1",
+          "frames": [
+            2680,
+            2760
+          ],
+          "sample": "01:30.67"
+        },
+        {
+          "id": "NC015-2",
+          "frames": [
+            2760,
+            2857
+          ],
+          "sample": "01:33.62"
+        }
+      ]
+    },
+    {
+      "id": "NC016",
+      "frames": [
+        2857,
+        3070
+      ],
+      "time": "01:35.23",
+      "priority": "Full pass",
+      "voice": "Behind her, the pier is filling up. Ahead of her, there's a six foot gap where the walkway folds back.",
+      "asset_work": "Folded span, hinge, exposed void, bumper",
+      "animation_work": "Show a single profile containing the same ledges used in NC021, Nell and the nearest pursuer. Retire the gate-wheel stand-in.",
+      "intervals": [
+        {
+          "id": "NC016-1",
+          "frames": [
+            2857,
+            2962
+          ],
+          "sample": "01:36.98"
+        },
+        {
+          "id": "NC016-2",
+          "frames": [
+            2962,
+            3070
+          ],
+          "sample": "01:40.53"
+        }
+      ]
+    },
+    {
+      "id": "NC017",
+      "frames": [
+        3070,
+        3245
+      ],
+      "time": "01:42.33",
+      "priority": "Full pass",
+      "voice": "You can lower it from the cabin. Takes four seconds to go down. Twelve to come back up.",
+      "asset_work": "Pivoting control lever, timed hinge overlay",
+      "animation_work": "Trace control to moving span. Use the four and twelve second marks in the hinge view.",
+      "intervals": [
+        {
+          "id": "NC017-1",
+          "frames": [
+            3070,
+            3159
+          ],
+          "sample": "01:43.82"
+        },
+        {
+          "id": "NC017-2",
+          "frames": [
+            3159,
+            3245
+          ],
+          "sample": "01:46.73"
+        }
+      ]
+    },
+    {
+      "id": "NC018",
+      "frames": [
+        3245,
+        3411
+      ],
+      "time": "01:48.17",
+      "priority": "Full pass",
+      "voice": "You count the distance between her and the first dead man. You've got maybe eight.",
+      "asset_work": "Over-shoulder distance view, pursuer continuity",
+      "animation_work": "Let the keeper measure the closing gap from the window. Hold the lead pursuer’s clothing and screen direction.",
+      "intervals": [
+        {
+          "id": "NC018-1",
+          "frames": [
+            3245,
+            3319
+          ],
+          "sample": "01:49.40"
+        },
+        {
+          "id": "NC018-2",
+          "frames": [
+            3319,
+            3411
+          ],
+          "sample": "01:52.17"
+        }
+      ]
+    },
+    {
+      "id": "NC019",
+      "frames": [
+        3411,
+        3617
+      ],
+      "time": "01:53.70",
+      "priority": "First",
+      "voice": "She sees you through the glass. She shakes her head. Then she throws you the box.",
+      "asset_work": "Throw poses, tracked handle, window reverse",
+      "animation_work": "Keep the box clear of Nell’s head. Show the look, refusal, wind-up and release, then match the box trajectory across the cut.",
+      "intervals": [
+        {
+          "id": "NC019-1",
+          "frames": [
+            3411,
+            3495
+          ],
+          "sample": "01:55.10"
+        },
+        {
+          "id": "NC019-2",
+          "frames": [
+            3495,
+            3617
+          ],
+          "sample": "01:58.53"
+        }
+      ]
+    },
+    {
+      "id": "NC020",
+      "frames": [
+        3617,
+        3944
+      ],
+      "time": "02:00.57",
+      "priority": "Full pass",
+      "voice": "The box lands hard enough to pop both latches. A sandwich, a coil of cable, and about forty little brass keys scatter across your deck.",
+      "asset_work": "Open box, two latches, cable coil, loose key sprites",
+      "animation_work": "The closed box and arranged items skip the impact. Open on contact, stagger the spill and isolate the square key.",
+      "intervals": [
+        {
+          "id": "NC020-1",
+          "frames": [
+            3617,
+            3784
+          ],
+          "sample": "02:03.35"
+        },
+        {
+          "id": "NC020-2",
+          "frames": [
+            3784,
+            3944
+          ],
+          "sample": "02:08.80"
+        }
+      ]
+    },
+    {
+      "id": "NC021",
+      "frames": [
+        3944,
+        4144
+      ],
+      "time": "02:11.47",
+      "priority": "First",
+      "voice": "The woman takes two steps back. She runs. She jumps. Her hands hit the edge and slide right off.",
+      "asset_work": "Asymmetric leap, ledge hands, hanging torso",
+      "animation_work": "Retain the crossing. Replace the long straight arms with a clear launch, bent trailing legs, shoulder catch and fingers wrapping before slip.",
+      "intervals": [
+        {
+          "id": "NC021-1",
+          "frames": [
+            3944,
+            4042
+          ],
+          "sample": "02:13.10"
+        },
+        {
+          "id": "NC021-2",
+          "frames": [
+            4042,
+            4079
+          ],
+          "sample": "02:15.35"
+        },
+        {
+          "id": "NC021-3",
+          "frames": [
+            4079,
+            4101
+          ],
+          "sample": "02:16.33"
+        },
+        {
+          "id": "NC021-4",
+          "frames": [
+            4101,
+            4120
+          ],
+          "sample": "02:17.02"
+        },
+        {
+          "id": "NC021-5",
+          "frames": [
+            4120,
+            4144
+          ],
+          "sample": "02:17.73"
+        }
+      ]
+    },
+    {
+      "id": "NC022",
+      "frames": [
+        4144,
+        4303
+      ],
+      "time": "02:18.13",
+      "priority": "First",
+      "voice": "You hear the splash. Then you see her hanging from the rubber bumper underneath the walkway.",
+      "asset_work": "Deformable fender, wet version of Nell, forearm masks",
+      "animation_work": "Release the ledge before catching the bumper. Show body drop, water displacement and a different grip under the deck.",
+      "intervals": [
+        {
+          "id": "NC022-1",
+          "frames": [
+            4144,
+            4155
+          ],
+          "sample": "02:18.32"
+        },
+        {
+          "id": "NC022-2",
+          "frames": [
+            4155,
+            4200
+          ],
+          "sample": "02:19.25"
+        },
+        {
+          "id": "NC022-3",
+          "frames": [
+            4200,
+            4303
+          ],
+          "sample": "02:21.72"
+        }
+      ]
+    },
+    {
+      "id": "NC023",
+      "frames": [
+        4303,
+        4503
+      ],
+      "time": "02:23.43",
+      "priority": "Full pass",
+      "voice": "The first dead man follows her over. So does the second. Neither one reaches for anything on the way down.",
+      "asset_work": "Two individual pursuer falls and splash layers",
+      "animation_work": "Keep two separate plunges. Give the second a misstep and let Nell remain visible in the correct location.",
+      "intervals": [
+        {
+          "id": "NC023-1",
+          "frames": [
+            4303,
+            4380
+          ],
+          "sample": "02:24.72"
+        },
+        {
+          "id": "NC023-2",
+          "frames": [
+            4380,
+            4470
+          ],
+          "sample": "02:27.50"
+        },
+        {
+          "id": "NC023-3",
+          "frames": [
+            4470,
+            4503
+          ],
+          "sample": "02:29.55"
+        }
+      ]
+    },
+    {
+      "id": "NC024",
+      "frames": [
+        4503,
+        4761
+      ],
+      "time": "02:30.10",
+      "priority": "First",
+      "voice": "She waits until the pier clears. Then she climbs up the service ladder, takes the sandwich out of your hand, and asks if you've got mustard.",
+      "asset_work": "Rear coat drawing, rung anchors, handoff rig",
+      "animation_work": "Time the climb earlier. Finish the top-out before the sandwich line. Let the near hand leave the ladder only when supported.",
+      "intervals": [
+        {
+          "id": "NC024-1",
+          "frames": [
+            4503,
+            4620
+          ],
+          "sample": "02:32.05"
+        },
+        {
+          "id": "NC024-2",
+          "frames": [
+            4620,
+            4680
+          ],
+          "sample": "02:35.00"
+        },
+        {
+          "id": "NC024-3",
+          "frames": [
+            4680,
+            4761
+          ],
+          "sample": "02:37.35"
+        }
+      ]
+    },
+    {
+      "id": "NC025",
+      "frames": [
+        4761,
+        4977
+      ],
+      "time": "02:38.70",
+      "priority": "Full pass",
+      "voice": "Her name is Nell. She used to fix the pumps here. Which is good, because at sunrise the power goes out.",
+      "asset_work": "Pump housing, working lamp states, damp coat",
+      "animation_work": "Identify Nell with her equipment. Match a brightening sky to lamp and motor failure.",
+      "intervals": [
+        {
+          "id": "NC025-1",
+          "frames": [
+            4761,
+            4870
+          ],
+          "sample": "02:40.52"
+        },
+        {
+          "id": "NC025-2",
+          "frames": [
+            4870,
+            4977
+          ],
+          "sample": "02:44.12"
+        }
+      ]
+    },
+    {
+      "id": "NC026",
+      "frames": [
+        4977,
+        5195
+      ],
+      "time": "02:45.90",
+      "priority": "Full pass",
+      "voice": "The river gate is shut. The sea gate is shut. The walkway is up. For the moment, nothing can get to you.",
+      "asset_work": "High lock overview with folding walkway",
+      "animation_work": "Show both closed gates and raised bridge together. Sweep attention across each with the narration.",
+      "intervals": [
+        {
+          "id": "NC026-1",
+          "frames": [
+            4977,
+            5094
+          ],
+          "sample": "02:47.85"
+        },
+        {
+          "id": "NC026-2",
+          "frames": [
+            5094,
+            5195
+          ],
+          "sample": "02:51.48"
+        }
+      ]
+    },
+    {
+      "id": "NC027",
+      "frames": [
+        5195,
+        5493
+      ],
+      "time": "02:53.17",
+      "priority": "Full pass",
+      "voice": "You check the emergency cupboard. Six cases of food, twenty meals in each. Two people, one meal each per day. Sixty days if you eat light.",
+      "asset_work": "Open supply locker, trays, removable meals",
+      "animation_work": "Keep the six-by-twenty count. Animate the door opening, first ration withdrawal and two-person daily rate.",
+      "intervals": [
+        {
+          "id": "NC027-1",
+          "frames": [
+            5195,
+            5352
+          ],
+          "sample": "02:55.78"
+        },
+        {
+          "id": "NC027-2",
+          "frames": [
+            5352,
+            5493
+          ],
+          "sample": "03:00.75"
+        }
+      ]
+    },
+    {
+      "id": "NC028",
+      "frames": [
+        5493,
+        5707
+      ],
+      "time": "03:03.10",
+      "priority": "Full pass",
+      "voice": "The drinking water tank holds six hundred liters. At five liters a day between you, the water will outlast the food.",
+      "asset_work": "Plumbed tank, translucent water, sight glass",
+      "animation_work": "Replace the standalone display with a tank mounted in the booth. Show daily draw in relation to the reserve.",
+      "intervals": [
+        {
+          "id": "NC028-1",
+          "frames": [
+            5493,
+            5598
+          ],
+          "sample": "03:04.85"
+        },
+        {
+          "id": "NC028-2",
+          "frames": [
+            5598,
+            5707
+          ],
+          "sample": "03:08.42"
+        }
+      ]
+    },
+    {
+      "id": "NC029",
+      "frames": [
+        5707,
+        5958
+      ],
+      "time": "03:10.23",
+      "priority": "Full pass",
+      "voice": "Power is the problem. The little battery bank runs the radio and the cabin lights. One lift of the walkway would drain it.",
+      "asset_work": "Cable loom, battery cells, load indicator",
+      "animation_work": "Connect radio and lights to the bank in a close shot. Depict the lift drain as a forecast without operating the bridge.",
+      "intervals": [
+        {
+          "id": "NC029-1",
+          "frames": [
+            5707,
+            5838
+          ],
+          "sample": "03:12.42"
+        },
+        {
+          "id": "NC029-2",
+          "frames": [
+            5838,
+            5958
+          ],
+          "sample": "03:16.60"
+        }
+      ]
+    },
+    {
+      "id": "NC030",
+      "frames": [
+        5958,
+        6196
+      ],
+      "time": "03:18.60",
+      "priority": "Full pass",
+      "voice": "The big gates don't need electricity. They move on the tide. But you have to get the water level exactly the same on both sides first.",
+      "asset_work": "Gate section, controlled water planes",
+      "animation_work": "Show unequal water on opposite sides of a hinged leaf, then neutral pressure. Avoid cutting straight to a wheel.",
+      "intervals": [
+        {
+          "id": "NC030-1",
+          "frames": [
+            5958,
+            6074
+          ],
+          "sample": "03:20.53"
+        },
+        {
+          "id": "NC030-2",
+          "frames": [
+            6074,
+            6196
+          ],
+          "sample": "03:24.50"
+        }
+      ]
+    },
+    {
+      "id": "NC031",
+      "frames": [
+        6196,
+        6394
+      ],
+      "time": "03:26.53",
+      "priority": "Full pass",
+      "voice": "Nell draws two lines on the window. When they meet, you've got about nine minutes to move a gate by hand.",
+      "asset_work": "Glass reflection, marker tip, two moving water marks",
+      "animation_work": "Lock the tip to the drawn stroke. Keep both marks on one glass plane until they coincide.",
+      "intervals": [
+        {
+          "id": "NC031-1",
+          "frames": [
+            6196,
+            6297
+          ],
+          "sample": "03:28.22"
+        },
+        {
+          "id": "NC031-2",
+          "frames": [
+            6297,
+            6394
+          ],
+          "sample": "03:31.52"
+        }
+      ]
+    },
+    {
+      "id": "NC032",
+      "frames": [
+        6394,
+        6570
+      ],
+      "time": "03:33.13",
+      "priority": "Full pass",
+      "voice": "You ask how often that happens. Twice a day, she says. On a good day.",
+      "asset_work": "Two-person conversational poses",
+      "animation_work": "Give Nell the response. A two-finger gesture and a glance out the window should precede the keeper’s reaction.",
+      "intervals": [
+        {
+          "id": "NC032-1",
+          "frames": [
+            6394,
+            6477
+          ],
+          "sample": "03:34.52"
+        },
+        {
+          "id": "NC032-2",
+          "frames": [
+            6477,
+            6570
+          ],
+          "sample": "03:37.45"
+        }
+      ]
+    },
+    {
+      "id": "NC033",
+      "frames": [
+        6570,
+        6668
+      ],
+      "time": "03:39.00",
+      "priority": "Full pass",
+      "voice": "Day four. You learn what a bad day looks like.",
+      "asset_work": "Day-four light preset, distant hull",
+      "animation_work": "Keep the day stamp. Establish the approaching white shape through the same window before the exterior.",
+      "intervals": [
+        {
+          "id": "NC033-1",
+          "frames": [
+            6570,
+            6668
+          ],
+          "sample": "03:40.63"
+        }
+      ]
+    },
+    {
+      "id": "NC034",
+      "frames": [
+        6668,
+        6896
+      ],
+      "time": "03:42.27",
+      "priority": "Full pass",
+      "voice": "A white fishing boat drifts toward the sea gate. A bedsheet hangs from the mast. Somebody has painted a number on it.",
+      "asset_work": "Mast cloth, halyard, passenger roof anchors",
+      "animation_work": "Replace the rigid number card with painted fabric moving under wind and tension. Keep its corners attached.",
+      "intervals": [
+        {
+          "id": "NC034-1",
+          "frames": [
+            6668,
+            6783
+          ],
+          "sample": "03:44.18"
+        },
+        {
+          "id": "NC034-2",
+          "frames": [
+            6783,
+            6896
+          ],
+          "sample": "03:47.98"
+        }
+      ]
+    },
+    {
+      "id": "NC035",
+      "frames": [
+        6896,
+        7095
+      ],
+      "time": "03:49.87",
+      "priority": "Full pass",
+      "voice": "Eleven. Then a hand reaches up, crosses it out, and writes ten.",
+      "asset_work": "Brush grip, paint stroke animation, cloth mask",
+      "animation_work": "Show an arm reaching from the roof and writing ten beside the crossed-out eleven. Preserve legibility.",
+      "intervals": [
+        {
+          "id": "NC035-1",
+          "frames": [
+            6896,
+            7000
+          ],
+          "sample": "03:51.60"
+        },
+        {
+          "id": "NC035-2",
+          "frames": [
+            7000,
+            7095
+          ],
+          "sample": "03:54.92"
+        }
+      ]
+    },
+    {
+      "id": "NC036",
+      "frames": [
+        7095,
+        7387
+      ],
+      "time": "03:56.50",
+      "priority": "Full pass",
+      "voice": "Through the binoculars you see ten people on the roof of the boat. Below them, one man keeps bumping into the cabin window from the inside.",
+      "asset_work": "Roof roster, captive behind pane, binocular mask",
+      "animation_work": "Separate ten readable silhouettes. Move the view down to the single occupant striking the window.",
+      "intervals": [
+        {
+          "id": "NC036-1",
+          "frames": [
+            7095,
+            7247
+          ],
+          "sample": "03:59.03"
+        },
+        {
+          "id": "NC036-2",
+          "frames": [
+            7247,
+            7387
+          ],
+          "sample": "04:03.90"
+        }
+      ]
+    },
+    {
+      "id": "NC037",
+      "frames": [
+        7387,
+        7635
+      ],
+      "time": "04:06.23",
+      "priority": "First",
+      "voice": "The boat's taking on water. A boy is bailing with a plastic lunch box. Most of what he scoops out blows straight back in.",
+      "asset_work": "Flooded roof well, lunch-box handle, liquid sheet",
+      "animation_work": "Kit is upright above a nearly featureless strip. Kneel, scoop from visible water, tip and let the wind return the spray.",
+      "intervals": [
+        {
+          "id": "NC037-1",
+          "frames": [
+            7387,
+            7511
+          ],
+          "sample": "04:08.30"
+        },
+        {
+          "id": "NC037-2",
+          "frames": [
+            7511,
+            7635
+          ],
+          "sample": "04:12.43"
+        }
+      ]
+    },
+    {
+      "id": "NC038",
+      "frames": [
+        7635,
+        7853
+      ],
+      "time": "04:14.50",
+      "priority": "Full pass",
+      "voice": "Nell watches the marks on the wall. The tide is coming up. In six minutes you can open the sea gate.",
+      "asset_work": "Marked wall with wet band and tide arrow",
+      "animation_work": "Cut along Nell’s sightline to the six-minute threshold. Show height against masonry instead of a generic gauge.",
+      "intervals": [
+        {
+          "id": "NC038-1",
+          "frames": [
+            7635,
+            7739
+          ],
+          "sample": "04:16.23"
+        },
+        {
+          "id": "NC038-2",
+          "frames": [
+            7739,
+            7853
+          ],
+          "sample": "04:19.87"
+        }
+      ]
+    },
+    {
+      "id": "NC039",
+      "frames": [
+        7853,
+        7979
+      ],
+      "time": "04:21.77",
+      "priority": "Full pass",
+      "voice": "But the current will carry the boat past the entrance in four.",
+      "asset_work": "Approach diagram with drifting boat",
+      "animation_work": "Show where the bow will be after four minutes and where the opening goes at six. Use one spatial comparison.",
+      "intervals": [
+        {
+          "id": "NC039-1",
+          "frames": [
+            7853,
+            7979
+          ],
+          "sample": "04:23.87"
+        }
+      ]
+    },
+    {
+      "id": "NC040",
+      "frames": [
+        7979,
+        8196
+      ],
+      "time": "04:25.97",
+      "priority": "Full pass",
+      "voice": "You drop the old mail basket from its wire. The boy sees it swing over the water. He stands on the rail to catch it.",
+      "asset_work": "Rescue basket, real block and line, rail",
+      "animation_work": "Separate the rescue basket silhouette from the canteen carrier. Move Kit onto the actual rail as it approaches.",
+      "intervals": [
+        {
+          "id": "NC040-1",
+          "frames": [
+            7979,
+            8087
+          ],
+          "sample": "04:27.77"
+        },
+        {
+          "id": "NC040-2",
+          "frames": [
+            8087,
+            8196
+          ],
+          "sample": "04:31.38"
+        }
+      ]
+    },
+    {
+      "id": "NC041",
+      "frames": [
+        8196,
+        8396
+      ],
+      "time": "04:33.20",
+      "priority": "Full pass",
+      "voice": "The boat rolls. He misses. The basket comes back with a very surprised looking fish in it.",
+      "asset_work": "Wet catch basket, fish at hand scale",
+      "animation_work": "Show the miss, immersion and retrieval. The fish currently reads oversized beside the passengers.",
+      "intervals": [
+        {
+          "id": "NC041-1",
+          "frames": [
+            8196,
+            8296
+          ],
+          "sample": "04:34.87"
+        },
+        {
+          "id": "NC041-2",
+          "frames": [
+            8296,
+            8396
+          ],
+          "sample": "04:38.20"
+        }
+      ]
+    },
+    {
+      "id": "NC042",
+      "frames": [
+        8396,
+        8533
+      ],
+      "time": "04:39.87",
+      "priority": "Full pass",
+      "voice": "You dump the fish. Nell gives you a look. That was dinner.",
+      "asset_work": "Orange reaction pose, tipping basket",
+      "animation_work": "Keep Nell in the reaction shot. Have a visible hand empty the basket first, then direct her look at the keeper.",
+      "intervals": [
+        {
+          "id": "NC042-1",
+          "frames": [
+            8396,
+            8460
+          ],
+          "sample": "04:40.93"
+        },
+        {
+          "id": "NC042-2",
+          "frames": [
+            8460,
+            8533
+          ],
+          "sample": "04:43.22"
+        }
+      ]
+    },
+    {
+      "id": "NC043",
+      "frames": [
+        8533,
+        8796
+      ],
+      "time": "04:44.43",
+      "priority": "First",
+      "voice": "On the second swing the boy catches the basket. Someone ties the line to the bow. The little boat swings around and settles against the wall.",
+      "asset_work": "Bow cleat, contact hands, jointed rope, deck detail",
+      "animation_work": "Keep the new coverage. Give Kit a two-hand catch and recoil. Show a loop wrapping the cleat, slack removal and fender compression.",
+      "intervals": [
+        {
+          "id": "NC043-1",
+          "frames": [
+            8533,
+            8580
+          ],
+          "sample": "04:45.22"
+        },
+        {
+          "id": "NC043-2",
+          "frames": [
+            8580,
+            8622
+          ],
+          "sample": "04:46.70"
+        },
+        {
+          "id": "NC043-3",
+          "frames": [
+            8622,
+            8679
+          ],
+          "sample": "04:48.35"
+        },
+        {
+          "id": "NC043-4",
+          "frames": [
+            8679,
+            8796
+          ],
+          "sample": "04:51.25"
+        }
+      ]
+    },
+    {
+      "id": "NC044",
+      "frames": [
+        8796,
+        8987
+      ],
+      "time": "04:53.20",
+      "priority": "First",
+      "voice": "The two white lines meet. Nell turns the wheel. The gate opens just far enough.",
+      "asset_work": "Wheel hub, glove splits, exit gate",
+      "animation_work": "Fix Nell’s planted boots and wrist targets. Cut from the resisting wheel to the narrow gap actually opening.",
+      "intervals": [
+        {
+          "id": "NC044-1",
+          "frames": [
+            8796,
+            8880
+          ],
+          "sample": "04:54.60"
+        },
+        {
+          "id": "NC044-2",
+          "frames": [
+            8880,
+            8987
+          ],
+          "sample": "04:57.78"
+        }
+      ]
+    },
+    {
+      "id": "NC045",
+      "frames": [
+        8987,
+        9204
+      ],
+      "time": "04:59.57",
+      "priority": "First",
+      "voice": "You pull the boat inside. Ten people climb onto the deck. The man behind the glass stays on the boat.",
+      "asset_work": "Gangplank, departing passenger set, captive pane",
+      "animation_work": "The gate and wheel omit the boarding action. Count out ten in groups and hold on the remaining figure.",
+      "intervals": [
+        {
+          "id": "NC045-1",
+          "frames": [
+            8987,
+            9083
+          ],
+          "sample": "05:01.17"
+        },
+        {
+          "id": "NC045-2",
+          "frames": [
+            9083,
+            9204
+          ],
+          "sample": "05:04.78"
+        }
+      ]
+    },
+    {
+      "id": "NC046",
+      "frames": [
+        9204,
+        9370
+      ],
+      "time": "05:06.80",
+      "priority": "Full pass",
+      "voice": "Nobody says a word for a while. Then the boy asks where he can put his shoes.",
+      "asset_work": "Wet shoes, bench, quiet group",
+      "animation_work": "Bring the other arrivals into depth. Lead with Kit looking down at his shoes before he speaks.",
+      "intervals": [
+        {
+          "id": "NC046-1",
+          "frames": [
+            9204,
+            9290
+          ],
+          "sample": "05:08.23"
+        },
+        {
+          "id": "NC046-2",
+          "frames": [
+            9290,
+            9370
+          ],
+          "sample": "05:11.00"
+        }
+      ]
+    },
+    {
+      "id": "NC047",
+      "frames": [
+        9370,
+        9589
+      ],
+      "time": "05:12.33",
+      "priority": "Full pass",
+      "voice": "You look at the cupboard. You've eaten eight meals. A hundred and twelve left. Twelve mouths.",
+      "asset_work": "Depleting case stacks and readable counters",
+      "animation_work": "Preserve the corrected figures. Reflect the eight missing meals in an open case and clear the overlay from small labels.",
+      "intervals": [
+        {
+          "id": "NC047-1",
+          "frames": [
+            9370,
+            9480
+          ],
+          "sample": "05:14.17"
+        },
+        {
+          "id": "NC047-2",
+          "frames": [
+            9480,
+            9589
+          ],
+          "sample": "05:17.82"
+        }
+      ]
+    },
+    {
+      "id": "NC048",
+      "frames": [
+        9589,
+        9749
+      ],
+      "time": "05:19.63",
+      "priority": "Full pass",
+      "voice": "Yesterday you had nearly two months of food. Today you have nine days.",
+      "asset_work": "Day comparison strip and pantry",
+      "animation_work": "Keep nine full days and four meals left. Show the change from the earlier forecast, then return to the people.",
+      "intervals": [
+        {
+          "id": "NC048-1",
+          "frames": [
+            9589,
+            9684
+          ],
+          "sample": "05:21.22"
+        },
+        {
+          "id": "NC048-2",
+          "frames": [
+            9684,
+            9749
+          ],
+          "sample": "05:23.88"
+        }
+      ]
+    },
+    {
+      "id": "NC049",
+      "frames": [
+        9749,
+        9962
+      ],
+      "time": "05:24.97",
+      "priority": "Full pass",
+      "voice": "The boy's name is Kit. His mother ran the harbor canteen. He knows exactly where she kept the spare supplies.",
+      "asset_work": "Kit’s family context, canteen interior",
+      "animation_work": "Use one short remembered image of June serving meals, then return to Kit and the keeper.",
+      "intervals": [
+        {
+          "id": "NC049-1",
+          "frames": [
+            9749,
+            9839
+          ],
+          "sample": "05:26.47"
+        },
+        {
+          "id": "NC049-2",
+          "frames": [
+            9839,
+            9962
+          ],
+          "sample": "05:30.02"
+        }
+      ]
+    },
+    {
+      "id": "NC050",
+      "frames": [
+        9962,
+        10122
+      ],
+      "time": "05:32.07",
+      "priority": "Full pass",
+      "voice": "He points across the river to a green warehouse. It's less than three hundred yards away.",
+      "asset_work": "Window framing, green warehouse and range line",
+      "animation_work": "Follow Kit’s finger across real water, then add the distance marker. Retain the map only for clarification.",
+      "intervals": [
+        {
+          "id": "NC050-1",
+          "frames": [
+            9962,
+            10043
+          ],
+          "sample": "05:33.42"
+        },
+        {
+          "id": "NC050-2",
+          "frames": [
+            10043,
+            10122
+          ],
+          "sample": "05:36.08"
+        }
+      ]
+    },
+    {
+      "id": "NC051",
+      "frames": [
+        10122,
+        10331
+      ],
+      "time": "05:37.40",
+      "priority": "Full pass",
+      "voice": "Between you and the warehouse are two hundred dead people, pressed shoulder to shoulder against the fence.",
+      "asset_work": "Fence panels, mesh occlusion, crowd pressure poses",
+      "animation_work": "The repeated march does not show a blocked fence. Push hands into mesh, bend a panel and show the entrance beyond.",
+      "intervals": [
+        {
+          "id": "NC051-1",
+          "frames": [
+            10122,
+            10214
+          ],
+          "sample": "05:38.93"
+        },
+        {
+          "id": "NC051-2",
+          "frames": [
+            10214,
+            10331
+          ],
+          "sample": "05:42.42"
+        }
+      ]
+    },
+    {
+      "id": "NC052",
+      "frames": [
+        10331,
+        10494
+      ],
+      "time": "05:44.37",
+      "priority": "Full pass",
+      "voice": "Kit digs through the keys on the floor. He picks out a short one with a square hole in it.",
+      "asset_work": "Floor key pile, pinching fingers, small square key",
+      "animation_work": "Replace the enormous rotating key graphic with Kit sorting the original spill. Use a close insert to explain the opening.",
+      "intervals": [
+        {
+          "id": "NC052-1",
+          "frames": [
+            10331,
+            10411
+          ],
+          "sample": "05:45.70"
+        },
+        {
+          "id": "NC052-2",
+          "frames": [
+            10411,
+            10494
+          ],
+          "sample": "05:48.42"
+        }
+      ]
+    },
+    {
+      "id": "NC053",
+      "frames": [
+        10494,
+        10608
+      ],
+      "time": "05:49.80",
+      "priority": "Full pass",
+      "voice": "He says, why would we use the front door?",
+      "asset_work": "Upward gaze, ceiling cable, trolley shadow",
+      "animation_work": "Have Kit glance up. Match his sightline to the delivery route before the narration explains it.",
+      "intervals": [
+        {
+          "id": "NC053-1",
+          "frames": [
+            10494,
+            10608
+          ],
+          "sample": "05:51.70"
+        }
+      ]
+    },
+    {
+      "id": "NC054",
+      "frames": [
+        10608,
+        10863
+      ],
+      "time": "05:53.60",
+      "priority": "Full pass",
+      "voice": "Day six. The old canteen used to send hot meals out to the ships on a little overhead trolley.",
+      "asset_work": "Old meal tray, hatch, paired cable supports",
+      "animation_work": "Give the overhead system a short working-history shot in place of the repeated map.",
+      "intervals": [
+        {
+          "id": "NC054-1",
+          "frames": [
+            10608,
+            10741
+          ],
+          "sample": "05:55.82"
+        },
+        {
+          "id": "NC054-2",
+          "frames": [
+            10741,
+            10863
+          ],
+          "sample": "06:00.07"
+        }
+      ]
+    },
+    {
+      "id": "NC055",
+      "frames": [
+        10863,
+        11088
+      ],
+      "time": "06:02.10",
+      "priority": "Full pass",
+      "voice": "Most of the cable is still there. One end goes through a hatch in the warehouse. The other ends right above your roof.",
+      "asset_work": "Warehouse cross-section, terminal pulley",
+      "animation_work": "Trace the same cable through the wall, over water and to the booth. Keep the attachment height stable.",
+      "intervals": [
+        {
+          "id": "NC055-1",
+          "frames": [
+            10863,
+            10973
+          ],
+          "sample": "06:03.93"
+        },
+        {
+          "id": "NC055-2",
+          "frames": [
+            10973,
+            11088
+          ],
+          "sample": "06:07.68"
+        }
+      ]
+    },
+    {
+      "id": "NC056",
+      "frames": [
+        11088,
+        11353
+      ],
+      "time": "06:09.60",
+      "priority": "Full pass",
+      "voice": "The square key fits the trolley brake. Kit gives it a turn. Somewhere across the water, a counterweight drops.",
+      "asset_work": "Brake pawl, square socket, counterweight",
+      "animation_work": "A wheel alone conceals the mechanism. Show key insertion, rotational stop, pawl clearing and the opposite weight dropping.",
+      "intervals": [
+        {
+          "id": "NC056-1",
+          "frames": [
+            11088,
+            11211
+          ],
+          "sample": "06:11.65"
+        },
+        {
+          "id": "NC056-2",
+          "frames": [
+            11211,
+            11353
+          ],
+          "sample": "06:16.07"
+        }
+      ]
+    },
+    {
+      "id": "NC057",
+      "frames": [
+        11353,
+        11546
+      ],
+      "time": "06:18.43",
+      "priority": "Full pass",
+      "voice": "A green metal basket rolls out over the river. It squeals the entire way.",
+      "asset_work": "Trolley bogie, suspension, hatch occluder",
+      "animation_work": "Drive wheel spin by distance on the cable. Let the loaded body lag and settle at the terminal.",
+      "intervals": [
+        {
+          "id": "NC057-1",
+          "frames": [
+            11353,
+            11461
+          ],
+          "sample": "06:20.23"
+        },
+        {
+          "id": "NC057-2",
+          "frames": [
+            11461,
+            11546
+          ],
+          "sample": "06:23.45"
+        }
+      ]
+    },
+    {
+      "id": "NC058",
+      "frames": [
+        11546,
+        11749
+      ],
+      "time": "06:24.87",
+      "priority": "Full pass",
+      "voice": "Down on the pier, every head follows it. When it stops above your cabin, so do they.",
+      "asset_work": "Overhead tracking head turns",
+      "animation_work": "Reuse the new sound-response system instead of the generic walking crowd. Stop gazes when the trolley stops.",
+      "intervals": [
+        {
+          "id": "NC058-1",
+          "frames": [
+            11546,
+            11645
+          ],
+          "sample": "06:26.52"
+        },
+        {
+          "id": "NC058-2",
+          "frames": [
+            11645,
+            11749
+          ],
+          "sample": "06:29.90"
+        }
+      ]
+    },
+    {
+      "id": "NC059",
+      "frames": [
+        11749,
+        11983
+      ],
+      "time": "06:31.63",
+      "priority": "Full pass",
+      "voice": "Inside are three bags of onions, a dented tin of peaches and a delivery slip from the night the city fell.",
+      "asset_work": "Mesh onion sacks, dented peach tin, slip",
+      "animation_work": "The three stacks of circles need material detail. Include the named tin and show a hand turning the actual slip.",
+      "intervals": [
+        {
+          "id": "NC059-1",
+          "frames": [
+            11749,
+            11861
+          ],
+          "sample": "06:33.50"
+        },
+        {
+          "id": "NC059-2",
+          "frames": [
+            11861,
+            11983
+          ],
+          "sample": "06:37.40"
+        }
+      ]
+    },
+    {
+      "id": "NC060",
+      "frames": [
+        11983,
+        12189
+      ],
+      "time": "06:39.43",
+      "priority": "Full pass",
+      "voice": "On the back, in blue pen, somebody has written, send back empty. Still packing.",
+      "asset_work": "Blue handwritten slip, paper grain, corner grip",
+      "animation_work": "Keep the reversed letter but use a custom pen stroke and a hand-held slip rather than typeset text on a wall.",
+      "intervals": [
+        {
+          "id": "NC060-1",
+          "frames": [
+            11983,
+            12090
+          ],
+          "sample": "06:41.22"
+        },
+        {
+          "id": "NC060-2",
+          "frames": [
+            12090,
+            12189
+          ],
+          "sample": "06:44.65"
+        }
+      ]
+    },
+    {
+      "id": "NC061",
+      "frames": [
+        12189,
+        12346
+      ],
+      "time": "06:46.30",
+      "priority": "Full pass",
+      "voice": "Kit knows the handwriting. His mother makes the letter G backwards.",
+      "asset_work": "June’s handwriting sample and Kit reaction",
+      "animation_work": "Give the viewer a clear comparison, then a recognition beat on Kit. Do not hold only the same note for both beats.",
+      "intervals": [
+        {
+          "id": "NC061-1",
+          "frames": [
+            12189,
+            12268
+          ],
+          "sample": "06:47.62"
+        },
+        {
+          "id": "NC061-2",
+          "frames": [
+            12268,
+            12346
+          ],
+          "sample": "06:50.23"
+        }
+      ]
+    },
+    {
+      "id": "NC062",
+      "frames": [
+        12346,
+        12632
+      ],
+      "time": "06:51.53",
+      "priority": "Full pass",
+      "voice": "You send the basket back. It vanishes through the hatch. Five minutes. Ten. Then the cable moves.",
+      "asset_work": "Reversible carrier and closing hatch",
+      "animation_work": "Make the basket disappear behind the opening. Show elapsed time by changing light and tension before it returns.",
+      "intervals": [
+        {
+          "id": "NC062-1",
+          "frames": [
+            12346,
+            12493
+          ],
+          "sample": "06:53.98"
+        },
+        {
+          "id": "NC062-2",
+          "frames": [
+            12493,
+            12632
+          ],
+          "sample": "06:58.75"
+        }
+      ]
+    },
+    {
+      "id": "NC063",
+      "frames": [
+        12632,
+        12796
+      ],
+      "time": "07:01.07",
+      "priority": "Full pass",
+      "voice": "This time the basket comes back with a single piece of paper. The ink is wet.",
+      "asset_work": "Single damp sheet, ink highlights",
+      "animation_work": "Show the sheet inside the returning basket. Pick it up. Use wet ink in close-up as evidence of recent contact.",
+      "intervals": [
+        {
+          "id": "NC063-1",
+          "frames": [
+            12632,
+            12713
+          ],
+          "sample": "07:02.42"
+        },
+        {
+          "id": "NC063-2",
+          "frames": [
+            12713,
+            12796
+          ],
+          "sample": "07:05.15"
+        }
+      ]
+    },
+    {
+      "id": "NC064",
+      "frames": [
+        12796,
+        12946
+      ],
+      "time": "07:06.53",
+      "priority": "Full pass",
+      "voice": "Twelve of us. Can't leave. How many on your side?",
+      "asset_work": "Legible hand-held question slip",
+      "animation_work": "Keep the readable message but frame the edges with fingers and background from the real deck.",
+      "intervals": [
+        {
+          "id": "NC064-1",
+          "frames": [
+            12796,
+            12881
+          ],
+          "sample": "07:07.95"
+        },
+        {
+          "id": "NC064-2",
+          "frames": [
+            12881,
+            12946
+          ],
+          "sample": "07:10.45"
+        }
+      ]
+    },
+    {
+      "id": "NC065",
+      "frames": [
+        12946,
+        13103
+      ],
+      "time": "07:11.53",
+      "priority": "Full pass",
+      "voice": "Kit writes twelve. You add a second line. What do you need?",
+      "asset_work": "Pencil, child writing pose, second handwriting",
+      "animation_work": "Show 12 being written and the keeper adding the question. A ruled card in a resting hand omits the action.",
+      "intervals": [
+        {
+          "id": "NC065-1",
+          "frames": [
+            12946,
+            13028
+          ],
+          "sample": "07:12.90"
+        },
+        {
+          "id": "NC065-2",
+          "frames": [
+            13028,
+            13103
+          ],
+          "sample": "07:15.52"
+        }
+      ]
+    },
+    {
+      "id": "NC066",
+      "frames": [
+        13103,
+        13403
+      ],
+      "time": "07:16.77",
+      "priority": "Full pass",
+      "voice": "The answer arrives before dark. Light. The warehouse has enough dry food for both groups. But the only clean water is in the cellar.",
+      "asset_work": "Reply slip and unlit cellar",
+      "animation_work": "Show the word LIGHT and cut to the darkness it refers to. The generic battery panel obscures the request.",
+      "intervals": [
+        {
+          "id": "NC066-1",
+          "frames": [
+            13103,
+            13250
+          ],
+          "sample": "07:19.22"
+        },
+        {
+          "id": "NC066-2",
+          "frames": [
+            13250,
+            13403
+          ],
+          "sample": "07:24.22"
+        }
+      ]
+    },
+    {
+      "id": "NC067",
+      "frames": [
+        13403,
+        13587
+      ],
+      "time": "07:26.77",
+      "priority": "Full pass",
+      "voice": "The cellar is flooding. They need to see the markings on the pipes before they can shut the right valve.",
+      "asset_work": "Pipe manifold, stenciled IDs, rising water",
+      "animation_work": "Give the viewer a reason for the lamps by letting the valve markings disappear into shadow.",
+      "intervals": [
+        {
+          "id": "NC067-1",
+          "frames": [
+            13403,
+            13494
+          ],
+          "sample": "07:28.28"
+        },
+        {
+          "id": "NC067-2",
+          "frames": [
+            13494,
+            13587
+          ],
+          "sample": "07:31.35"
+        }
+      ]
+    },
+    {
+      "id": "NC068",
+      "frames": [
+        13587,
+        13785
+      ],
+      "time": "07:32.90",
+      "priority": "Full pass",
+      "voice": "You've got two work lamps. Nell packs both. You ask what you're supposed to do when it gets dark.",
+      "asset_work": "Pair of lamps, packing nest and power toggles",
+      "animation_work": "Show both separate lamps entering the carrier. Their removal should visibly darken the booth.",
+      "intervals": [
+        {
+          "id": "NC068-1",
+          "frames": [
+            13587,
+            13704
+          ],
+          "sample": "07:34.85"
+        },
+        {
+          "id": "NC068-2",
+          "frames": [
+            13704,
+            13785
+          ],
+          "sample": "07:38.15"
+        }
+      ]
+    },
+    {
+      "id": "NC069",
+      "frames": [
+        13785,
+        13910
+      ],
+      "time": "07:39.50",
+      "priority": "First",
+      "voice": "She points at the moon. Very funny.",
+      "asset_work": "Single moon light source, rotated index finger",
+      "animation_work": "Remove the second moon. Aim fingertip and eyes at the one sky object. Keep both feet planted and show the keeper’s reaction.",
+      "intervals": [
+        {
+          "id": "NC069-1",
+          "frames": [
+            13785,
+            13910
+          ],
+          "sample": "07:41.58"
+        }
+      ]
+    },
+    {
+      "id": "NC070",
+      "frames": [
+        13910,
+        14170
+      ],
+      "time": "07:43.67",
+      "priority": "Full pass",
+      "voice": "At midnight the first food shipment arrives. Then another. Over the next week, the basket makes eighty trips.",
+      "asset_work": "Loaded carrier variants, moving stock count",
+      "animation_work": "Make an eighty-trip montage through recurring wheel and inventory matches, alternating payloads and times of day.",
+      "intervals": [
+        {
+          "id": "NC070-1",
+          "frames": [
+            13910,
+            14024
+          ],
+          "sample": "07:45.57"
+        },
+        {
+          "id": "NC070-2",
+          "frames": [
+            14024,
+            14170
+          ],
+          "sample": "07:49.90"
+        }
+      ]
+    },
+    {
+      "id": "NC071",
+      "frames": [
+        14170,
+        14468
+      ],
+      "time": "07:52.33",
+      "priority": "Full pass",
+      "voice": "By day fourteen you've got enough food to last past day sixty. The warehouse has clean water. Kit gets a note from his mother every morning.",
+      "asset_work": "Clean water flow, food shelves, dated notes",
+      "animation_work": "Crosscut the two groups’ gains. Let Kit’s notes accumulate rather than leaving June beside a crate.",
+      "intervals": [
+        {
+          "id": "NC071-1",
+          "frames": [
+            14170,
+            14321
+          ],
+          "sample": "07:54.85"
+        },
+        {
+          "id": "NC071-2",
+          "frames": [
+            14321,
+            14468
+          ],
+          "sample": "07:59.82"
+        }
+      ]
+    },
+    {
+      "id": "NC072",
+      "frames": [
+        14468,
+        14648
+      ],
+      "time": "08:02.27",
+      "priority": "Full pass",
+      "voice": "And then, one morning, the basket arrives with a bell inside.",
+      "asset_work": "Open lid, interior depth, taped spare bell",
+      "animation_work": "Nest the bell inside the basket with foreground slats occluding its lower portion. Let the loaded carrier settle.",
+      "intervals": [
+        {
+          "id": "NC072-1",
+          "frames": [
+            14468,
+            14566
+          ],
+          "sample": "08:03.90"
+        },
+        {
+          "id": "NC072-2",
+          "frames": [
+            14566,
+            14648
+          ],
+          "sample": "08:06.90"
+        }
+      ]
+    },
+    {
+      "id": "NC073",
+      "frames": [
+        14648,
+        14922
+      ],
+      "time": "08:08.27",
+      "priority": "Full pass",
+      "voice": "It's an old brass ship's bell. There's a strip of red tape around the handle and a note tied to the clapper.",
+      "asset_work": "Clapper string and tied instruction",
+      "animation_work": "Attach a visible folded note and frayed red tape. The free-standing bell alone does not explain the discovery.",
+      "intervals": [
+        {
+          "id": "NC073-1",
+          "frames": [
+            14648,
+            14782
+          ],
+          "sample": "08:10.50"
+        },
+        {
+          "id": "NC073-2",
+          "frames": [
+            14782,
+            14922
+          ],
+          "sample": "08:15.07"
+        }
+      ]
+    },
+    {
+      "id": "NC074",
+      "frames": [
+        14922,
+        15049
+      ],
+      "time": "08:17.40",
+      "priority": "Full pass",
+      "voice": "If you hear this underwater, open the door.",
+      "asset_work": "Paper attached to cord, bell detail",
+      "animation_work": "Keep a corner of the bell visible as the note unfolds to reading size.",
+      "intervals": [
+        {
+          "id": "NC074-1",
+          "frames": [
+            14922,
+            15049
+          ],
+          "sample": "08:19.52"
+        }
+      ]
+    },
+    {
+      "id": "NC075",
+      "frames": [
+        15049,
+        15288
+      ],
+      "time": "08:21.63",
+      "priority": "Full pass",
+      "voice": "You turn the note over. Nell takes it from you. For once, she has absolutely nothing to say.",
+      "asset_work": "Two-sided paper, handoff, worried Nell",
+      "animation_work": "Turn to the blank side, exchange the sheet and hold Nell’s reaction. Preserve the tape when the bell returns.",
+      "intervals": [
+        {
+          "id": "NC075-1",
+          "frames": [
+            15049,
+            15176
+          ],
+          "sample": "08:23.75"
+        },
+        {
+          "id": "NC075-2",
+          "frames": [
+            15176,
+            15288
+          ],
+          "sample": "08:27.73"
+        }
+      ]
+    },
+    {
+      "id": "NC076",
+      "frames": [
+        15288,
+        15558
+      ],
+      "time": "08:29.60",
+      "priority": "Full pass",
+      "voice": "Day eighteen. You find the door on a drawing in the back of a filing cabinet. It's under the stairs, halfway down the lock wall.",
+      "asset_work": "Filing drawer, folded plan, elevation marks",
+      "animation_work": "Follow the drawing out of its drawer. Match the marked location under the stairs to a real exterior.",
+      "intervals": [
+        {
+          "id": "NC076-1",
+          "frames": [
+            15288,
+            15423
+          ],
+          "sample": "08:31.85"
+        },
+        {
+          "id": "NC076-2",
+          "frames": [
+            15423,
+            15558
+          ],
+          "sample": "08:36.35"
+        }
+      ]
+    },
+    {
+      "id": "NC077",
+      "frames": [
+        15558,
+        15745
+      ],
+      "time": "08:38.60",
+      "priority": "First",
+      "voice": "Behind it is a service tunnel. It runs underneath the river and comes up in the warehouse cellar.",
+      "asset_work": "Known-route cutaway with single path",
+      "animation_work": "Avoid showing June and the surveyor already walking inside before the route is understood. Use an unoccupied section.",
+      "intervals": [
+        {
+          "id": "NC077-1",
+          "frames": [
+            15558,
+            15650
+          ],
+          "sample": "08:40.13"
+        },
+        {
+          "id": "NC077-2",
+          "frames": [
+            15650,
+            15745
+          ],
+          "sample": "08:43.25"
+        }
+      ]
+    },
+    {
+      "id": "NC078",
+      "frames": [
+        15745,
+        15990
+      ],
+      "time": "08:44.83",
+      "priority": "Full pass",
+      "voice": "Kit wants to walk over to see his mother. Nell says the tunnel filled with water nine years ago. She was there when they sealed it.",
+      "asset_work": "Two-shot with Kit and Nell, dated seal",
+      "animation_work": "Stage Kit stepping toward the route and Nell stopping him. Connect her memory to a visible seal.",
+      "intervals": [
+        {
+          "id": "NC078-1",
+          "frames": [
+            15745,
+            15864
+          ],
+          "sample": "08:46.82"
+        },
+        {
+          "id": "NC078-2",
+          "frames": [
+            15864,
+            15990
+          ],
+          "sample": "08:50.90"
+        }
+      ]
+    },
+    {
+      "id": "NC079",
+      "frames": [
+        15990,
+        16242
+      ],
+      "time": "08:53.00",
+      "priority": "First",
+      "voice": "Then why send the bell? Nell doesn't answer. She takes the drawing up to the roof and stays there until dark.",
+      "asset_work": "Roof set, folded paper, seated silhouette",
+      "animation_work": "Replace the keeper and oversized bell with Nell taking the drawing outside. Let the sky darken around her.",
+      "intervals": [
+        {
+          "id": "NC079-1",
+          "frames": [
+            15990,
+            16114
+          ],
+          "sample": "08:55.07"
+        },
+        {
+          "id": "NC079-2",
+          "frames": [
+            16114,
+            16242
+          ],
+          "sample": "08:59.27"
+        }
+      ]
+    },
+    {
+      "id": "NC080",
+      "frames": [
+        16242,
+        16479
+      ],
+      "time": "09:01.40",
+      "priority": "First",
+      "voice": "Day twenty-three. A storm comes in off the sea. The first wave tears the weather station off the pier.",
+      "asset_work": "Weather station, breakaway support and spray",
+      "animation_work": "An opaque wave covers the image. Establish the station and show the support fail before foam obscures it.",
+      "intervals": [
+        {
+          "id": "NC080-1",
+          "frames": [
+            16242,
+            16349
+          ],
+          "sample": "09:03.18"
+        },
+        {
+          "id": "NC080-2",
+          "frames": [
+            16349,
+            16479
+          ],
+          "sample": "09:07.13"
+        }
+      ]
+    },
+    {
+      "id": "NC081",
+      "frames": [
+        16479,
+        16704
+      ],
+      "time": "09:09.30",
+      "priority": "First",
+      "voice": "The second takes the trolley cable. You watch it whip across the water. The green basket disappears.",
+      "asset_work": "Snapping cable ends, red lid, underwater carrier",
+      "animation_work": "Anchor the wave at the pier. Separate one cable end, whip it clear, then let the basket sink and stay lost.",
+      "intervals": [
+        {
+          "id": "NC081-1",
+          "frames": [
+            16479,
+            16591
+          ],
+          "sample": "09:11.17"
+        },
+        {
+          "id": "NC081-2",
+          "frames": [
+            16591,
+            16704
+          ],
+          "sample": "09:14.92"
+        }
+      ]
+    },
+    {
+      "id": "NC082",
+      "frames": [
+        16704,
+        16902
+      ],
+      "time": "09:16.80",
+      "priority": "Full pass",
+      "voice": "Kit is standing at the window with a letter in his hand. He folds it up and slides it into his pocket.",
+      "asset_work": "Letter with hinged folds, pocket mask",
+      "animation_work": "The paper scales down in the hand. Animate two folds and actual insertion. Leave empty fingertips and an occupied pocket.",
+      "intervals": [
+        {
+          "id": "NC082-1",
+          "frames": [
+            16704,
+            16806
+          ],
+          "sample": "09:18.50"
+        },
+        {
+          "id": "NC082-2",
+          "frames": [
+            16806,
+            16902
+          ],
+          "sample": "09:21.80"
+        }
+      ]
+    },
+    {
+      "id": "NC083",
+      "frames": [
+        16902,
+        17074
+      ],
+      "time": "09:23.40",
+      "priority": "Full pass",
+      "voice": "Then the radio crackles. A woman's voice comes through. North Cut, are you receiving?",
+      "asset_work": "Microphone cradle, active speaker indicator",
+      "animation_work": "Start with the handset still in its cradle. Hold Kit’s reaction before the grab so the next beat has a starting state.",
+      "intervals": [
+        {
+          "id": "NC083-1",
+          "frames": [
+            16902,
+            16985
+          ],
+          "sample": "09:24.78"
+        },
+        {
+          "id": "NC083-2",
+          "frames": [
+            16985,
+            17074
+          ],
+          "sample": "09:27.65"
+        }
+      ]
+    },
+    {
+      "id": "NC084",
+      "frames": [
+        17074,
+        17365
+      ],
+      "time": "09:29.13",
+      "priority": "First",
+      "voice": "Kit grabs the microphone so fast he knocks the screwdriver loose. The radio dies. You've never seen twelve people look for a screwdriver that hard.",
+      "asset_work": "Loose tool, cable collision, crouching search poses",
+      "animation_work": "Show a causal tug, fall, radio loss, hands searching and deliberate replacement. The tool currently moves far from Kit.",
+      "intervals": [
+        {
+          "id": "NC084-1",
+          "frames": [
+            17074,
+            17203
+          ],
+          "sample": "09:31.28"
+        },
+        {
+          "id": "NC084-2",
+          "frames": [
+            17203,
+            17365
+          ],
+          "sample": "09:36.13"
+        }
+      ]
+    },
+    {
+      "id": "NC085",
+      "frames": [
+        17365,
+        17621
+      ],
+      "time": "09:38.83",
+      "priority": "Full pass",
+      "voice": "When the voice comes back, it belongs to his mother. Her name is June. The storm has knocked the warehouse fence flat.",
+      "asset_work": "June’s warehouse reverse, broken fence",
+      "animation_work": "Stay with June once her voice returns and show the physical breach through the loading bay.",
+      "intervals": [
+        {
+          "id": "NC085-1",
+          "frames": [
+            17365,
+            17483
+          ],
+          "sample": "09:40.80"
+        },
+        {
+          "id": "NC085-2",
+          "frames": [
+            17483,
+            17621
+          ],
+          "sample": "09:45.07"
+        }
+      ]
+    },
+    {
+      "id": "NC086",
+      "frames": [
+        17621,
+        17859
+      ],
+      "time": "09:47.37",
+      "priority": "Full pass",
+      "voice": "The dead are in the loading bay. The twelve survivors have moved upstairs. There's a steel door between them and the stairs.",
+      "asset_work": "Loading bay to stairs layout, survivors and steel leaf",
+      "animation_work": "Place living people upstairs while the group below presses in. Preserve the threshold, stairs and barrier in one view.",
+      "intervals": [
+        {
+          "id": "NC086-1",
+          "frames": [
+            17621,
+            17731
+          ],
+          "sample": "09:49.20"
+        },
+        {
+          "id": "NC086-2",
+          "frames": [
+            17731,
+            17859
+          ],
+          "sample": "09:53.17"
+        }
+      ]
+    },
+    {
+      "id": "NC087",
+      "frames": [
+        17859,
+        18081
+      ],
+      "time": "09:55.30",
+      "priority": "Full pass",
+      "voice": "You ask how long it'll hold. June says, hang on. You hear a chair scrape. Then a heavy knock.",
+      "asset_work": "Chair drag, radio resting position, flexing door",
+      "animation_work": "Move June away from the radio, let chair legs scrape and show an impact moving the barricade.",
+      "intervals": [
+        {
+          "id": "NC087-1",
+          "frames": [
+            17859,
+            17979
+          ],
+          "sample": "09:57.30"
+        },
+        {
+          "id": "NC087-2",
+          "frames": [
+            17979,
+            18081
+          ],
+          "sample": "10:01.00"
+        }
+      ]
+    },
+    {
+      "id": "NC088",
+      "frames": [
+        18081,
+        18233
+      ],
+      "time": "10:02.70",
+      "priority": "Full pass",
+      "voice": "She comes back on. A little less time than when you asked.",
+      "asset_work": "Return-to-mic face pose",
+      "animation_work": "Use a short changed expression and slower return after the knock, then leave the pause intact.",
+      "intervals": [
+        {
+          "id": "NC088-1",
+          "frames": [
+            18081,
+            18156
+          ],
+          "sample": "10:03.95"
+        },
+        {
+          "id": "NC088-2",
+          "frames": [
+            18156,
+            18233
+          ],
+          "sample": "10:06.48"
+        }
+      ]
+    },
+    {
+      "id": "NC089",
+      "frames": [
+        18233,
+        18438
+      ],
+      "time": "10:07.77",
+      "priority": "Full pass",
+      "voice": "Nell spreads the drawing on the floor. There's something she didn't tell you about that tunnel.",
+      "asset_work": "Open floor plan, kneeling pairs, folded layer",
+      "animation_work": "Show Nell unfolding the second sheet with people around it. Motivate the explanatory cut from the physical page.",
+      "intervals": [
+        {
+          "id": "NC089-1",
+          "frames": [
+            18233,
+            18337
+          ],
+          "sample": "10:09.50"
+        },
+        {
+          "id": "NC089-2",
+          "frames": [
+            18337,
+            18438
+          ],
+          "sample": "10:12.92"
+        }
+      ]
+    },
+    {
+      "id": "NC090",
+      "frames": [
+        18438,
+        18711
+      ],
+      "time": "10:14.60",
+      "priority": "Full pass",
+      "voice": "There are two tunnels. One for water. One for people. The lower one flooded. The upper one was supposed to stay dry.",
+      "asset_work": "Two-level section with named exits",
+      "animation_work": "Keep the distinct lower blue channel. Join the upper passage to clear endpoints and show the elevation difference.",
+      "intervals": [
+        {
+          "id": "NC090-1",
+          "frames": [
+            18438,
+            18589
+          ],
+          "sample": "10:17.12"
+        },
+        {
+          "id": "NC090-2",
+          "frames": [
+            18589,
+            18711
+          ],
+          "sample": "10:21.67"
+        }
+      ]
+    },
+    {
+      "id": "NC091",
+      "frames": [
+        18711,
+        18894
+      ],
+      "time": "10:23.70",
+      "priority": "Full pass",
+      "voice": "But nine years ago a survey crew went down the upper tunnel and never came back through this door.",
+      "asset_work": "Historical survey crew with lamp cones",
+      "animation_work": "Replace a tiny solitary walker with a readable group disappearing around a bend. Establish which side is waiting.",
+      "intervals": [
+        {
+          "id": "NC091-1",
+          "frames": [
+            18711,
+            18802
+          ],
+          "sample": "10:25.22"
+        },
+        {
+          "id": "NC091-2",
+          "frames": [
+            18802,
+            18894
+          ],
+          "sample": "10:28.27"
+        }
+      ]
+    },
+    {
+      "id": "NC092",
+      "frames": [
+        18894,
+        19125
+      ],
+      "time": "10:29.80",
+      "priority": "Full pass",
+      "voice": "Nell was the last person to hear them. They rang the emergency bell. Her supervisor told her to wait for a pressure reading.",
+      "asset_work": "Past operator wardrobe, supervisor signal",
+      "animation_work": "Keep Nell as the listener during the order. Use a visibly earlier version of the station and the same wheel.",
+      "intervals": [
+        {
+          "id": "NC092-1",
+          "frames": [
+            18894,
+            18996
+          ],
+          "sample": "10:31.50"
+        },
+        {
+          "id": "NC092-2",
+          "frames": [
+            18996,
+            19125
+          ],
+          "sample": "10:35.35"
+        }
+      ]
+    },
+    {
+      "id": "NC093",
+      "frames": [
+        19125,
+        19391
+      ],
+      "time": "10:37.50",
+      "priority": "Full pass",
+      "voice": "By the time the dial reached zero, the ringing had stopped. Nell has spent nine years wondering what would have happened if she'd opened it sooner.",
+      "asset_work": "Zero dial, stopped hand, flashback lighting",
+      "animation_work": "Keep the hesitation. Ensure the number and needle agree. Match the exact camera angle to NC134.",
+      "intervals": [
+        {
+          "id": "NC093-1",
+          "frames": [
+            19125,
+            19261
+          ],
+          "sample": "10:39.77"
+        },
+        {
+          "id": "NC093-2",
+          "frames": [
+            19261,
+            19391
+          ],
+          "sample": "10:44.20"
+        }
+      ]
+    },
+    {
+      "id": "NC094",
+      "frames": [
+        19391,
+        19577
+      ],
+      "time": "10:46.37",
+      "priority": "Full pass",
+      "voice": "June cuts in. She knows what happened to that crew. One of them is sitting right next to her.",
+      "asset_work": "Shared microphone, second hand and sleeve",
+      "animation_work": "Let June turn and pass the handset to someone outside frame. Hold back the face until the greeting.",
+      "intervals": [
+        {
+          "id": "NC094-1",
+          "frames": [
+            19391,
+            19479
+          ],
+          "sample": "10:47.83"
+        },
+        {
+          "id": "NC094-2",
+          "frames": [
+            19479,
+            19577
+          ],
+          "sample": "10:50.93"
+        }
+      ]
+    },
+    {
+      "id": "NC095",
+      "frames": [
+        19577,
+        19714
+      ],
+      "time": "10:52.57",
+      "priority": "Full pass",
+      "voice": "A man's voice comes on. He says, hello, little sister.",
+      "asset_work": "Cup grip, eye and brow transition",
+      "animation_work": "Establish a grip through the handle. Shift only the eyes and shoulders before letting the fingers slacken.",
+      "intervals": [
+        {
+          "id": "NC095-1",
+          "frames": [
+            19577,
+            19714
+          ],
+          "sample": "10:54.85"
+        }
+      ]
+    },
+    {
+      "id": "NC096",
+      "frames": [
+        19714,
+        19872
+      ],
+      "time": "10:57.13",
+      "priority": "Full pass",
+      "voice": "Nell drops the cup she's holding. It rolls under the desk. Nobody picks it up.",
+      "asset_work": "Cup contact patch, handle collision, desk leg",
+      "animation_work": "Keep the accelerating drop and low angle. Let the handle cause a wobble, cast a floor shadow and let the cup pass behind the desk leg.",
+      "intervals": [
+        {
+          "id": "NC096-1",
+          "frames": [
+            19714,
+            19739
+          ],
+          "sample": "10:57.55"
+        },
+        {
+          "id": "NC096-2",
+          "frames": [
+            19739,
+            19756
+          ],
+          "sample": "10:58.25"
+        },
+        {
+          "id": "NC096-3",
+          "frames": [
+            19756,
+            19819
+          ],
+          "sample": "10:59.58"
+        },
+        {
+          "id": "NC096-4",
+          "frames": [
+            19819,
+            19872
+          ],
+          "sample": "11:01.52"
+        }
+      ]
+    },
+    {
+      "id": "NC097",
+      "frames": [
+        19872,
+        20160
+      ],
+      "time": "11:02.40",
+      "priority": "Full pass",
+      "voice": "The crew had found another exit. A hatch in the old canteen. The company told them the lock crew had been evacuated. Each side thought the other had left them.",
+      "asset_work": "Alternate hatch, short ladder and canteen reverse",
+      "animation_work": "Show people emerging into the canteen. A repeated tunnel diagram alone cannot establish where the crew survived.",
+      "intervals": [
+        {
+          "id": "NC097-1",
+          "frames": [
+            19872,
+            20015
+          ],
+          "sample": "11:04.78"
+        },
+        {
+          "id": "NC097-2",
+          "frames": [
+            20015,
+            20160
+          ],
+          "sample": "11:09.58"
+        }
+      ]
+    },
+    {
+      "id": "NC098",
+      "frames": [
+        20160,
+        20411
+      ],
+      "time": "11:12.00",
+      "priority": "Full pass",
+      "voice": "The bell came from the canteen end of the tunnel. A matching bell hangs below your stairs. A long steel rod connects the two ends.",
+      "asset_work": "Two distinct bell housings and anchored guides",
+      "animation_work": "Connect the section to real cellar and stair shots. Retain the revised axial motion and physically anchor the striker.",
+      "intervals": [
+        {
+          "id": "NC098-1",
+          "frames": [
+            20160,
+            20288
+          ],
+          "sample": "11:14.13"
+        },
+        {
+          "id": "NC098-2",
+          "frames": [
+            20288,
+            20411
+          ],
+          "sample": "11:18.32"
+        }
+      ]
+    },
+    {
+      "id": "NC099",
+      "frames": [
+        20411,
+        20639
+      ],
+      "time": "11:20.37",
+      "priority": "Full pass",
+      "voice": "If you pull the handle in the cellar, the bell rings here. It doesn't need power. It works even when the outside landing is underwater.",
+      "asset_work": "Moving striker, bell contact and vibration",
+      "animation_work": "Hold the exact contact for readability. Show the disconnected electrical path separately and let one pulse travel from the handle.",
+      "intervals": [
+        {
+          "id": "NC099-1",
+          "frames": [
+            20411,
+            20471
+          ],
+          "sample": "11:21.37"
+        },
+        {
+          "id": "NC099-2",
+          "frames": [
+            20471,
+            20639
+          ],
+          "sample": "11:25.17"
+        }
+      ]
+    },
+    {
+      "id": "NC100",
+      "frames": [
+        20639,
+        20757
+      ],
+      "time": "11:27.97",
+      "priority": "Full pass",
+      "voice": "You ask why June sent the spare bell instead of writing all that down.",
+      "asset_work": "Hand-held portable spare beside a drawing",
+      "animation_work": "Have the keeper examine the taped spare and gesture at the missing information.",
+      "intervals": [
+        {
+          "id": "NC100-1",
+          "frames": [
+            20639,
+            20757
+          ],
+          "sample": "11:29.93"
+        }
+      ]
+    },
+    {
+      "id": "NC101",
+      "frames": [
+        20757,
+        20894
+      ],
+      "time": "11:31.90",
+      "priority": "Full pass",
+      "voice": "She says she did. Three pages. In the green basket with the red lid.",
+      "asset_work": "Three sheets, red lid, June gesturing",
+      "animation_work": "Show the pages being packed in a short recalled insert. Carry the lid color into the underwater shot.",
+      "intervals": [
+        {
+          "id": "NC101-1",
+          "frames": [
+            20757,
+            20894
+          ],
+          "sample": "11:34.18"
+        }
+      ]
+    },
+    {
+      "id": "NC102",
+      "frames": [
+        20894,
+        21076
+      ],
+      "time": "11:36.47",
+      "priority": "Full pass",
+      "voice": "You look over the side at the river. Somewhere down there is a very useful set of instructions.",
+      "asset_work": "Underwater paper, suspended silt and red lid",
+      "animation_work": "The carrier is visible briefly. Add three trapped sheets and allow time for the visual joke.",
+      "intervals": [
+        {
+          "id": "NC102-1",
+          "frames": [
+            20894,
+            20985
+          ],
+          "sample": "11:37.98"
+        },
+        {
+          "id": "NC102-2",
+          "frames": [
+            20985,
+            21076
+          ],
+          "sample": "11:41.02"
+        }
+      ]
+    },
+    {
+      "id": "NC103",
+      "frames": [
+        21076,
+        21345
+      ],
+      "time": "11:42.53",
+      "priority": "Full pass",
+      "voice": "Day twenty-four. The warehouse crew gets down a back stairway into the cellar. But the storm has pushed the tide above the door on your side.",
+      "asset_work": "Rear stairs and twelve-person descent",
+      "animation_work": "Show the warehouse crew descending while the tide rises at the opposite hatch. The exterior keeper shot omits them.",
+      "intervals": [
+        {
+          "id": "NC103-1",
+          "frames": [
+            21076,
+            21209
+          ],
+          "sample": "11:44.75"
+        },
+        {
+          "id": "NC103-2",
+          "frames": [
+            21209,
+            21345
+          ],
+          "sample": "11:49.23"
+        }
+      ]
+    },
+    {
+      "id": "NC104",
+      "frames": [
+        21345,
+        21555
+      ],
+      "time": "11:51.50",
+      "priority": "Full pass",
+      "voice": "The pressure on the outer hatch pins it shut. The next tide low enough to expose it comes in thirty-six days.",
+      "asset_work": "Hatch latch, pressure vectors, calendar marker",
+      "animation_work": "Demonstrate why the hatch cannot move. Ground the wait of thirty-six days in a projected level curve.",
+      "intervals": [
+        {
+          "id": "NC104-1",
+          "frames": [
+            21345,
+            21453
+          ],
+          "sample": "11:53.30"
+        },
+        {
+          "id": "NC104-2",
+          "frames": [
+            21453,
+            21555
+          ],
+          "sample": "11:56.80"
+        }
+      ]
+    },
+    {
+      "id": "NC105",
+      "frames": [
+        21555,
+        21707
+      ],
+      "time": "11:58.50",
+      "priority": "Full pass",
+      "voice": "June has food. Her brother has the lamps you sent. They can wait in the dry tunnel.",
+      "asset_work": "Two working lamps, food and waiting group",
+      "animation_work": "Light the group in the dry tunnel. Keep the person holding the lamp identifiable and respect the dialogue ambiguity.",
+      "intervals": [
+        {
+          "id": "NC105-1",
+          "frames": [
+            21555,
+            21629
+          ],
+          "sample": "11:59.73"
+        },
+        {
+          "id": "NC105-2",
+          "frames": [
+            21629,
+            21707
+          ],
+          "sample": "12:02.27"
+        }
+      ]
+    },
+    {
+      "id": "NC106",
+      "frames": [
+        21707,
+        21900
+      ],
+      "time": "12:03.57",
+      "priority": "Full pass",
+      "voice": "There's just one thing. When they went downstairs, somebody followed them.",
+      "asset_work": "Single trailing shadow or figure",
+      "animation_work": "Replace the immediate crowd reveal with a lone follower entering after the group.",
+      "intervals": [
+        {
+          "id": "NC106-1",
+          "frames": [
+            21707,
+            21786
+          ],
+          "sample": "12:04.88"
+        },
+        {
+          "id": "NC106-2",
+          "frames": [
+            21786,
+            21900
+          ],
+          "sample": "12:08.10"
+        }
+      ]
+    },
+    {
+      "id": "NC107",
+      "frames": [
+        21900,
+        22150
+      ],
+      "time": "12:10.00",
+      "priority": "Full pass",
+      "voice": "It's the man from the loading bay. He's on the cellar side of the fire door. You can hear him hitting it through June's radio.",
+      "asset_work": "Cellar reverse, eye-height slot and knocking fist",
+      "animation_work": "Scale the follower to the actual slot. Show each impact from both sides of this door.",
+      "intervals": [
+        {
+          "id": "NC107-1",
+          "frames": [
+            21900,
+            22022
+          ],
+          "sample": "12:12.03"
+        },
+        {
+          "id": "NC107-2",
+          "frames": [
+            22022,
+            22150
+          ],
+          "sample": "12:16.20"
+        }
+      ]
+    },
+    {
+      "id": "NC108",
+      "frames": [
+        22150,
+        22368
+      ],
+      "time": "12:18.33",
+      "priority": "Full pass",
+      "voice": "One knock every few seconds. Then two sets of knocks. Then so many that June has to get right up against the microphone.",
+      "asset_work": "Multiple shadows, close microphone grip",
+      "animation_work": "Build from one source to several and have June bring the mic to her mouth. Tie the changed pose to the noise.",
+      "intervals": [
+        {
+          "id": "NC108-1",
+          "frames": [
+            22150,
+            22264
+          ],
+          "sample": "12:20.23"
+        },
+        {
+          "id": "NC108-2",
+          "frames": [
+            22264,
+            22368
+          ],
+          "sample": "12:23.87"
+        }
+      ]
+    },
+    {
+      "id": "NC109",
+      "frames": [
+        22368,
+        22603
+      ],
+      "time": "12:25.60",
+      "priority": "First",
+      "voice": "Her brother leads everyone deeper into the tunnel. There are six steel partitions along the way. They close each one behind them.",
+      "asset_work": "Six numbered partitions, receding group and hinges",
+      "animation_work": "The guide walks in place beside an oversized radio. Advance the crew in depth. Shut the doors in depth order behind them.",
+      "intervals": [
+        {
+          "id": "NC109-1",
+          "frames": [
+            22368,
+            22483
+          ],
+          "sample": "12:27.52"
+        },
+        {
+          "id": "NC109-2",
+          "frames": [
+            22483,
+            22603
+          ],
+          "sample": "12:31.43"
+        }
+      ]
+    },
+    {
+      "id": "NC110",
+      "frames": [
+        22603,
+        22804
+      ],
+      "time": "12:33.43",
+      "priority": "Full pass",
+      "voice": "At the third partition the radio cuts out. That's the last time you hear June's voice for a month.",
+      "asset_work": "Third-door radio cutoff and cabin match",
+      "animation_work": "Keep the device at hand scale or give it a clearly separate insert. Lose the signal at partition three and hold on the silent receiver.",
+      "intervals": [
+        {
+          "id": "NC110-1",
+          "frames": [
+            22603,
+            22700
+          ],
+          "sample": "12:35.05"
+        },
+        {
+          "id": "NC110-2",
+          "frames": [
+            22700,
+            22804
+          ],
+          "sample": "12:38.40"
+        }
+      ]
+    },
+    {
+      "id": "NC111",
+      "frames": [
+        22804,
+        23009
+      ],
+      "time": "12:40.13",
+      "priority": "First",
+      "voice": "Day thirty. Kit starts leaving his shoes at the top of the stairs. He says he wants to be ready.",
+      "asset_work": "Two correct-scale loose shoes, sock variants",
+      "animation_work": "The two red blocks dwarf the worn shoes. Remove the actual shoes from Kit’s feet and place them side by side on the tread.",
+      "intervals": [
+        {
+          "id": "NC111-1",
+          "frames": [
+            22804,
+            22905
+          ],
+          "sample": "12:41.82"
+        },
+        {
+          "id": "NC111-2",
+          "frames": [
+            22905,
+            23009
+          ],
+          "sample": "12:45.23"
+        }
+      ]
+    },
+    {
+      "id": "NC112",
+      "frames": [
+        23009,
+        23213
+      ],
+      "time": "12:46.97",
+      "priority": "Full pass",
+      "voice": "Day thirty-eight. The wind changes. All the floating wreckage in the harbor piles up against your sea gate.",
+      "asset_work": "Wind flag, debris rafts, sea gate",
+      "animation_work": "Show the wind reverse and recognizable debris pile against the gate. The standard keeper wide has no visible accumulation.",
+      "intervals": [
+        {
+          "id": "NC112-1",
+          "frames": [
+            23009,
+            23107
+          ],
+          "sample": "12:48.60"
+        },
+        {
+          "id": "NC112-2",
+          "frames": [
+            23107,
+            23213
+          ],
+          "sample": "12:52.00"
+        }
+      ]
+    },
+    {
+      "id": "NC113",
+      "frames": [
+        23213,
+        23429
+      ],
+      "time": "12:53.77",
+      "priority": "First",
+      "voice": "That includes the little white fishing boat. The cabin window is broken. The man who used to be inside it is gone.",
+      "asset_work": "Full grounded boat with hinged damaged pane",
+      "animation_work": "Keep the occupant absent. Establish the damaged boat at the gate before cutting into the window. Preserve the break in NC129–133.",
+      "intervals": [
+        {
+          "id": "NC113-1",
+          "frames": [
+            23213,
+            23315
+          ],
+          "sample": "12:55.47"
+        },
+        {
+          "id": "NC113-2",
+          "frames": [
+            23315,
+            23429
+          ],
+          "sample": "12:59.07"
+        }
+      ]
+    },
+    {
+      "id": "NC114",
+      "frames": [
+        23429,
+        23643
+      ],
+      "time": "13:00.97",
+      "priority": "Full pass",
+      "voice": "You find him on the service ladder that evening. His jacket is caught on a rung. His feet are still trying to walk.",
+      "asset_work": "Tension fold, jacket anchor, slack legs",
+      "animation_work": "Expose the snag in an insert. Keep the creature’s weight below the trapped shoulder and clear of support.",
+      "intervals": [
+        {
+          "id": "NC114-1",
+          "frames": [
+            23429,
+            23640
+          ],
+          "sample": "13:04.48"
+        },
+        {
+          "id": "NC114-2",
+          "frames": [
+            23640,
+            23643
+          ],
+          "sample": "13:08.05"
+        }
+      ]
+    },
+    {
+      "id": "NC115",
+      "frames": [
+        23643,
+        23871
+      ],
+      "time": "13:08.10",
+      "priority": "First",
+      "voice": "You fold the ladder up from the deck. The jacket tears. He drops into the tide and disappears under the walkway.",
+      "asset_work": "Hinge, winch or handle, cloth tear and splash",
+      "animation_work": "Keep the operator visible on top of the deck until release. Rotate the jacket attachment with the ladder and leave torn cloth behind.",
+      "intervals": [
+        {
+          "id": "NC115-1",
+          "frames": [
+            23643,
+            23742
+          ],
+          "sample": "13:09.75"
+        },
+        {
+          "id": "NC115-2",
+          "frames": [
+            23742,
+            23871
+          ],
+          "sample": "13:13.55"
+        }
+      ]
+    },
+    {
+      "id": "NC116",
+      "frames": [
+        23871,
+        24064
+      ],
+      "time": "13:15.70",
+      "priority": "Full pass",
+      "voice": "That's when you realize something. Every dead person who walked off that pier is still down there.",
+      "asset_work": "Underwater crowd against the wall",
+      "animation_work": "Use a cut beneath the walkway to show the accumulated figures. Replaying a walking crowd on land misses the discovery.",
+      "intervals": [
+        {
+          "id": "NC116-1",
+          "frames": [
+            23871,
+            23969
+          ],
+          "sample": "13:17.33"
+        },
+        {
+          "id": "NC116-2",
+          "frames": [
+            23969,
+            24064
+          ],
+          "sample": "13:20.55"
+        }
+      ]
+    },
+    {
+      "id": "NC117",
+      "frames": [
+        24064,
+        24302
+      ],
+      "time": "13:22.13",
+      "priority": "Full pass",
+      "voice": "For weeks the current has been sweeping them against the lock wall. In two days the water drops low enough to uncover the first steps.",
+      "asset_work": "Current streaks, lodged debris and tidal stairs",
+      "animation_work": "Show the direction of drift toward the wall. Reveal the first steps using a single water mask across the full view.",
+      "intervals": [
+        {
+          "id": "NC117-1",
+          "frames": [
+            24064,
+            24183
+          ],
+          "sample": "13:24.12"
+        },
+        {
+          "id": "NC117-2",
+          "frames": [
+            24183,
+            24302
+          ],
+          "sample": "13:28.08"
+        }
+      ]
+    },
+    {
+      "id": "NC118",
+      "frames": [
+        24302,
+        24475
+      ],
+      "time": "13:30.07",
+      "priority": "Full pass",
+      "voice": "On day sixty it'll uncover the door. And everything standing in front of it.",
+      "asset_work": "Projected low-water elevation",
+      "animation_work": "Show the soon-exposed hatch and the bodies before it together. A plan view hides their vertical relationship.",
+      "intervals": [
+        {
+          "id": "NC118-1",
+          "frames": [
+            24302,
+            24396
+          ],
+          "sample": "13:31.63"
+        },
+        {
+          "id": "NC118-2",
+          "frames": [
+            24396,
+            24475
+          ],
+          "sample": "13:34.52"
+        }
+      ]
+    },
+    {
+      "id": "NC119",
+      "frames": [
+        24475,
+        24728
+      ],
+      "time": "13:35.83",
+      "priority": "Full pass",
+      "voice": "Day fifty-nine. You spend the afternoon watching the water fall. At sunset, the first head breaks the surface.",
+      "asset_work": "Fixed waterline view, first head and ripple",
+      "animation_work": "Keep sunset and the first emergence. Frame closer so the displacement is legible.",
+      "intervals": [
+        {
+          "id": "NC119-1",
+          "frames": [
+            24475,
+            24594
+          ],
+          "sample": "13:37.82"
+        },
+        {
+          "id": "NC119-2",
+          "frames": [
+            24594,
+            24728
+          ],
+          "sample": "13:42.03"
+        }
+      ]
+    },
+    {
+      "id": "NC120",
+      "frames": [
+        24728,
+        24925
+      ],
+      "time": "13:44.27",
+      "priority": "Full pass",
+      "voice": "Then another. By midnight you count eighty-three. A solid crowd between you and the hatch.",
+      "asset_work": "Dense landing bank and distant pier silhouettes",
+      "animation_work": "Build the 83-person obstruction separately from the pier. Keep the exit visible behind them and avoid the stock marching shot.",
+      "intervals": [
+        {
+          "id": "NC120-1",
+          "frames": [
+            24728,
+            24841
+          ],
+          "sample": "13:46.15"
+        },
+        {
+          "id": "NC120-2",
+          "frames": [
+            24841,
+            24925
+          ],
+          "sample": "13:49.43"
+        }
+      ]
+    },
+    {
+      "id": "NC121",
+      "frames": [
+        24925,
+        25169
+      ],
+      "time": "13:50.83",
+      "priority": "First",
+      "voice": "The electric alarm on the stairs keeps shorting in the spray. You cut the wire. At two in the morning you fall asleep in the chair.",
+      "asset_work": "Active circuit, spray, cutter grip and chair",
+      "animation_work": "Show spray causing a short, the physical cut and exhausted sleep. Match the resulting ends to NC006.",
+      "intervals": [
+        {
+          "id": "NC121-1",
+          "frames": [
+            24925,
+            25044
+          ],
+          "sample": "13:52.82"
+        },
+        {
+          "id": "NC121-2",
+          "frames": [
+            25044,
+            25169
+          ],
+          "sample": "13:56.88"
+        }
+      ]
+    },
+    {
+      "id": "NC122",
+      "frames": [
+        25169,
+        25415
+      ],
+      "time": "13:58.97",
+      "priority": "Full pass",
+      "voice": "One hour later the bell rings. Twice. Then three times. Just like June's brother said it would.",
+      "asset_work": "Fixed mechanical bell and returning view",
+      "animation_work": "Repeat the opening composition and ring intervals. Keep the bell mounted at the stairs rather than enlarging it beside the keeper.",
+      "intervals": [
+        {
+          "id": "NC122-1",
+          "frames": [
+            25169,
+            25300
+          ],
+          "sample": "14:01.15"
+        },
+        {
+          "id": "NC122-2",
+          "frames": [
+            25300,
+            25415
+          ],
+          "sample": "14:05.25"
+        }
+      ]
+    },
+    {
+      "id": "NC123",
+      "frames": [
+        25415,
+        25546
+      ],
+      "time": "14:07.17",
+      "priority": "Full pass",
+      "voice": "This time, you know who's pulling the handle.",
+      "asset_work": "Cellar caller, handle grip and response",
+      "animation_work": "Cut to the person pulling the handle before the keeper’s recognition. Keep the electrical alarm inactive.",
+      "intervals": [
+        {
+          "id": "NC123-1",
+          "frames": [
+            25415,
+            25546
+          ],
+          "sample": "14:09.35"
+        }
+      ]
+    },
+    {
+      "id": "NC124",
+      "frames": [
+        25546,
+        25857
+      ],
+      "time": "14:11.53",
+      "priority": "Full pass",
+      "voice": "Day sixty. Three in the morning. The tide is still dropping. In forty minutes the hatch will clear the water.",
+      "asset_work": "Forty-minute water mark overlay",
+      "animation_work": "Place the remaining drop against the actual hatch. Keep the clock and waterline in the same composition.",
+      "intervals": [
+        {
+          "id": "NC124-1",
+          "frames": [
+            25546,
+            25701
+          ],
+          "sample": "14:14.12"
+        },
+        {
+          "id": "NC124-2",
+          "frames": [
+            25701,
+            25857
+          ],
+          "sample": "14:19.30"
+        }
+      ]
+    },
+    {
+      "id": "NC125",
+      "frames": [
+        25857,
+        26155
+      ],
+      "time": "14:21.90",
+      "priority": "Full pass",
+      "voice": "Eighty-three dead people on the landing. Another thousand on the pier. And twelve people behind a steel door waiting for you to open it.",
+      "asset_work": "Three-zone master view",
+      "animation_work": "Locate the blocked landing, distant pier and twelve inside in a coherent section. Keep the counts tied to their locations.",
+      "intervals": [
+        {
+          "id": "NC125-1",
+          "frames": [
+            25857,
+            26013
+          ],
+          "sample": "14:24.50"
+        },
+        {
+          "id": "NC125-2",
+          "frames": [
+            26013,
+            26155
+          ],
+          "sample": "14:29.47"
+        }
+      ]
+    },
+    {
+      "id": "NC126",
+      "frames": [
+        26155,
+        26457
+      ],
+      "time": "14:31.83",
+      "priority": "Full pass",
+      "voice": "Nell picks up the brass bell June sent. She walks to the far end of the deck, holds it over the railing, and gives it one good swing.",
+      "asset_work": "Taped spare, side grip and rail",
+      "animation_work": "Show Nell carrying it to the far end, leaning over and swinging once. Stop the pendulum after the action.",
+      "intervals": [
+        {
+          "id": "NC126-1",
+          "frames": [
+            26155,
+            26280
+          ],
+          "sample": "14:33.92"
+        },
+        {
+          "id": "NC126-2",
+          "frames": [
+            26280,
+            26457
+          ],
+          "sample": "14:38.95"
+        }
+      ]
+    },
+    {
+      "id": "NC127",
+      "frames": [
+        26457,
+        26738
+      ],
+      "time": "14:41.90",
+      "priority": "First",
+      "voice": "The heads below you turn. A few take a step. Then the tunnel bell rings again. They turn straight back.",
+      "asset_work": "Two directional turn poses and landing edge",
+      "animation_work": "Show heads turn toward Nell, the first feet move, then bodies reverse to the fixed bell. Cut back from the ringing bell to prove the reversal.",
+      "intervals": [
+        {
+          "id": "NC127-1",
+          "frames": [
+            26457,
+            26520
+          ],
+          "sample": "14:42.95"
+        },
+        {
+          "id": "NC127-2",
+          "frames": [
+            26520,
+            26610
+          ],
+          "sample": "14:45.50"
+        },
+        {
+          "id": "NC127-3",
+          "frames": [
+            26610,
+            26738
+          ],
+          "sample": "14:49.13"
+        }
+      ]
+    },
+    {
+      "id": "NC128",
+      "frames": [
+        26738,
+        27005
+      ],
+      "time": "14:51.27",
+      "priority": "Full pass",
+      "voice": "You need the sound to move. Kit looks at the empty trolley wheel above the cabin. Then he looks at the fishing boat.",
+      "asset_work": "Unloaded trolley pulley and damaged vessel reverse",
+      "animation_work": "Kit’s second look needs an immediate target. Match to the boat and keep its broken pane visible.",
+      "intervals": [
+        {
+          "id": "NC128-1",
+          "frames": [
+            26738,
+            26868
+          ],
+          "sample": "14:53.43"
+        },
+        {
+          "id": "NC128-2",
+          "frames": [
+            26868,
+            27005
+          ],
+          "sample": "14:57.88"
+        }
+      ]
+    },
+    {
+      "id": "NC129",
+      "frames": [
+        27005,
+        27272
+      ],
+      "time": "15:00.17",
+      "priority": "First",
+      "voice": "You still have the boat. You still have the mail line. And for the first time in two months the river is running hard out to sea.",
+      "asset_work": "Persistent damaged hull, surviving line and outbound current",
+      "animation_work": "The closed-looking window bank loses NC113’s damage. Keep the loose frame legible, show the mail line and the flow direction.",
+      "intervals": [
+        {
+          "id": "NC129-1",
+          "frames": [
+            27005,
+            27135
+          ],
+          "sample": "15:02.33"
+        },
+        {
+          "id": "NC129-2",
+          "frames": [
+            27135,
+            27272
+          ],
+          "sample": "15:06.78"
+        }
+      ]
+    },
+    {
+      "id": "NC130",
+      "frames": [
+        27272,
+        27540
+      ],
+      "time": "15:09.07",
+      "priority": "First",
+      "voice": "Nell hangs the spare bell from the mast. Kit ties the clapper to the loose window frame. Every time the boat rolls, the frame swings.",
+      "asset_work": "Mast hanger, clapper eye, hinged pane and planted crew",
+      "animation_work": "Keep both helpers. Draw the fastening and slack-to-taut motion. Pin both boots to the rolling deck and isolate the clapper strike.",
+      "intervals": [
+        {
+          "id": "NC130-1",
+          "frames": [
+            27272,
+            27336
+          ],
+          "sample": "15:10.13"
+        },
+        {
+          "id": "NC130-2",
+          "frames": [
+            27336,
+            27360
+          ],
+          "sample": "15:11.60"
+        },
+        {
+          "id": "NC130-3",
+          "frames": [
+            27360,
+            27450
+          ],
+          "sample": "15:13.50"
+        },
+        {
+          "id": "NC130-4",
+          "frames": [
+            27450,
+            27540
+          ],
+          "sample": "15:16.50"
+        }
+      ]
+    },
+    {
+      "id": "NC131",
+      "frames": [
+        27540,
+        27717
+      ],
+      "time": "15:18.00",
+      "priority": "First",
+      "voice": "The first ring brings six of them off the stairs. The next brings twenty.",
+      "asset_work": "Six and twenty distinct descent paths",
+      "animation_work": "Preserve staggered starts. Spread movement down the actual stairs and ramp. The group compresses too soon and hides the second departure.",
+      "intervals": [
+        {
+          "id": "NC131-1",
+          "frames": [
+            27540,
+            27565
+          ],
+          "sample": "15:18.42"
+        },
+        {
+          "id": "NC131-2",
+          "frames": [
+            27565,
+            27644
+          ],
+          "sample": "15:20.15"
+        },
+        {
+          "id": "NC131-3",
+          "frames": [
+            27644,
+            27717
+          ],
+          "sample": "15:22.68"
+        }
+      ]
+    },
+    {
+      "id": "NC132",
+      "frames": [
+        27717,
+        27995
+      ],
+      "time": "15:23.90",
+      "priority": "First",
+      "voice": "You let the line run through your hands. The fishing boat drifts along the outside of the wall. Thirty yards. Sixty. Ninety.",
+      "asset_work": "Glove rope channel, bow fairlead and yard marks",
+      "animation_work": "Route the line through both palms and a bow fitting, away from the roof. Feed it hand over hand and keep followers advancing.",
+      "intervals": [
+        {
+          "id": "NC132-1",
+          "frames": [
+            27717,
+            27853
+          ],
+          "sample": "15:26.17"
+        },
+        {
+          "id": "NC132-2",
+          "frames": [
+            27853,
+            27995
+          ],
+          "sample": "15:30.80"
+        }
+      ]
+    },
+    {
+      "id": "NC133",
+      "frames": [
+        27995,
+        28264
+      ],
+      "time": "15:33.17",
+      "priority": "First",
+      "voice": "The crowd follows the sound right down the sloping ramp. The last few vanish under the water, still reaching for that little white boat.",
+      "asset_work": "Ramp in depth, submerged silhouettes, local foam",
+      "animation_work": "Most travel is over before this line. Retain walkers on the slope through the phrase, then occlude feet, hips, shoulders and last fingers.",
+      "intervals": [
+        {
+          "id": "NC133-1",
+          "frames": [
+            27995,
+            28127
+          ],
+          "sample": "15:35.37"
+        },
+        {
+          "id": "NC133-2",
+          "frames": [
+            28127,
+            28264
+          ],
+          "sample": "15:39.85"
+        }
+      ]
+    },
+    {
+      "id": "NC134",
+      "frames": [
+        28264,
+        28478
+      ],
+      "time": "15:42.13",
+      "priority": "First",
+      "voice": "The gauge touches zero. Nell's hand is on the wheel. This time nobody tells her to wait.",
+      "asset_work": "Hand-over-hand wheel cycle and latch",
+      "animation_work": "Keep zero. Stop the profile foot cycle. Regrip around the near arc before the elbows straighten. Show the latch releasing.",
+      "intervals": [
+        {
+          "id": "NC134-1",
+          "frames": [
+            28264,
+            28309
+          ],
+          "sample": "15:42.88"
+        },
+        {
+          "id": "NC134-2",
+          "frames": [
+            28309,
+            28343
+          ],
+          "sample": "15:44.20"
+        },
+        {
+          "id": "NC134-3",
+          "frames": [
+            28343,
+            28478
+          ],
+          "sample": "15:47.02"
+        }
+      ]
+    },
+    {
+      "id": "NC135",
+      "frames": [
+        28478,
+        28741
+      ],
+      "time": "15:49.27",
+      "priority": "First",
+      "voice": "The hatch opens. A work lamp shines straight into your eyes. A man with a gray beard steps through and pulls Nell into his arms.",
+      "asset_work": "Lamp grip and paired adult embrace",
+      "animation_work": "Have the brother cross the sill carrying the light. Lower it visibly, close the distance, turn shoulders inward and settle into a two-arm hug.",
+      "intervals": [
+        {
+          "id": "NC135-1",
+          "frames": [
+            28478,
+            28500
+          ],
+          "sample": "15:49.63"
+        },
+        {
+          "id": "NC135-2",
+          "frames": [
+            28500,
+            28620
+          ],
+          "sample": "15:52.00"
+        },
+        {
+          "id": "NC135-3",
+          "frames": [
+            28620,
+            28741
+          ],
+          "sample": "15:56.02"
+        }
+      ]
+    },
+    {
+      "id": "NC136",
+      "frames": [
+        28741,
+        28911
+      ],
+      "time": "15:58.03",
+      "priority": "First",
+      "voice": "Kit is halfway down the stairs before his mother even sees him. He's wearing one shoe.",
+      "asset_work": "Stair camera, sock and shoe, kneeling reunion",
+      "animation_work": "Restore headroom at the first tread. Show real knee compression and June discovering Kit late. Separate forearms from his face in the hug.",
+      "intervals": [
+        {
+          "id": "NC136-1",
+          "frames": [
+            28741,
+            28770
+          ],
+          "sample": "15:58.52"
+        },
+        {
+          "id": "NC136-2",
+          "frames": [
+            28770,
+            28830
+          ],
+          "sample": "16:00.00"
+        },
+        {
+          "id": "NC136-3",
+          "frames": [
+            28830,
+            28890
+          ],
+          "sample": "16:02.00"
+        },
+        {
+          "id": "NC136-4",
+          "frames": [
+            28890,
+            28911
+          ],
+          "sample": "16:03.35"
+        }
+      ]
+    },
+    {
+      "id": "NC137",
+      "frames": [
+        28911,
+        29148
+      ],
+      "time": "16:03.70",
+      "priority": "First",
+      "voice": "At sunrise you count twenty-four people in the cabin. For the first time in sixty days, you're off duty.",
+      "asset_work": "Seated cast sheets, benches, grouped dawn interior",
+      "animation_work": "Replace the eight-by-three standing layout. Seat some people, stagger others around shared activities and light them from the same sunrise.",
+      "intervals": [
+        {
+          "id": "NC137-1",
+          "frames": [
+            28911,
+            29033
+          ],
+          "sample": "16:05.73"
+        },
+        {
+          "id": "NC137-2",
+          "frames": [
+            29033,
+            29148
+          ],
+          "sample": "16:09.68"
+        }
+      ]
+    },
+    {
+      "id": "NC138",
+      "frames": [
+        29148,
+        29398
+      ],
+      "time": "16:11.60",
+      "priority": "Full pass",
+      "voice": "June puts a sandwich on the desk. You ask if she's got mustard. She laughs. Then the radio comes alive.",
+      "asset_work": "Desk contact, sandwich handoff and laugh",
+      "animation_work": "Show June sliding the food into frame. Match the earlier exchange and animate the laugh before the interruption.",
+      "intervals": [
+        {
+          "id": "NC138-1",
+          "frames": [
+            29148,
+            29283
+          ],
+          "sample": "16:13.85"
+        },
+        {
+          "id": "NC138-2",
+          "frames": [
+            29283,
+            29398
+          ],
+          "sample": "16:18.02"
+        }
+      ]
+    },
+    {
+      "id": "NC139",
+      "frames": [
+        29398,
+        29590
+      ],
+      "time": "16:19.93",
+      "priority": "Full pass",
+      "voice": "It's the operator at the next lock, eight miles down the coast. He wants to know if you've lost a white fishing boat.",
+      "asset_work": "Radio tether, second lock view",
+      "animation_work": "Establish the distant caller by a visual change of location or a receiver insert. Keep the radio at believable scale in shared shots.",
+      "intervals": [
+        {
+          "id": "NC139-1",
+          "frames": [
+            29398,
+            29483
+          ],
+          "sample": "16:21.35"
+        },
+        {
+          "id": "NC139-2",
+          "frames": [
+            29483,
+            29590
+          ],
+          "sample": "16:24.55"
+        }
+      ]
+    },
+    {
+      "id": "NC140",
+      "frames": [
+        29590,
+        29739
+      ],
+      "time": "16:26.33",
+      "priority": "Full pass",
+      "voice": "You tell him yes. He asks if you could please come and get it.",
+      "asset_work": "Listening keeper, delayed response",
+      "animation_work": "Animate a slight puzzled eye move, then hold through the pause. Avoid a premature view of the boat.",
+      "intervals": [
+        {
+          "id": "NC140-1",
+          "frames": [
+            29590,
+            29668
+          ],
+          "sample": "16:27.63"
+        },
+        {
+          "id": "NC140-2",
+          "frames": [
+            29668,
+            29739
+          ],
+          "sample": "16:30.12"
+        }
+      ]
+    },
+    {
+      "id": "NC141",
+      "frames": [
+        29739,
+        30030
+      ],
+      "time": "16:31.30",
+      "priority": "First",
+      "voice": "There's a pause. Then he says, it's been going around in circles for twenty minutes. And it's bringing half the city with it.",
+      "asset_work": "Detailed overhead Minnow, tapered foam and shoreline groups",
+      "animation_work": "Keep the tangent rotation. Generate a fading wake from prior stern positions. Break the dotted ellipse and spaced queue into disturbed water and uneven groups.",
+      "intervals": [
+        {
+          "id": "NC141-1",
+          "frames": [
+            29739,
+            29886
+          ],
+          "sample": "16:33.75"
+        },
+        {
+          "id": "NC141-2",
+          "frames": [
+            29886,
+            30030
+          ],
+          "sample": "16:38.60"
+        }
+      ]
+    }
+  ]
+}

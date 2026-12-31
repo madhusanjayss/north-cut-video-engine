@@ -1,0 +1,142 @@
+{
+  "01_12.bvh": {
+    "sha256": "90f247374acd8f39b2fd41fa6da689f1180600825347e5e7c3e133434c6c07e5",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/001/01_12.bvh"
+  },
+  "02_01.bvh": {
+    "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/002/02_01.bvh"
+  },
+  "02_03.bvh": {
+    "sha256": "6f4d38b92b041221030de2e1058903e0f7a8fa08f9c6c9efabf7df9a128011ac",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/002/02_03.bvh"
+  },
+  "120_08.bvh": {
+    "sha256": "2a26e3946fbd4eadd767996449cc99900e5f71ba9c7b02813409f9656d27e253",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/120/120_08.bvh"
+  },
+  "13_01.bvh": {
+    "sha256": "f9e1fa1da61569a14ca8ecd7bd7782e02a55e6189351148e958c9b75ab89889f",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/013/13_01.bvh"
+  },
+  "13_27.bvh": {
+    "sha256": "a39a336da6aedd372ea4f129f02a634a775853a92786510fad5a2a64356ad3ed",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/013/13_27.bvh"
+  },
+  "13_33.bvh": {
+    "sha256": "8ec161c5a4c7b87928fef64bee383f353ab34da511b7285b960f19affa13fe56",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/013/13_33.bvh"
+  },
+  "77_05.bvh": {
+    "sha256": "767a9a7937c8b7631197d68316e92447246f726bf8050394311c167f87516d29",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/077/77_05.bvh"
+  },
+  "81_05.bvh": {
+    "sha256": "de960294dea18c5b3d63dc3e9c7a38abe47323ce99bce573cc3abdc2c940c194",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/081/81_05.bvh"
+  },
+  "91_09.bvh": {
+    "sha256": "250d9e6c6773c4b8cdf5358789c899c1b79c0d9595d96741bf539b3ce0646f7b",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/091/91_09.bvh"
+  },
+  "READMEFIRST.txt": {
+    "sha256": "8e6fe2e640b3728ef2e43e722cb5ae9cdf0010028c0517c4226ed165f9037930",
+    "terms": "CMU use terms per READMEFIRST.txt",
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/READMEFIRST.txt"
+  },
+  "climb-ladder.glb": {
+    "sha256": "8670c655c2122ab9c7e17e1e6ba491e520a7686979fbc5cee9bd94c8e02a4a6f",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/climb-ladder.glb"
+  },
+  "crouch-walk.glb": {
+    "sha256": "2586c27cc4bc67b574ba35b5d95653493e6747a8f1275f65ad56a5ca8ba0ce4a",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/crouch-walk.glb"
+  },
+  "idle-listening.glb": {
+    "sha256": "baf99e376c145322be3a4132603df41c9a125ec603df9f116beaca0011d20f81",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/idle-listening.glb"
+  },
+  "idle-subtle.glb": {
+    "sha256": "847e7940489504963800a04c5c25fdf29532b5f92064154c8a8cc87c74bdea30",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/idle-subtle.glb"
+  },
+  "idle-talking.glb": {
+    "sha256": "d955f598b772c2de5832ed33178d7106e7f15251db1a0ca425626325fe6492c9",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/idle-talking.glb"
+  },
+  "push.glb": {
+    "sha256": "8dd37dfe212f06a94cffbe29dd319f7030741b7892551a584ff687af8cb4e0c7",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/push.glb"
+  },
+  "rope-pull.glb": {
+    "sha256": "607c859ba973964631575fb505e5c45ba9f7184b332c1586401f8a7833ddee00",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/rope-pull.glb"
+  },
+  "run-female.glb": {
+    "sha256": "24f4fbe93f6be857e77a517b3d2c1bc5f5c21b2c7dc11099658e2b4590c8752f",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/run-female.glb"
+  },
+  "sitting-idle.glb": {
+    "sha256": "f727f07d89165bba6baf07eaf93ddb0e68606845c20feaa239f9dac08aa2dc6e",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/sitting-idle.glb"
+  },
+  "sitting-talking.glb": {
+    "sha256": "281c7bef4e56386282a771d475c642fb4ebf06662afbbc13832eff06871bdca3",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/sitting-talking.glb"
+  },
+  "walk-carry.glb": {
+    "sha256": "6e1c3261d8655016d26abf746c7b8a4e5a052e8dafe65dee0be9b0ec12251678",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/walk-carry.glb"
+  },
+  "walk-formal.glb": {
+    "sha256": "ce6aafaf7fe2014f162054c80aa0fb0734a4e48ca833b1a8f63323297458aa81",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/walk-formal.glb"
+  },
+  "walk-stealth.glb": {
+    "sha256": "ba4e0eff99f9bd80f6aa9dd7a8c9675a74611504ac68788846180967193f564c",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/walk-stealth.glb"
+  },
+  "walk.glb": {
+    "sha256": "c961d6dd99856f597ef6f4d986260b5636fb55e8132ff6d0a3765cd8a34aeef1",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/walk.glb"
+  },
+  "zombie-scratch.glb": {
+    "sha256": "58a72d808ed835d2746e530c59da0d0e81b06be39c46d7b5af3c632a2c06af8b",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/zombie-scratch.glb"
+  },
+  "zombie-walk-2.glb": {
+    "sha256": "4c7de1001cf76f04ed0dd9ed5647a73132a67fe2b9b243bb1001fcd85d09059a",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/zombie-walk-2.glb"
+  },
+  "zombie-walk.glb": {
+    "sha256": "954af888226e8b85da991354e5950287027a8b7874e5a7da3410b1859ff259d4",
+    "terms": "CC0 per https://mesh2motion.org/",
+    "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations/zombie-walk.glb"
+  }
+}

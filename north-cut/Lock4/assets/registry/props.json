@@ -1,0 +1,5260 @@
+[
+  {
+    "id": "prop.coin",
+    "name": "coin",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.banknote",
+    "name": "banknote",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.wallet",
+    "name": "wallet",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.piggy_bank",
+    "name": "piggy bank",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.credit_card",
+    "name": "credit card",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cash_register",
+    "name": "cash register",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.atm",
+    "name": "atm",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.safe",
+    "name": "safe",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.money_bag",
+    "name": "money bag",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.gold_bar",
+    "name": "gold bar",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.price_tag",
+    "name": "price tag",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.receipt",
+    "name": "receipt",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bill",
+    "name": "bill",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.contract",
+    "name": "contract",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.salary_envelope",
+    "name": "salary envelope",
+    "type": "prop",
+    "tags": [
+      "money",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.smartphone",
+    "name": "smartphone",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "off",
+      "on",
+      "ringing",
+      "calling",
+      "notification",
+      "active",
+      "phone"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "off",
+      "on",
+      "ringing",
+      "calling",
+      "notification",
+      "active"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.laptop",
+    "name": "laptop",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.desktop",
+    "name": "desktop",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "off",
+      "booting",
+      "active",
+      "warning",
+      "error"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "off",
+      "booting",
+      "active",
+      "warning",
+      "error"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.monitor",
+    "name": "monitor",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.keyboard",
+    "name": "keyboard",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mouse",
+    "name": "mouse",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.headphones",
+    "name": "headphones",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.router",
+    "name": "router",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.server",
+    "name": "server",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.chip",
+    "name": "chip",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.robot_arm",
+    "name": "robot arm",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.robot",
+    "name": "robot",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.security_camera",
+    "name": "security camera",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.wifi",
+    "name": "wifi",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cloud_server",
+    "name": "cloud server",
+    "type": "prop",
+    "tags": [
+      "technology",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bed",
+    "name": "bed",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.sofa",
+    "name": "sofa",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.table",
+    "name": "table",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.chair",
+    "name": "chair",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.clock",
+    "name": "clock",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.television",
+    "name": "television",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.fridge",
+    "name": "fridge",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cupboard",
+    "name": "cupboard",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.lamp",
+    "name": "lamp",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mirror",
+    "name": "mirror",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.books",
+    "name": "books",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.washer",
+    "name": "washer",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.alarm_clock",
+    "name": "alarm clock",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.fan",
+    "name": "fan",
+    "type": "prop",
+    "tags": [
+      "home",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.door",
+    "name": "door",
+    "type": "prop",
+    "tags": [
+      "home",
+      "closed",
+      "opening",
+      "open",
+      "closing",
+      "locked"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "closed",
+      "opening",
+      "open",
+      "closing",
+      "locked"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bread",
+    "name": "bread",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.milk",
+    "name": "milk",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.eggs",
+    "name": "eggs",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.rice",
+    "name": "rice",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.carrot",
+    "name": "carrot",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.apple",
+    "name": "apple",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.water",
+    "name": "water",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.coffee",
+    "name": "coffee",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pizza",
+    "name": "pizza",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.burger",
+    "name": "burger",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.basket",
+    "name": "basket",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.trolley",
+    "name": "trolley",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.shelf",
+    "name": "shelf",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.box",
+    "name": "box",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bag",
+    "name": "bag",
+    "type": "prop",
+    "tags": [
+      "food",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.desk",
+    "name": "desk",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.office_chair",
+    "name": "office chair",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.printer",
+    "name": "printer",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.documents",
+    "name": "documents",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.briefcase",
+    "name": "briefcase",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.whiteboard",
+    "name": "whiteboard",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.presentation",
+    "name": "presentation",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cabinet",
+    "name": "cabinet",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.notice_board",
+    "name": "notice board",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.calculator",
+    "name": "calculator",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.calendar",
+    "name": "calendar",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.meeting_table",
+    "name": "meeting table",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.office_phone",
+    "name": "office phone",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.id_card",
+    "name": "id card",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.nameplate",
+    "name": "nameplate",
+    "type": "prop",
+    "tags": [
+      "office",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.car",
+    "name": "car",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.taxi",
+    "name": "taxi",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bus",
+    "name": "bus",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bicycle",
+    "name": "bicycle",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.motorcycle",
+    "name": "motorcycle",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.truck",
+    "name": "truck",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.train",
+    "name": "train",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.traffic_light",
+    "name": "traffic light",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "red",
+      "yellow",
+      "green"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.road_sign",
+    "name": "road sign",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.barrier",
+    "name": "barrier",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.parking",
+    "name": "parking",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.fuel",
+    "name": "fuel",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.crossing",
+    "name": "crossing",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.railway",
+    "name": "railway",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bus_stop",
+    "name": "bus stop",
+    "type": "prop",
+    "tags": [
+      "transport",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.tree",
+    "name": "tree",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pine",
+    "name": "pine",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cloud",
+    "name": "cloud",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.sun",
+    "name": "sun",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.moon",
+    "name": "moon",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mountain",
+    "name": "mountain",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.flower",
+    "name": "flower",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.seedling",
+    "name": "seedling",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.rain",
+    "name": "rain",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pond",
+    "name": "pond",
+    "type": "prop",
+    "tags": [
+      "nature",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.flask",
+    "name": "flask",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.atom",
+    "name": "atom",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.globe",
+    "name": "globe",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.magnifier",
+    "name": "magnifier",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pencil",
+    "name": "pencil",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.ruler",
+    "name": "ruler",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cap",
+    "name": "cap",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.backpack",
+    "name": "backpack",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.open_book",
+    "name": "open book",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.telescope",
+    "name": "telescope",
+    "type": "prop",
+    "tags": [
+      "science",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.first_aid",
+    "name": "first aid",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.hospital_sign",
+    "name": "hospital sign",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pill",
+    "name": "pill",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.heart",
+    "name": "heart",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.thermometer",
+    "name": "thermometer",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pulse",
+    "name": "pulse",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mask",
+    "name": "mask",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.medicine",
+    "name": "medicine",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.shield",
+    "name": "shield",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.eye",
+    "name": "eye",
+    "type": "prop",
+    "tags": [
+      "health",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.speech",
+    "name": "speech",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.typing",
+    "name": "typing",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.letter",
+    "name": "letter",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.camera",
+    "name": "camera",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.video",
+    "name": "video",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.microphone",
+    "name": "microphone",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.play",
+    "name": "play",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pause",
+    "name": "pause",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bell",
+    "name": "bell",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.megaphone",
+    "name": "megaphone",
+    "type": "prop",
+    "tags": [
+      "communication",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.gear",
+    "name": "gear",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.battery",
+    "name": "battery",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.electricity",
+    "name": "electricity",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bulb",
+    "name": "bulb",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.plug",
+    "name": "plug",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.wrench",
+    "name": "wrench",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.hammer",
+    "name": "hammer",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.conveyor",
+    "name": "conveyor",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.helmet",
+    "name": "helmet",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.crate",
+    "name": "crate",
+    "type": "prop",
+    "tags": [
+      "industry",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.warning",
+    "name": "warning",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.question",
+    "name": "question",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.check",
+    "name": "check",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cancel",
+    "name": "cancel",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.star",
+    "name": "star",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.flag",
+    "name": "flag",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pin",
+    "name": "pin",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.lock",
+    "name": "lock",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.trophy",
+    "name": "trophy",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.hourglass",
+    "name": "hourglass",
+    "type": "prop",
+    "tags": [
+      "symbol",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.government_house",
+    "name": "government house",
+    "type": "prop",
+    "tags": [
+      "government",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.ballot_box",
+    "name": "ballot box",
+    "type": "prop",
+    "tags": [
+      "government",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.passport",
+    "name": "passport",
+    "type": "prop",
+    "tags": [
+      "government",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.civil_seal",
+    "name": "civil seal",
+    "type": "prop",
+    "tags": [
+      "government",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/objects.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bench",
+    "name": "bench",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.stool",
+    "name": "stool",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bin",
+    "name": "bin",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cone",
+    "name": "cone",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.hydrant",
+    "name": "hydrant",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mailbox",
+    "name": "mailbox",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.streetlamp",
+    "name": "streetlamp",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.stop_sign",
+    "name": "stop sign",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.wayfinder",
+    "name": "wayfinder",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.signal_post",
+    "name": "signal post",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.umbrella",
+    "name": "umbrella",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.suitcase",
+    "name": "suitcase",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.key",
+    "name": "key",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.flashlight",
+    "name": "flashlight",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.radio",
+    "name": "radio",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.walkie_talkie",
+    "name": "walkie talkie",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.tablet",
+    "name": "tablet",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.scanner",
+    "name": "scanner",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.keypad",
+    "name": "keypad",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.remote",
+    "name": "remote",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.clipboard",
+    "name": "clipboard",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.notebook",
+    "name": "notebook",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.envelope",
+    "name": "envelope",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.map",
+    "name": "map",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.ticket",
+    "name": "ticket",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.paintbrush",
+    "name": "paintbrush",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.scissors",
+    "name": "scissors",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.screwdriver",
+    "name": "screwdriver",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.toolbox",
+    "name": "toolbox",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.ladder",
+    "name": "ladder",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.rope",
+    "name": "rope",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.bottle",
+    "name": "bottle",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mug",
+    "name": "mug",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.plate",
+    "name": "plate",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.spoon",
+    "name": "spoon",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.fork",
+    "name": "fork",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pear",
+    "name": "pear",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.cheese",
+    "name": "cheese",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.donut",
+    "name": "donut",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.lunchbox",
+    "name": "lunchbox",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.plant_pot",
+    "name": "plant pot",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.window",
+    "name": "window",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.rug",
+    "name": "rug",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.pillow",
+    "name": "pillow",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.microscope",
+    "name": "microscope",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.test_tube",
+    "name": "test tube",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.siren",
+    "name": "siren",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "off",
+      "on"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "off",
+      "on"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.satellite",
+    "name": "satellite",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.tide_bell",
+    "name": "tide bell",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.tide_wheel",
+    "name": "tide wheel",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.mail_trolley",
+    "name": "mail trolley",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.square_key",
+    "name": "square key",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.flood_meter",
+    "name": "flood meter",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.lock_radio",
+    "name": "lock radio",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  },
+  {
+    "id": "prop.work_lamp",
+    "name": "work lamp",
+    "type": "prop",
+    "tags": [
+      "urban",
+      "default"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/harbor.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "states": [
+      "default"
+    ],
+    "anchor": [
+      0,
+      0
+    ],
+    "dimensions": [
+      120,
+      120
+    ]
+  }
+]

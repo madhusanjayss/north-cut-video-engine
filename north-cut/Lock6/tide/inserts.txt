@@ -1,0 +1,39 @@
+if(i===9||i===10||i===30||i===39){
+ let v=i===30?ease(u*1.3):0,level=311-75*v,river=236,drift=i===39?ease(u):0
+ let plane=sky+steel(-50,142,225,443)+steel(771,142,230,444)+b(0,210,960,332,'#0e2236')+b(-25,river,293,320,'#32749c')+b(277,level,403,329,'#265578')+b(690,283,312,320,'#346687')
+ plane+=m(3,j=>m(13,k=>g(j*330+8+k*91%257,11+[river,level,283][j]+k*9,p('M0 0q12 -3 29 0t29 0','none',2,'#c7f4ff63'))))
+ plane+=steel(218,415,530,94)+m(2,j=>g(261+426*j,175+(j?0:178*ease((v-.91)*12)),steel(-14,0,31,240)+m(6,k=>b(-15,k*39,32,6,Y,1))))+g(347,22,cabin5(0,0),.54)+L(203,203,294,203,Y,3)
+ if(i===9)plane+=tag(131,101,'CITY',129)+tag(823,103,'SEA',114)+P(K,420,98,.19,{view:'profile'})
+ if(i===10)plane+=L(290,361,657,361,W,2)+T(470,348,'CHAMBER',23,W)
+ if(i===30)plane+=m(2,j=>g(267+j*57,j?level:river,p('M-14 -6H14L0 7Z',Y)))+L(158,river,375,river,W,2)
+ if(i===39)plane+=g(742+141*drift,289,minnow(t,false,false,true),.35)+m(2,j=>g(344,283+56*j,b(0,0,270,38,D,6)+b(5,5,Math.max(2,(j?171:257)*drift),28,j?Y:'#7aaaba',4)+T(132,26,j?'DRIFT   4 MIN':'GATE   6 MIN',20,W)))
+ return plane}
+if(i===17){
+ let angle=-84+84*e(r.begin,4)
+ return sky+steel(-28,279,426,334)+steel(609,279,404,334)+P(N,337,278,.77,{view:'profile',e:'worried'})+g(397,278,steel(0,-6,211,17)+L(0,-8,210,-8,Y,4),1,angle)+d(397,278,15,Y)+sea(439)+tag(640,100,u<.54?'DOWN   4 SEC':'UP   12 SEC',203)}
+if(i===18&&u>.46)return cabin+P(K,438,565,2.12,{head:-4,look:u>.72?4:-3,e:'worried'})+steel(0,413,975,195)+g(651,324,H.lock_radio,1.65)
+if(i===27&&u>.56)return cabin+P(K,317,425,1.18,{view:'profile',targets:[[303,322],[429,309]]})+P(N,650,425,1.18,{wet:true,view:'profile',targets:[[660,318],[548,309]]},'idle',true)+steel(0,331,981,228)+g(427,308,lunch)+g(553,308,lunch)+tag(494,103,'60 DAYS',159)
+if(i===29&&u>.31){
+ let h=ease((u-.52)*2.9)
+ return shaft+steel(177,83,602,343)+m(3,j=>g(250+162*j,172,b(0,0,133,153,D,9)+b(42,-16,49,15,M)+m(5,k=>b(11,119-26*k,111,21,k+5*h<5?'#68ba98':'#263447',2))))+L(314,152,314,116,Y,6)+L(314,116,638,116,Y,6)+L(638,116,638,151,Y,6)+tag(484,376,'WALKWAY LIFT',226)}
+if(i===36||i===38&&u<.48){
+ let drift=23*sin(t*.82),focus=i===36&&u>.56,boat=g(484+drift,430,minnow(t,false,false,true)+drowned(6,-5+9*sin(a*6),-66,.28)+b(-41,-139,75,59,'#aaddff44',1),1.42)
+ return i===38?sky+boat+steel(693,52,174,497)+m(10,j=>b(694,108+j*31,j%2?28:56,4,W))+sea(386-22*u):focus?g(-624-2.32*drift,-385,sky+boat,2.32):sky+boat+sea(418)}
+if(i===40||i===41){
+ let theta=i===40?.94-.93*ease(u):-.94*ease(u),x=477+193*sin(theta),y=234+193*(cos(theta)-1),roll=5*sin(t*2),v=i===40?ease((u-.49)*2):1-ease(u*3)
+ let actor=g(498,450,minnow(t)+P(Q,-38,-165,.57,{view:'profile',targets:[[-20+29*v,-226-23*v],[3+40*v,-221-22*v]],e:'focused'}),1,roll)
+ return sky+actor+L(477,-6,x,y-47,Y,4)+g(x,y,H.mail_trolley)+(i===41&&u>.6?g(x,y-26,d(0,0,20,'#81b2b4',2,9)+d(11,-2,3,D)+p('M-17 0L-33 -12V10Z',Y)): '')+sea(434)}
+if(i===59){
+ let bag=m(3,j=>g(198+139*j,286,p('M-18 -82L-31 -113L22 -108L13 -80Q96 20 35 56H-42Q-88 10 -18 -82Z','#906845')+m(8,k=>g(-30+31*(k%3),-25+29*Math.floor(k/3),d(0,0,18,'#ca9048')+p('M-9 -9Q-16 5 0 16M5 -13Q14 -1 5 12','none',1,'#f0cc85')))+b(-28,-78,52,8,Y)))
+ return cabin+steel(0,338,970,246)+bag+g(641,288,p('M-46 -56H45L39 -16L46 44H-43L-34 7Z','#aaac9e')+b(-41,-25,83,48,'#b9573c')+d(0,-2,19,'#ffa850'))+g(770,294,b(-64,-84,123,154,W)+m(7,j=>L(-50,-54+16*j,39,-54+16*j,M,2)),1,14)}
+if(i===63&&u>.48||i===71&&u>.67)return cabin+P(Q,447,485,1.74,{head:16,targets:[[491,313],[603,308]],e:'happy'})+g(544,286,b(-61,-65,122,95,W)+m(4,j=>L(-45,-43+14*j,44,-43+14*j,'#2a5b94')),1,-7)+steel(0,387,960,200)
+if(i===70){let k=Math.floor(u*5),v=(u*5)%1
+return sky+cabin5(53,109)+L(216,96,924,37,D,7)+g(910-678*v,38+58*v,d(0,0,21,M)+g(0,0,L(-16,0,16,0,Y,5),1,-v*1300)+L(0,15,0,76,D,6)+g(0,119,H.mail_trolley))+m(k+1,j=>b(71+j*85,375,77,55,'#af7944')+b(98+j*85,375,13,55,Y))+tag(731,324,(k*16+Math.ceil(16*v))+' TRIPS',172)}
+if(i===90||i===97||i===91){
+ let section=shaft+steel(66,92,808,333)+m(2,j=>g(112,152+j*125,b(0,0,740,97,j?'#20577b':D)+m(10,k=>b(19+72*k,0,7,94,'#475f74'))+(j?m(23,k=>L(5+31*k,29+14*sin(k+t),29+31*k,29+14*sin(k+t),W,1)):'')))
+ if(i===91)section+=m(4,j=>P(names[13+j],205+279*u+59*j,243,.31,{view:'profile',phase:u*38+j},'walk'))+steel(107,151,23,99)
+ if(i===97)section+=b(768,54,79,187,D)+g(769,54,b(0,-8,80,13,Y),1,-47*ease(u*3))+tag(638,81,'CANTEEN',166)
+ return section+tag(178,191,'UPPER',114)+tag(178,327,'LOWER',114)}
+if(i===110&&u>.25)return roomWall+steel(0,387,970,230)+g(498,294,H.lock_radio,2.73)+d(572,251,u<.31?Y:D,0+9)+P(K,245,449,1.36,{view:'profile',look:4,e:'worried',targets:[[193,323],[382,255]]})
+if(i===125&&u>.37)return u<.68?sky+berth()+m(42,j=>drowned(j,181+16*j+44*sin(j*9),238+4*j+23*sin(j*5),.25+.013*j)):shaft+b(111,73,734,356,D)+m(12,j=>P(names[12+j],171+j%6*112+21*sin(j),304+115*Math.floor(j/6),.77+.19*Math.floor(j/6),{e:'worried',view:j%3?'three':'profile'}))
+

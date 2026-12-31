@@ -1,0 +1,39 @@
+let P=(n,x,y,z,o={},act='idle',flip=false,hold='')=>draw(n,x,y,z,act,o.e||'focused',flip,hold,t,o)
+let ghost=(j,x,y,z,flip=false)=>P(names[j%24],x,y,z,{dead:true,tilt:9+j%16},'walk',flip)
+let water=y=>sea(y)+m(58,j=>b((j*179)%943+8*sin(t+j),y+7+j*13%170,7+j%23,1+j%3,'#a4d3d985',0,0))
+let stairs=sky+tower+m(12,j=>b(339+j*42,193+j*25,62,30,M))+line(335,124,861,438,Y,6)
+let ring=(x,y)=>m(3,j=>d(x,y,20+(t*63+j*24)%72,'none',2,6+(t*17+j*7)%22))
+let cup=d(-18,0,9,'none',5)+b(-13,-14,32,32,W,5)+b(-13,-10,32,4,B,0,0)
+let gap=sky+b(-50,279,448,282,M)+b(611,279,450,281,M)+line(0,279,397,279,Y,6)+line(611,279,960,279,Y,6)+d(612,367,49,D)+d(612,367,25,M)+water(437)
+let mob=(n,move=false)=>m(n,j=>{let delay=j<6?918.82+j*.11:921.48+(j-6)*.067,step=move?ease((t-delay)/1.65):0;return ghost(j,80+(j*137%460)+step*307,279+j*5+step*92,.47+j*.009,!move&&t<22+j*.064)})
+let L=H.work_lamp
+switch(r.stage){
+case 'stairs':s=stairs+water(267)+m(8,j=>b(465+j*42,269+j*25,62,28,"#47708a66",0,1))+ring(585,285);if(i===1)s+=line(821,269,821,449,Y)+tag(818,355,'16 FT',121);break
+case 'listen':s=roomWall+P(K,468,570,1.92,{head:phase<.5?15:phase<2?-11:4,look:3,e:'surprised',hands:[[-38,-94],[36,-204]]});break
+case 'turn':s=sky+tower+b(0,271,660,270,M)+mob(36);break
+case 'switch':s=shaft+b(500,113,195,247,M,12)+b(553,164,82,135,R,6)+g(476+54*ease(u*2),237,hand('point'),4,-90);break
+case 'leap':{let h=ease((t-134.75)/1.21),x=t<133.7?304-42*ease((t-132.2)*3)-44*ease((t-132.95)*3):t<134.75?218+(t-133.7)*156:382+188*h
+s=gap+P(N,x,279-92*sin(h*3.14)+116*h,.76,{hands:h>.5?[[47,-161],[64,-152]]:undefined,tilt:h>.5?0:9},h>.5?'idle':'run')
+if(t>136.1)s=shaft+b(445,218,570,420,M)+line(445,218,970,218,Y,9)+g(477-112*ease((t-136.65)*1.45),203+160*ease((t-137)*2),line(-73,110,-5,-5,'#eb7733',24)+hand('slip'),3.8);break}
+case 'bumper':s=gap+P(N,561,493,.76,{hands:[[28,-196],[54,-197]],hand:'grip',e:'scared'})+water(449)+ring(514,449);break
+case 'drop':{let h=ease((t-657.98)/.56),v=ease((t-658.54)/2.05)
+s=roomWall+b(0,410,960,150,'#534637')+b(573,219,405,42,'#805946')+b(858,253,31,175,D)+P(N,358,416,1.47,{e:t<654.9?'focused':'shocked',hands:[[-38,-99],[61,-129]],hand:h?'open':'grip'})+g(474+39*h+273*v,226+167*h-25*Math.abs(sin(v*10))*(1-v),cup,1.14,45*h+765*v)+g(695,178,H.lock_radio,1.21)
+if(t>658.6)s=g(-417,-269,s,1.62);break}
+case 'lure':s=sky+g(480,85,boat,.52)+b(0,300,619,147,M)+mob(26,true)+water(415);break
+case 'mount':s=sky+b(190,412,602,111,W)+line(487,44,487,440,M,18)+b(495,278,205,120,W)+g(554,202,H.tide_bell,1.28,26*sin(t*4))+line(554,248,631,317,Y)+g(631,317,b(-57,0,114,70,'url(#glass)'),1,24*sin(t*4-.7))+P(t<912?N:Q,439,412,1.18,{hands:[[46,-152],[88,-172]],hand:'grip'});break
+case 'roof':s=sky+boat+g(458,135,b(-81,-54,162,104,W,4)+T(0,21,'11',56)+(cut?line(-58,-32,45,25,R,6)+T(49,21,'10',38):'')+g(61,-18,hand('point'),1.3,80),1,sin(t*3)*6);break
+case 'case':s=warehouse+stack+tag(480,364,cut?'112 ÷ 12 = 9  +  4':'120 − 8 = 112',340);break
+case 'catch':{let h=ease(u*3);s=sky+b(0,390,960,150,W)+P(Q,324,391,1.95,{hands:[[59,-119],[79,-117]],hand:'grip'})+line(539,0,539,161,D,7)+g(539+223*(1-h),247,H.mail_trolley,1.84)+g(412,221,hand('grip'),1.4)+g(446,221,hand('grip'),1.4);break}
+case 'note':s=cabin+g(480,240,b(-327,-150,654,300,'#ffedc7',6)+m(6,j=>line(-312,-118+j*49,311,-118+j*49,'#cbbfa6',1))+T(0,-24,'SEND BACK EMPTY.',47,'#154784')+T(-16,72,'STILL PACKIN',49,'#154784')+g(169,56,'<g transform="scale(-1 1)">'+T(0,16,'G',49,'#154784')+'</g>')+d(201,71,3,'#154784',0),1,-4);break
+case 'section':s=shaft+b(90,96,781,332,D)+m(2,j=>b(130,139+j*146,700,93,M,8)+b(140,150+j*146,680,71,j?'#36809a':D))+P('surveyor',243+u*420,220,.28,{},'walk')+tag(480,338,'FLOODED')+b(742,60,61,111,D)+line(743,63,814,41,Y,7);break
+case 'link':s=shaft+b(80,102,800,300,D)+g(179,218+24*sin(t*4),b(-18,-49,36,109,R)+b(0,-6,573,12,Y)+d(547,0,19,M))+m(3,j=>b(258+j*140,162,20,115,M))+g(773,206,H.tide_bell,1.43,10*sin(t*4))+line(135,348,394,348,R,6)+line(425,348,760,348,R,6);break
+case 'snag':{let h=i==114?0:ease(u*2);s=sky+b(0,122,447,463,M)+g(446,133,b(0,0,12,303,Y)+b(109,0,12,303,Y)+m(8,j=>b(0,j*39,114,9,Y)),1,-71*h)+P('Cal',529,395+304*h,.88,{dead:true,hang:true},'walk')+p('M499 213L481 209L510 229Z',M)+water(427);break}
+case 'zero':s=t<944.76?shaft+dial(1-ease((t-942.8)/.83),'PRESSURE',Math.round(14*(1-ease((t-942.8)/.83)))+' PSI'):engine+g(480,238,g(0,-143,hand('grip'),2.2),1,140*v);break
+case 'hug':{let child=i===136,h=ease(u*1.65),x=167+h*302
+s=(child?stairs:shaft)+b(0,417,960,162,M)+P(child?J:'surveyor',559,418,1.29,{e:'relieved',tilt:child?18*h:5},'idle',true)+P(child?Q:N,x,418-(child?Math.floor((1-h)*5)*26:0),1.29,{bare:child,e:'relieved'},h<1?'run':'idle')
+if(h>.92)s+=line(544,child?250:208,452,child?271:214,child?'#844d78':'#537477',26)+g(451,child?270:211,hand('grip'),1.4)
+else if(!child)s+=g(640,257,L,1.2)+glow(640,257,187);break}
+case 'group':s=cabin+m(24,j=>P(names[j],90+j%8*110+11*sin(j),242+Math.floor(j/8)*97,.69+Math.floor(j/8)*.065,{e:'happy'}));break
+case 'end':s=water(0)+p('M0 0H960V62Q343 36 173 540H0Z',M)+m(41,j=>ghost(j,105+j*18,433-334*Math.sqrt(j/41),.28))+d(607,275,222,'none',5,142)+g(610+219*Math.cos(a),275+142*sin(a),b(-30,-54,60,113,W,19)+b(-23,-31,46,53,M,11)+m(5,j=>line(-30+j*15,58,-45+j*22,105,W,2)),1,a*57.3+180);break
+
+}

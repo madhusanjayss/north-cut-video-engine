@@ -1,0 +1,20 @@
+{
+  "name": "invasion-city",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "bin": {
+    "ivs": "./ivs.js"
+  },
+  "scripts": {
+    "test": "node tests/check.js",
+    "studio": "node tools/studio.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "ajv": "8.17.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

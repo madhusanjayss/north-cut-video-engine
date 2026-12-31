@@ -1,0 +1,17 @@
+box|It's an old brass ship's bell. There's a strip of red tape around the handle and a note tied to the clapper.
+sign|If you hear this underwater, open the door.
+pair|You turn the note over. Nell takes it from you. For once, she has absolutely nothing to say.
+map|Day eighteen. You find the door on a drawing in the back of a filing cabinet. It's under the stairs, halfway down the lock wall.
+depth|Behind it is a service tunnel. It runs underneath the river and comes up in the warehouse cellar.
+face|Kit wants to walk over to see his mother. Nell says the tunnel filled with water nine years ago. She was there when they sealed it.
+bell|Then why send the bell? Nell doesn't answer. She takes the drawing up to the roof and stays there until dark.
+wide|Day twenty-three. A storm comes in off the sea. The first wave tears the weather station off the pier.
+wire|The second takes the trolley cable. You watch it whip across the water. The green basket disappears.
+room|Kit is standing at the window with a letter in his hand. He folds it up and slides it into his pocket.
+battery|Then the radio crackles. A woman's voice comes through. North Cut, are you receiving?
+face|Kit grabs the microphone so fast he knocks the screwdriver loose. The radio dies. You've never seen twelve people look for a screwdriver that hard.
+radio|When the voice comes back, it belongs to his mother. Her name is June. The storm has knocked the warehouse fence flat.
+crowd|The dead are in the loading bay. The twelve survivors have moved upstairs. There's a steel door between them and the stairs.
+radio|You ask how long it'll hold. June says, hang on. You hear a chair scrape. Then a heavy knock.
+face|She comes back on. A little less time than when you asked.
+map|Nell spreads the drawing on the floor. There's something she didn't tell you about that tunnel.

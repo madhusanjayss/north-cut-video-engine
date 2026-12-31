@@ -1,0 +1,3188 @@
+[
+ {
+  "parent": "NC000",
+  "start": 0,
+  "end": 125,
+  "eye": [
+   4.59,
+   -2.54,
+   -0.94
+  ],
+  "target": [
+   3.38,
+   0.85,
+   -0.84
+  ],
+  "lens_vertical_degrees": 46,
+  "cue": "Somebody just rang the bell at the bottom of your stairs.",
+  "intent": "Replace the long flat exterior hold with a submerged detail, a ripple up the rail and the illuminated cabin high above."
+ },
+ {
+  "parent": "NC000",
+  "start": 125,
+  "end": 157,
+  "eye": [
+   2,
+   -14,
+   1.33
+  ],
+  "target": [
+   0.6,
+   0,
+   1.38
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "Somebody just rang the bell at the bottom of your stairs.",
+  "intent": "Replace the long flat exterior hold with a submerged detail, a ripple up the rail and the illuminated cabin high above."
+ },
+ {
+  "parent": "NC001",
+  "start": 157,
+  "end": 232,
+  "eye": [
+   2,
+   -14,
+   1.33
+  ],
+  "target": [
+   0.6,
+   0,
+   1.38
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "That landing\u2019s sixteen feet underwater. It\u2019s three in the morning. You\u2019re alone on watch.",
+  "intent": "Cut through the booth wall. Show the sleeper relative to the bottom step. Pin 16 FT to the waterline and its endpoint."
+ },
+ {
+  "parent": "NC001",
+  "start": 232,
+  "end": 361,
+  "eye": [
+   -2.15,
+   -3.26,
+   1.69
+  ],
+  "target": [
+   0.35,
+   0,
+   0.96
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "That landing\u2019s sixteen feet underwater. It\u2019s three in the morning. You\u2019re alone on watch.",
+  "intent": "Cut through the booth wall. Show the sleeper relative to the bottom step. Pin 16 FT to the waterline and its endpoint."
+ },
+ {
+  "parent": "NC002",
+  "start": 361,
+  "end": 548,
+  "eye": [
+   0.93,
+   -1.85,
+   1.87
+  ],
+  "target": [
+   0,
+   0,
+   1.49
+  ],
+  "lens_vertical_degrees": 31,
+  "cue": "Two more rings. Then three.",
+  "intent": "The standing ear gesture misses waking. Push off the armrest, sit upright, track each ring with eyes and hold the pause."
+ },
+ {
+  "parent": "NC003",
+  "start": 548,
+  "end": 563,
+  "eye": [
+   0.93,
+   -1.85,
+   1.87
+  ],
+  "target": [
+   0,
+   0,
+   1.49
+  ],
+  "lens_vertical_degrees": 31,
+  "cue": "A thousand dead stand on the ferry pier.",
+  "intent": "The small diagonal formation cannot suggest a thousand. Lead into receding banks of silhouettes with foreground occlusion."
+ },
+ {
+  "parent": "NC003",
+  "start": 563,
+  "end": 693,
+  "eye": [
+   -2,
+   -6.33,
+   2.91
+  ],
+  "target": [
+   0.14,
+   2,
+   1.34
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "A thousand dead stand on the ferry pier.",
+  "intent": "The small diagonal formation cannot suggest a thousand. Lead into receding banks of silhouettes with foreground occlusion."
+ },
+ {
+  "parent": "NC003",
+  "start": 693,
+  "end": 695,
+  "eye": [
+   3.57,
+   -2.47,
+   2.39
+  ],
+  "target": [
+   0,
+   3,
+   1.2
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "A thousand dead stand on the ferry pier.",
+  "intent": "The small diagonal formation cannot suggest a thousand. Lead into receding banks of silhouettes with foreground occlusion."
+ },
+ {
+  "parent": "NC004",
+  "start": 695,
+  "end": 809,
+  "eye": [
+   3.57,
+   -2.47,
+   2.39
+  ],
+  "target": [
+   0,
+   3,
+   1.2
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "They all turn toward your window.",
+  "intent": "Replace tilting a profile with front-to-three-quarter-to-cabin turns. Trigger near to far, keep most feet still."
+ },
+ {
+  "parent": "NC005",
+  "start": 809,
+  "end": 814,
+  "eye": [
+   3.57,
+   -2.47,
+   2.39
+  ],
+  "target": [
+   0,
+   3,
+   1.2
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "The alarm\u2019s dead. You cut the wire. Yesterday.",
+  "intent": "Keep the improved stop short. Give the wrist a bend, halt with daylight visible, then withdraw slightly."
+ },
+ {
+  "parent": "NC005",
+  "start": 814,
+  "end": 987,
+  "eye": [
+   -0.33,
+   -2.37,
+   1.78
+  ],
+  "target": [
+   0,
+   -0.53,
+   1.46
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "The alarm\u2019s dead. You cut the wire. Yesterday.",
+  "intent": "Keep the improved stop short. Give the wrist a bend, halt with daylight visible, then withdraw slightly."
+ },
+ {
+  "parent": "NC006",
+  "start": 987,
+  "end": 1081,
+  "eye": [
+   4.17,
+   -2.54,
+   -0.6079999999999999
+  ],
+  "target": [
+   2.96,
+   0.85,
+   -0.5199999999999999
+  ],
+  "lens_vertical_degrees": 46,
+  "cue": "So who\u2019s down there?",
+  "intent": "Match the switch position to the wire cavity. Show separated strands and damage in the same housing."
+ },
+ {
+  "parent": "NC007",
+  "start": 1081,
+  "end": 1259,
+  "eye": [
+   7.0,
+   -13,
+   7
+  ],
+  "target": [
+   0,
+   0,
+   1.7
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "Day one. You take the worst job in the city.",
+  "intent": "Use a matching switch with its wire intact. Let the keeper arrive, unlock and enter instead of idling in the standard wide."
+ },
+ {
+  "parent": "NC008",
+  "start": 1259,
+  "end": 1413,
+  "eye": [
+   7.0,
+   -13,
+   8
+  ],
+  "target": [
+   0,
+   0,
+   1.7
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "You're the night operator at the North Cut. A shipping lock between the river and the sea.",
+  "intent": "Reveal the night shift in the actual work space. Track from the keeper through the window to the gate leaves."
+ },
+ {
+  "parent": "NC009",
+  "start": 1413,
+  "end": 1632,
+  "eye": [
+   -0.8,
+   -9,
+   14
+  ],
+  "target": [
+   0,
+   0,
+   0.3
+  ],
+  "lens_vertical_degrees": 58,
+  "cue": "On your left, a city of four million people. On your right, open water. In the middle, you.",
+  "intent": "Keep the city-left convention. Match the map to visible landmarks and let the projected path end at the booth."
+ },
+ {
+  "parent": "NC010",
+  "start": 1632,
+  "end": 1867,
+  "eye": [
+   -0.8,
+   -9,
+   14
+  ],
+  "target": [
+   0,
+   0,
+   0.3
+  ],
+  "lens_vertical_degrees": 58,
+  "cue": "Two steel gates. A concrete chamber long enough to park a football field inside. And a little blue cabin up on legs.",
+  "intent": "Do a high tracking reveal down the chamber. Two adjacent wheels alone do not communicate length."
+ },
+ {
+  "parent": "NC011",
+  "start": 1867,
+  "end": 2074,
+  "eye": [
+   -0.88,
+   -1.92,
+   1.43
+  ],
+  "target": [
+   0,
+   0,
+   1.12
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "The chair squeaks. The kettle leaks. The radio only works if you lean a screwdriver against the back of it.",
+  "intent": "Use three short contact inserts. Compress the chair, drop water from the spout and restore the radio as the tool seats."
+ },
+ {
+  "parent": "NC012",
+  "start": 2074,
+  "end": 2220,
+  "eye": [
+   2.8,
+   -8,
+   4.66
+  ],
+  "target": [
+   0.3,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 44,
+  "cue": "You're twenty minutes into your shift when the last ferry comes in sideways.",
+  "intent": "Avoid chopping the roof. Swing broadside off the approach line with a wake showing momentum."
+ },
+ {
+  "parent": "NC013",
+  "start": 2220,
+  "end": 2440,
+  "eye": [
+   2.8,
+   -8,
+   4.66
+  ],
+  "target": [
+   0.3,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 44,
+  "cue": "The captain misses the landing by fifty yards. He hits a row of wooden pilings and the passenger doors spring open.",
+  "intent": "Tilt the ferry around the collision point. Show impact, bent post, latch release and people in the opening."
+ },
+ {
+  "parent": "NC014",
+  "start": 2440,
+  "end": 2680,
+  "eye": [
+   6,
+   -5,
+   3
+  ],
+  "target": [
+   3,
+   0.71,
+   1.4
+  ],
+  "lens_vertical_degrees": 44,
+  "cue": "People pour out. A few of them run. Most of them walk. The ones walking catch the ones who fall.",
+  "intent": "Break the stock zombie march. Give the runners a different velocity and show where the stream divides."
+ },
+ {
+  "parent": "NC015",
+  "start": 2680,
+  "end": 2857,
+  "eye": [
+   0,
+   -9,
+   1.65
+  ],
+  "target": [
+   0,
+   0,
+   0.39
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "A woman in an orange coat sprints along the wall. She's carrying a red metal toolbox.",
+  "intent": "The red box stays level at the waist while the arms swing. Anchor both palms, pitch the torso and let the load lag."
+ },
+ {
+  "parent": "NC016",
+  "start": 2857,
+  "end": 3070,
+  "eye": [
+   0,
+   -9,
+   1.65
+  ],
+  "target": [
+   0,
+   0,
+   0.39
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "Behind her, the pier is filling up. Ahead of her, there's a six foot gap where the walkway folds back.",
+  "intent": "Show a single profile containing the same ledges used in NC021, Nell and the nearest pursuer. Retire the gate-wheel stand-in."
+ },
+ {
+  "parent": "NC017",
+  "start": 3070,
+  "end": 3245,
+  "eye": [
+   0,
+   -9,
+   1.65
+  ],
+  "target": [
+   0,
+   0,
+   0.39
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "You can lower it from the cabin. Takes four seconds to go down. Twelve to come back up.",
+  "intent": "Trace control to moving span. Use the four and twelve second marks in the hinge view."
+ },
+ {
+  "parent": "NC018",
+  "start": 3245,
+  "end": 3411,
+  "eye": [
+   -2.45,
+   -4,
+   1.83
+  ],
+  "target": [
+   -2.4,
+   0,
+   1.2
+  ],
+  "lens_vertical_degrees": 43,
+  "cue": "You count the distance between her and the first dead man. You've got maybe eight.",
+  "intent": "Let the keeper measure the closing gap from the window. Hold the lead pursuer\u2019s clothing and screen direction."
+ },
+ {
+  "parent": "NC019",
+  "start": 3411,
+  "end": 3617,
+  "eye": [
+   0,
+   -9,
+   1.65
+  ],
+  "target": [
+   0,
+   0,
+   0.39
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "She sees you through the glass. She shakes her head. Then she throws you the box.",
+  "intent": "Keep the box clear of Nell\u2019s head. Show the look, refusal, wind-up and release, then match the box trajectory across the cut."
+ },
+ {
+  "parent": "NC020",
+  "start": 3617,
+  "end": 3944,
+  "eye": [
+   3,
+   -3,
+   1.8
+  ],
+  "target": [
+   2.43,
+   0,
+   0.4
+  ],
+  "lens_vertical_degrees": 31,
+  "cue": "The box lands hard enough to pop both latches. A sandwich, a coil of cable, and about forty little brass keys scatter across your deck.",
+  "intent": "The closed box and arranged items skip the impact. Open on contact, stagger the spill and isolate the square key."
+ },
+ {
+  "parent": "NC021",
+  "start": 3944,
+  "end": 4079,
+  "eye": [
+   0,
+   -9,
+   1.65
+  ],
+  "target": [
+   0,
+   0,
+   0.39
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "The woman takes two steps back. She runs. She jumps. Her hands hit the edge and slide right off.",
+  "intent": "Retain the crossing. Replace the long straight arms with a clear launch, bent trailing legs, shoulder catch and fingers wrapping before slip."
+ },
+ {
+  "parent": "NC021",
+  "start": 4079,
+  "end": 4119,
+  "eye": [
+   -0.3,
+   -3,
+   1
+  ],
+  "target": [
+   0.92,
+   0,
+   0.01
+  ],
+  "lens_vertical_degrees": 29,
+  "cue": "The woman takes two steps back. She runs. She jumps. Her hands hit the edge and slide right off.",
+  "intent": "Retain the crossing. Replace the long straight arms with a clear launch, bent trailing legs, shoulder catch and fingers wrapping before slip."
+ },
+ {
+  "parent": "NC021",
+  "start": 4119,
+  "end": 4144,
+  "eye": [
+   -2.6,
+   -6,
+   0.7
+  ],
+  "target": [
+   0.53,
+   -0.6,
+   -0.61
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "The woman takes two steps back. She runs. She jumps. Her hands hit the edge and slide right off.",
+  "intent": "Retain the crossing. Replace the long straight arms with a clear launch, bent trailing legs, shoulder catch and fingers wrapping before slip."
+ },
+ {
+  "parent": "NC022",
+  "start": 4144,
+  "end": 4303,
+  "eye": [
+   -2.6,
+   -6,
+   0.7
+  ],
+  "target": [
+   0.53,
+   -0.6,
+   -0.61
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "You hear the splash. Then you see her hanging from the rubber bumper underneath the walkway.",
+  "intent": "Release the ledge before catching the bumper. Show body drop, water displacement and a different grip under the deck."
+ },
+ {
+  "parent": "NC023",
+  "start": 4303,
+  "end": 4503,
+  "eye": [
+   -2.6,
+   -6,
+   0.7
+  ],
+  "target": [
+   0.53,
+   -0.6,
+   -0.61
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "The first dead man follows her over. So does the second. Neither one reaches for anything on the way down.",
+  "intent": "Keep two separate plunges. Give the second a misstep and let Nell remain visible in the correct location."
+ },
+ {
+  "parent": "NC024",
+  "start": 4503,
+  "end": 4643,
+  "eye": [
+   -2.6,
+   -6,
+   0.7
+  ],
+  "target": [
+   0.53,
+   -0.6,
+   -0.61
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "She waits until the pier clears. Then she climbs up the service ladder, takes the sandwich out of your hand, and asks if you've got mustard.",
+  "intent": "Time the climb earlier. Finish the top-out before the sandwich line. Let the near hand leave the ladder only when supported."
+ },
+ {
+  "parent": "NC024",
+  "start": 4643,
+  "end": 4761,
+  "eye": [
+   0,
+   -3.3,
+   1.6
+  ],
+  "target": [
+   0,
+   0,
+   1.32
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "She waits until the pier clears. Then she climbs up the service ladder, takes the sandwich out of your hand, and asks if you've got mustard.",
+  "intent": "Time the climb earlier. Finish the top-out before the sandwich line. Let the near hand leave the ladder only when supported."
+ },
+ {
+  "parent": "NC025",
+  "start": 4761,
+  "end": 4831,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Her name is Nell. She used to fix the pumps here. Which is good, because at sunrise the power goes out.",
+  "intent": "Identify Nell with her equipment. Match a brightening sky to lamp and motor failure."
+ },
+ {
+  "parent": "NC025",
+  "start": 4831,
+  "end": 4977,
+  "eye": [
+   -0.53,
+   -2.34,
+   1.62
+  ],
+  "target": [
+   0.56,
+   0,
+   1.53
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Her name is Nell. She used to fix the pumps here. Which is good, because at sunrise the power goes out.",
+  "intent": "Identify Nell with her equipment. Match a brightening sky to lamp and motor failure."
+ },
+ {
+  "parent": "NC026",
+  "start": 4977,
+  "end": 5195,
+  "eye": [
+   7.0,
+   -13,
+   8
+  ],
+  "target": [
+   0,
+   0,
+   1.7
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "The river gate is shut. The sea gate is shut. The walkway is up. For the moment, nothing can get to you.",
+  "intent": "Show both closed gates and raised bridge together. Sweep attention across each with the narration."
+ },
+ {
+  "parent": "NC027",
+  "start": 5195,
+  "end": 5493,
+  "eye": [
+   0.94,
+   -4.93,
+   2
+  ],
+  "target": [
+   0,
+   0,
+   1.23
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "You check the emergency cupboard. Six cases of food, twenty meals in each. Two people, one meal each per day. Sixty days if you eat light.",
+  "intent": "Keep the six-by-twenty count. Animate the door opening, first ration withdrawal and two-person daily rate."
+ },
+ {
+  "parent": "NC028",
+  "start": 5493,
+  "end": 5707,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "The drinking water tank holds six hundred liters. At five liters a day between you, the water will outlast the food.",
+  "intent": "Replace the standalone display with a tank mounted in the booth. Show daily draw in relation to the reserve."
+ },
+ {
+  "parent": "NC029",
+  "start": 5707,
+  "end": 5958,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Power is the problem. The little battery bank runs the radio and the cabin lights. One lift of the walkway would drain it.",
+  "intent": "Connect radio and lights to the bank in a close shot. Depict the lift drain as a forecast without operating the bridge."
+ },
+ {
+  "parent": "NC030",
+  "start": 5958,
+  "end": 6196,
+  "eye": [
+   -0.8,
+   -9,
+   14
+  ],
+  "target": [
+   0,
+   0,
+   0.3
+  ],
+  "lens_vertical_degrees": 58,
+  "cue": "The big gates don't need electricity. They move on the tide. But you have to get the water level exactly the same on both sides first.",
+  "intent": "Show unequal water on opposite sides of a hinged leaf, then neutral pressure. Avoid cutting straight to a wheel."
+ },
+ {
+  "parent": "NC031",
+  "start": 6196,
+  "end": 6316,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Nell draws two lines on the window. When they meet, you've got about nine minutes to move a gate by hand.",
+  "intent": "Lock the tip to the drawn stroke. Keep both marks on one glass plane until they coincide."
+ },
+ {
+  "parent": "NC031",
+  "start": 6316,
+  "end": 6394,
+  "eye": [
+   -0.43,
+   -4.58,
+   1.66
+  ],
+  "target": [
+   -0.1,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "Nell draws two lines on the window. When they meet, you've got about nine minutes to move a gate by hand.",
+  "intent": "Lock the tip to the drawn stroke. Keep both marks on one glass plane until they coincide."
+ },
+ {
+  "parent": "NC032",
+  "start": 6394,
+  "end": 6454,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "You ask how often that happens. Twice a day, she says. On a good day.",
+  "intent": "Give Nell the response. A two-finger gesture and a glance out the window should precede the keeper\u2019s reaction."
+ },
+ {
+  "parent": "NC032",
+  "start": 6454,
+  "end": 6570,
+  "eye": [
+   -0.53,
+   -2.34,
+   1.62
+  ],
+  "target": [
+   0.56,
+   0,
+   1.53
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "You ask how often that happens. Twice a day, she says. On a good day.",
+  "intent": "Give Nell the response. A two-finger gesture and a glance out the window should precede the keeper\u2019s reaction."
+ },
+ {
+  "parent": "NC033",
+  "start": 6570,
+  "end": 6668,
+  "eye": [
+   7.0,
+   -13,
+   6
+  ],
+  "target": [
+   0,
+   0,
+   1.7
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "Day four. You learn what a bad day looks like.",
+  "intent": "Keep the day stamp. Establish the approaching white shape through the same window before the exterior."
+ },
+ {
+  "parent": "NC034",
+  "start": 6668,
+  "end": 6896,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "A white fishing boat drifts toward the sea gate. A bedsheet hangs from the mast. Somebody has painted a number on it.",
+  "intent": "Replace the rigid number card with painted fabric moving under wind and tension. Keep its corners attached."
+ },
+ {
+  "parent": "NC035",
+  "start": 6896,
+  "end": 7095,
+  "eye": [
+   0.7,
+   -3,
+   3.77
+  ],
+  "target": [
+   0.37,
+   0,
+   3.39
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "Eleven. Then a hand reaches up, crosses it out, and writes ten.",
+  "intent": "Show an arm reaching from the roof and writing ten beside the crossed-out eleven. Preserve legibility."
+ },
+ {
+  "parent": "NC036",
+  "start": 7095,
+  "end": 7260,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Through the binoculars you see ten people on the roof of the boat. Below them, one man keeps bumping into the cabin window from the inside.",
+  "intent": "Separate ten readable silhouettes. Move the view down to the single occupant striking the window."
+ },
+ {
+  "parent": "NC036",
+  "start": 7260,
+  "end": 7387,
+  "eye": [
+   0.24,
+   -3.61,
+   1.48
+  ],
+  "target": [
+   0,
+   -1,
+   1.51
+  ],
+  "lens_vertical_degrees": 27,
+  "cue": "Through the binoculars you see ten people on the roof of the boat. Below them, one man keeps bumping into the cabin window from the inside.",
+  "intent": "Separate ten readable silhouettes. Move the view down to the single occupant striking the window."
+ },
+ {
+  "parent": "NC037",
+  "start": 7387,
+  "end": 7635,
+  "eye": [
+   0.8,
+   -4.7,
+   3.39
+  ],
+  "target": [
+   0,
+   0,
+   2.76
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The boat's taking on water. A boy is bailing with a plastic lunch box. Most of what he scoops out blows straight back in.",
+  "intent": "Kit is upright above a nearly featureless strip. Kneel, scoop from visible water, tip and let the wind return the spray."
+ },
+ {
+  "parent": "NC038",
+  "start": 7635,
+  "end": 7853,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Nell watches the marks on the wall. The tide is coming up. In six minutes you can open the sea gate.",
+  "intent": "Cut along Nell\u2019s sightline to the six-minute threshold. Show height against masonry instead of a generic gauge."
+ },
+ {
+  "parent": "NC039",
+  "start": 7853,
+  "end": 7979,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "But the current will carry the boat past the entrance in four.",
+  "intent": "Show where the bow will be after four minutes and where the opening goes at six. Use one spatial comparison."
+ },
+ {
+  "parent": "NC040",
+  "start": 7979,
+  "end": 8196,
+  "eye": [
+   0.8,
+   -4.7,
+   3.39
+  ],
+  "target": [
+   0,
+   0,
+   2.76
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "You drop the old mail basket from its wire. The boy sees it swing over the water. He stands on the rail to catch it.",
+  "intent": "Separate the rescue basket silhouette from the canteen carrier. Move Kit onto the actual rail as it approaches."
+ },
+ {
+  "parent": "NC041",
+  "start": 8196,
+  "end": 8396,
+  "eye": [
+   0.8,
+   -4.7,
+   3.39
+  ],
+  "target": [
+   0,
+   0,
+   2.76
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The boat rolls. He misses. The basket comes back with a very surprised looking fish in it.",
+  "intent": "Show the miss, immersion and retrieval. The fish currently reads oversized beside the passengers."
+ },
+ {
+  "parent": "NC042",
+  "start": 8396,
+  "end": 8533,
+  "eye": [
+   0.67,
+   -5,
+   1.77
+  ],
+  "target": [
+   -0.5,
+   -1,
+   1.09
+  ],
+  "lens_vertical_degrees": 31,
+  "cue": "You dump the fish. Nell gives you a look. That was dinner.",
+  "intent": "Keep Nell in the reaction shot. Have a visible hand empty the basket first, then direct her look at the keeper."
+ },
+ {
+  "parent": "NC043",
+  "start": 8533,
+  "end": 8683,
+  "eye": [
+   0.8,
+   -4.7,
+   3.39
+  ],
+  "target": [
+   0,
+   0,
+   2.76
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "On the second swing the boy catches the basket. Someone ties the line to the bow. The little boat swings around and settles against the wall.",
+  "intent": "Keep the new coverage. Give Kit a two-hand catch and recoil. Show a loop wrapping the cleat, slack removal and fender compression."
+ },
+ {
+  "parent": "NC043",
+  "start": 8683,
+  "end": 8796,
+  "eye": [
+   3.74,
+   -7,
+   8.65
+  ],
+  "target": [
+   0,
+   0,
+   1.17
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "On the second swing the boy catches the basket. Someone ties the line to the bow. The little boat swings around and settles against the wall.",
+  "intent": "Keep the new coverage. Give Kit a two-hand catch and recoil. Show a loop wrapping the cleat, slack removal and fender compression."
+ },
+ {
+  "parent": "NC044",
+  "start": 8796,
+  "end": 8911,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "The two white lines meet. Nell turns the wheel. The gate opens just far enough.",
+  "intent": "Fix Nell\u2019s planted boots and wrist targets. Cut from the resisting wheel to the narrow gap actually opening."
+ },
+ {
+  "parent": "NC044",
+  "start": 8911,
+  "end": 8987,
+  "eye": [
+   -0.43,
+   -4.58,
+   1.66
+  ],
+  "target": [
+   -0.1,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The two white lines meet. Nell turns the wheel. The gate opens just far enough.",
+  "intent": "Fix Nell\u2019s planted boots and wrist targets. Cut from the resisting wheel to the narrow gap actually opening."
+ },
+ {
+  "parent": "NC045",
+  "start": 8987,
+  "end": 9204,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "You pull the boat inside. Ten people climb onto the deck. The man behind the glass stays on the boat.",
+  "intent": "The gate and wheel omit the boarding action. Count out ten in groups and hold on the remaining figure."
+ },
+ {
+  "parent": "NC046",
+  "start": 9204,
+  "end": 9370,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Nobody says a word for a while. Then the boy asks where he can put his shoes.",
+  "intent": "Bring the other arrivals into depth. Lead with Kit looking down at his shoes before he speaks."
+ },
+ {
+  "parent": "NC047",
+  "start": 9370,
+  "end": 9589,
+  "eye": [
+   0.94,
+   -4.93,
+   2
+  ],
+  "target": [
+   0,
+   0,
+   1.23
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "You look at the cupboard. You've eaten eight meals. A hundred and twelve left. Twelve mouths.",
+  "intent": "Preserve the corrected figures. Reflect the eight missing meals in an open case and clear the overlay from small labels."
+ },
+ {
+  "parent": "NC048",
+  "start": 9589,
+  "end": 9749,
+  "eye": [
+   0.94,
+   -4.93,
+   2
+  ],
+  "target": [
+   0,
+   0,
+   1.23
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "Yesterday you had nearly two months of food. Today you have nine days.",
+  "intent": "Keep nine full days and four meals left. Show the change from the earlier forecast, then return to the people."
+ },
+ {
+  "parent": "NC049",
+  "start": 9749,
+  "end": 9819,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "The boy's name is Kit. His mother ran the harbor canteen. He knows exactly where she kept the spare supplies.",
+  "intent": "Use one short remembered image of June serving meals, then return to Kit and the keeper."
+ },
+ {
+  "parent": "NC049",
+  "start": 9819,
+  "end": 9962,
+  "eye": [
+   -0.53,
+   -2.34,
+   1.62
+  ],
+  "target": [
+   0.56,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "The boy's name is Kit. His mother ran the harbor canteen. He knows exactly where she kept the spare supplies.",
+  "intent": "Use one short remembered image of June serving meals, then return to Kit and the keeper."
+ },
+ {
+  "parent": "NC050",
+  "start": 9962,
+  "end": 10122,
+  "eye": [
+   -1,
+   -4.0,
+   6
+  ],
+  "target": [
+   3,
+   6,
+   2.9
+  ],
+  "lens_vertical_degrees": 40,
+  "cue": "He points across the river to a green warehouse. It's less than three hundred yards away.",
+  "intent": "Follow Kit\u2019s finger across real water, then add the distance marker. Retain the map only for clarification."
+ },
+ {
+  "parent": "NC051",
+  "start": 10122,
+  "end": 10331,
+  "eye": [
+   2.34,
+   -5.86,
+   2.78
+  ],
+  "target": [
+   0,
+   2,
+   1.59
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "Between you and the warehouse are two hundred dead people, pressed shoulder to shoulder against the fence.",
+  "intent": "The repeated march does not show a blocked fence. Push hands into mesh, bend a panel and show the entrance beyond."
+ },
+ {
+  "parent": "NC052",
+  "start": 10331,
+  "end": 10494,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Kit digs through the keys on the floor. He picks out a short one with a square hole in it.",
+  "intent": "Replace the enormous rotating key graphic with Kit sorting the original spill. Use a close insert to explain the opening."
+ },
+ {
+  "parent": "NC053",
+  "start": 10494,
+  "end": 10534,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "He says, why would we use the front door?",
+  "intent": "Have Kit glance up. Match his sightline to the delivery route before the narration explains it."
+ },
+ {
+  "parent": "NC053",
+  "start": 10534,
+  "end": 10608,
+  "eye": [
+   -0.53,
+   -2.34,
+   1.62
+  ],
+  "target": [
+   0.56,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "He says, why would we use the front door?",
+  "intent": "Have Kit glance up. Match his sightline to the delivery route before the narration explains it."
+ },
+ {
+  "parent": "NC054",
+  "start": 10608,
+  "end": 10863,
+  "eye": [
+   -1,
+   -4.0,
+   6
+  ],
+  "target": [
+   3,
+   6,
+   2.9
+  ],
+  "lens_vertical_degrees": 40,
+  "cue": "Day six. The old canteen used to send hot meals out to the ships on a little overhead trolley.",
+  "intent": "Give the overhead system a short working-history shot in place of the repeated map."
+ },
+ {
+  "parent": "NC055",
+  "start": 10863,
+  "end": 11088,
+  "eye": [
+   -1,
+   -4.0,
+   6
+  ],
+  "target": [
+   3,
+   6,
+   2.9
+  ],
+  "lens_vertical_degrees": 40,
+  "cue": "Most of the cable is still there. One end goes through a hatch in the warehouse. The other ends right above your roof.",
+  "intent": "Trace the same cable through the wall, over water and to the booth. Keep the attachment height stable."
+ },
+ {
+  "parent": "NC056",
+  "start": 11088,
+  "end": 11353,
+  "eye": [
+   -0.48,
+   -3,
+   1.51
+  ],
+  "target": [
+   0,
+   -0.24,
+   1.27
+  ],
+  "lens_vertical_degrees": 29,
+  "cue": "The square key fits the trolley brake. Kit gives it a turn. Somewhere across the water, a counterweight drops.",
+  "intent": "A wheel alone conceals the mechanism. Show key insertion, rotational stop, pawl clearing and the opposite weight dropping."
+ },
+ {
+  "parent": "NC057",
+  "start": 11353,
+  "end": 11546,
+  "eye": [
+   1,
+   -7,
+   3.7
+  ],
+  "target": [
+   0,
+   0,
+   2.48
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "A green metal basket rolls out over the river. It squeals the entire way.",
+  "intent": "Drive wheel spin by distance on the cable. Let the loaded body lag and settle at the terminal."
+ },
+ {
+  "parent": "NC058",
+  "start": 11546,
+  "end": 11749,
+  "eye": [
+   2.34,
+   -5.86,
+   2.78
+  ],
+  "target": [
+   0,
+   2,
+   1.59
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "Down on the pier, every head follows it. When it stops above your cabin, so do they.",
+  "intent": "Reuse the new sound-response system instead of the generic walking crowd. Stop gazes when the trolley stops."
+ },
+ {
+  "parent": "NC059",
+  "start": 11749,
+  "end": 11983,
+  "eye": [
+   0.54,
+   -2.81,
+   1.89
+  ],
+  "target": [
+   0,
+   0,
+   1.15
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Inside are three bags of onions, a dented tin of peaches and a delivery slip from the night the city fell.",
+  "intent": "The three stacks of circles need material detail. Include the named tin and show a hand turning the actual slip."
+ },
+ {
+  "parent": "NC060",
+  "start": 11983,
+  "end": 12189,
+  "eye": [
+   0.28,
+   -3.41,
+   1.83
+  ],
+  "target": [
+   0,
+   0,
+   1.57
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "On the back, in blue pen, somebody has written, send back empty. Still packing.",
+  "intent": "Keep the reversed letter but use a custom pen stroke and a hand-held slip rather than typeset text on a wall."
+ },
+ {
+  "parent": "NC061",
+  "start": 12189,
+  "end": 12244,
+  "eye": [
+   0.28,
+   -3.41,
+   1.83
+  ],
+  "target": [
+   0,
+   0,
+   1.57
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "Kit knows the handwriting. His mother makes the letter G backwards.",
+  "intent": "Give the viewer a clear comparison, then a recognition beat on Kit. Do not hold only the same note for both beats."
+ },
+ {
+  "parent": "NC061",
+  "start": 12244,
+  "end": 12346,
+  "eye": [
+   0.4,
+   -2.63,
+   1.4
+  ],
+  "target": [
+   0,
+   0,
+   1.0743
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Kit knows the handwriting. His mother makes the letter G backwards.",
+  "intent": "Give the viewer a clear comparison, then a recognition beat on Kit. Do not hold only the same note for both beats."
+ },
+ {
+  "parent": "NC062",
+  "start": 12346,
+  "end": 12632,
+  "eye": [
+   1,
+   -7,
+   3.7
+  ],
+  "target": [
+   0,
+   0,
+   2.48
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "You send the basket back. It vanishes through the hatch. Five minutes. Ten. Then the cable moves.",
+  "intent": "Make the basket disappear behind the opening. Show elapsed time by changing light and tension before it returns."
+ },
+ {
+  "parent": "NC063",
+  "start": 12632,
+  "end": 12796,
+  "eye": [
+   1,
+   -7,
+   3.7
+  ],
+  "target": [
+   0,
+   0,
+   2.48
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "This time the basket comes back with a single piece of paper. The ink is wet.",
+  "intent": "Show the sheet inside the returning basket. Pick it up. Use wet ink in close-up as evidence of recent contact."
+ },
+ {
+  "parent": "NC064",
+  "start": 12796,
+  "end": 12946,
+  "eye": [
+   0.28,
+   -3.41,
+   1.83
+  ],
+  "target": [
+   0,
+   0,
+   1.57
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "Twelve of us. Can't leave. How many on your side?",
+  "intent": "Keep the readable message but frame the edges with fingers and background from the real deck."
+ },
+ {
+  "parent": "NC065",
+  "start": 12946,
+  "end": 13103,
+  "eye": [
+   0.28,
+   -3.41,
+   1.83
+  ],
+  "target": [
+   0,
+   0,
+   1.57
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "Kit writes twelve. You add a second line. What do you need?",
+  "intent": "Show 12 being written and the keeper adding the question. A ruled card in a resting hand omits the action."
+ },
+ {
+  "parent": "NC066",
+  "start": 13103,
+  "end": 13403,
+  "eye": [
+   0.28,
+   -3.41,
+   1.83
+  ],
+  "target": [
+   0,
+   0,
+   1.57
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The answer arrives before dark. Light. The warehouse has enough dry food for both groups. But the only clean water is in the cellar.",
+  "intent": "Show the word LIGHT and cut to the darkness it refers to. The generic battery panel obscures the request."
+ },
+ {
+  "parent": "NC067",
+  "start": 13403,
+  "end": 13587,
+  "eye": [
+   -0.43,
+   -4.58,
+   1.66
+  ],
+  "target": [
+   -0.1,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The cellar is flooding. They need to see the markings on the pipes before they can shut the right valve.",
+  "intent": "Give the viewer a reason for the lamps by letting the valve markings disappear into shadow."
+ },
+ {
+  "parent": "NC068",
+  "start": 13587,
+  "end": 13785,
+  "eye": [
+   -0.24,
+   -4,
+   1.5
+  ],
+  "target": [
+   0.12,
+   0,
+   1.38
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "You've got two work lamps. Nell packs both. You ask what you're supposed to do when it gets dark.",
+  "intent": "Show both separate lamps entering the carrier. Their removal should visibly darken the booth."
+ },
+ {
+  "parent": "NC069",
+  "start": 13785,
+  "end": 13910,
+  "eye": [
+   -0.24,
+   -4,
+   1.5
+  ],
+  "target": [
+   0.12,
+   0,
+   1.38
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "She points at the moon. Very funny.",
+  "intent": "Remove the second moon. Aim fingertip and eyes at the one sky object. Keep both feet planted and show the keeper\u2019s reaction."
+ },
+ {
+  "parent": "NC070",
+  "start": 13910,
+  "end": 14170,
+  "eye": [
+   1,
+   -7,
+   3.7
+  ],
+  "target": [
+   0,
+   0,
+   2.48
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "At midnight the first food shipment arrives. Then another. Over the next week, the basket makes eighty trips.",
+  "intent": "Make an eighty-trip montage through recurring wheel and inventory matches, alternating payloads and times of day."
+ },
+ {
+  "parent": "NC071",
+  "start": 14170,
+  "end": 14468,
+  "eye": [
+   0.94,
+   -4.93,
+   2
+  ],
+  "target": [
+   0,
+   0,
+   1.23
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "By day fourteen you've got enough food to last past day sixty. The warehouse has clean water. Kit gets a note from his mother every morning.",
+  "intent": "Crosscut the two groups\u2019 gains. Let Kit\u2019s notes accumulate rather than leaving June beside a crate."
+ },
+ {
+  "parent": "NC072",
+  "start": 14468,
+  "end": 14648,
+  "eye": [
+   0.67,
+   -2.54,
+   3.66
+  ],
+  "target": [
+   0,
+   0,
+   3
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "And then, one morning, the basket arrives with a bell inside.",
+  "intent": "Nest the bell inside the basket with foreground slats occluding its lower portion. Let the loaded carrier settle."
+ },
+ {
+  "parent": "NC073",
+  "start": 14648,
+  "end": 14922,
+  "eye": [
+   0.67,
+   -2.54,
+   3.66
+  ],
+  "target": [
+   0,
+   0,
+   3
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "It's an old brass ship's bell. There's a strip of red tape around the handle and a note tied to the clapper.",
+  "intent": "Attach a visible folded note and frayed red tape. The free-standing bell alone does not explain the discovery."
+ },
+ {
+  "parent": "NC074",
+  "start": 14922,
+  "end": 15049,
+  "eye": [
+   0.28,
+   -3.41,
+   1.83
+  ],
+  "target": [
+   0,
+   0,
+   1.57
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "If you hear this underwater, open the door.",
+  "intent": "Keep a corner of the bell visible as the note unfolds to reading size."
+ },
+ {
+  "parent": "NC075",
+  "start": 15049,
+  "end": 15288,
+  "eye": [
+   0.4,
+   -2.63,
+   1.4
+  ],
+  "target": [
+   0,
+   0,
+   1.4243000000000001
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "You turn the note over. Nell takes it from you. For once, she has absolutely nothing to say.",
+  "intent": "Turn to the blank side, exchange the sheet and hold Nell\u2019s reaction. Preserve the tape when the bell returns."
+ },
+ {
+  "parent": "NC076",
+  "start": 15288,
+  "end": 15558,
+  "eye": [
+   2,
+   -4,
+   2.51
+  ],
+  "target": [
+   0,
+   -1,
+   1
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "Day eighteen. You find the door on a drawing in the back of a filing cabinet. It's under the stairs, halfway down the lock wall.",
+  "intent": "Follow the drawing out of its drawer. Match the marked location under the stairs to a real exterior."
+ },
+ {
+  "parent": "NC077",
+  "start": 15558,
+  "end": 15745,
+  "eye": [
+   0.6,
+   -6.48,
+   2.24
+  ],
+  "target": [
+   0,
+   0,
+   1.08
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Behind it is a service tunnel. It runs underneath the river and comes up in the warehouse cellar.",
+  "intent": "Avoid showing June and the surveyor already walking inside before the route is understood. Use an unoccupied section."
+ },
+ {
+  "parent": "NC078",
+  "start": 15745,
+  "end": 15990,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Kit wants to walk over to see his mother. Nell says the tunnel filled with water nine years ago. She was there when they sealed it.",
+  "intent": "Stage Kit stepping toward the route and Nell stopping him. Connect her memory to a visible seal."
+ },
+ {
+  "parent": "NC079",
+  "start": 15990,
+  "end": 16075,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Then why send the bell? Nell doesn't answer. She takes the drawing up to the roof and stays there until dark.",
+  "intent": "Replace the keeper and oversized bell with Nell taking the drawing outside. Let the sky darken around her."
+ },
+ {
+  "parent": "NC079",
+  "start": 16075,
+  "end": 16242,
+  "eye": [
+   -0.53,
+   -2.34,
+   1.62
+  ],
+  "target": [
+   0.56,
+   0,
+   1.53
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Then why send the bell? Nell doesn't answer. She takes the drawing up to the roof and stays there until dark.",
+  "intent": "Replace the keeper and oversized bell with Nell taking the drawing outside. Let the sky darken around her."
+ },
+ {
+  "parent": "NC080",
+  "start": 16242,
+  "end": 16479,
+  "eye": [
+   1,
+   -7,
+   2
+  ],
+  "target": [
+   0,
+   0,
+   1.51
+  ],
+  "lens_vertical_degrees": 40,
+  "cue": "Day twenty-three. A storm comes in off the sea. The first wave tears the weather station off the pier.",
+  "intent": "An opaque wave covers the image. Establish the station and show the support fail before foam obscures it."
+ },
+ {
+  "parent": "NC081",
+  "start": 16479,
+  "end": 16704,
+  "eye": [
+   1,
+   -7,
+   3.7
+  ],
+  "target": [
+   0,
+   0,
+   2.48
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "The second takes the trolley cable. You watch it whip across the water. The green basket disappears.",
+  "intent": "Anchor the wave at the pier. Separate one cable end, whip it clear, then let the basket sink and stay lost."
+ },
+ {
+  "parent": "NC082",
+  "start": 16704,
+  "end": 16902,
+  "eye": [
+   0.4,
+   -2.63,
+   1.4
+  ],
+  "target": [
+   0,
+   0,
+   1.1099999999999999
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Kit is standing at the window with a letter in his hand. He folds it up and slides it into his pocket.",
+  "intent": "The paper scales down in the hand. Animate two folds and actual insertion. Leave empty fingertips and an occupied pocket."
+ },
+ {
+  "parent": "NC083",
+  "start": 16902,
+  "end": 16977,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Then the radio crackles. A woman's voice comes through. North Cut, are you receiving?",
+  "intent": "Start with the handset still in its cradle. Hold Kit\u2019s reaction before the grab so the next beat has a starting state."
+ },
+ {
+  "parent": "NC083",
+  "start": 16977,
+  "end": 17074,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.19
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Then the radio crackles. A woman's voice comes through. North Cut, are you receiving?",
+  "intent": "Start with the handset still in its cradle. Hold Kit\u2019s reaction before the grab so the next beat has a starting state."
+ },
+ {
+  "parent": "NC084",
+  "start": 17074,
+  "end": 17204,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Kit grabs the microphone so fast he knocks the screwdriver loose. The radio dies. You've never seen twelve people look for a screwdriver that hard.",
+  "intent": "Show a causal tug, fall, radio loss, hands searching and deliberate replacement. The tool currently moves far from Kit."
+ },
+ {
+  "parent": "NC084",
+  "start": 17204,
+  "end": 17365,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.19
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Kit grabs the microphone so fast he knocks the screwdriver loose. The radio dies. You've never seen twelve people look for a screwdriver that hard.",
+  "intent": "Show a causal tug, fall, radio loss, hands searching and deliberate replacement. The tool currently moves far from Kit."
+ },
+ {
+  "parent": "NC085",
+  "start": 17365,
+  "end": 17480,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "When the voice comes back, it belongs to his mother. Her name is June. The storm has knocked the warehouse fence flat.",
+  "intent": "Stay with June once her voice returns and show the physical breach through the loading bay."
+ },
+ {
+  "parent": "NC085",
+  "start": 17480,
+  "end": 17621,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "When the voice comes back, it belongs to his mother. Her name is June. The storm has knocked the warehouse fence flat.",
+  "intent": "Stay with June once her voice returns and show the physical breach through the loading bay."
+ },
+ {
+  "parent": "NC086",
+  "start": 17621,
+  "end": 17859,
+  "eye": [
+   0.39,
+   -2.14,
+   1.65
+  ],
+  "target": [
+   0,
+   0.54,
+   1.4
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "The dead are in the loading bay. The twelve survivors have moved upstairs. There's a steel door between them and the stairs.",
+  "intent": "Place living people upstairs while the group below presses in. Preserve the threshold, stairs and barrier in one view."
+ },
+ {
+  "parent": "NC087",
+  "start": 17859,
+  "end": 18081,
+  "eye": [
+   0.39,
+   -2.14,
+   1.65
+  ],
+  "target": [
+   0,
+   0.54,
+   1.4
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "You ask how long it'll hold. June says, hang on. You hear a chair scrape. Then a heavy knock.",
+  "intent": "Move June away from the radio, let chair legs scrape and show an impact moving the barricade."
+ },
+ {
+  "parent": "NC088",
+  "start": 18081,
+  "end": 18151,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "She comes back on. A little less time than when you asked.",
+  "intent": "Use a short changed expression and slower return after the knock, then leave the pause intact."
+ },
+ {
+  "parent": "NC088",
+  "start": 18151,
+  "end": 18233,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "She comes back on. A little less time than when you asked.",
+  "intent": "Use a short changed expression and slower return after the knock, then leave the pause intact."
+ },
+ {
+  "parent": "NC089",
+  "start": 18233,
+  "end": 18438,
+  "eye": [
+   0.6,
+   -6.48,
+   2.24
+  ],
+  "target": [
+   0,
+   0,
+   1.08
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Nell spreads the drawing on the floor. There's something she didn't tell you about that tunnel.",
+  "intent": "Show Nell unfolding the second sheet with people around it. Motivate the explanatory cut from the physical page."
+ },
+ {
+  "parent": "NC090",
+  "start": 18438,
+  "end": 18711,
+  "eye": [
+   0.6,
+   -6.48,
+   2.24
+  ],
+  "target": [
+   0,
+   0,
+   1.08
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "There are two tunnels. One for water. One for people. The lower one flooded. The upper one was supposed to stay dry.",
+  "intent": "Keep the distinct lower blue channel. Join the upper passage to clear endpoints and show the elevation difference."
+ },
+ {
+  "parent": "NC091",
+  "start": 18711,
+  "end": 18894,
+  "eye": [
+   0.6,
+   -6.48,
+   2.24
+  ],
+  "target": [
+   0,
+   0,
+   1.08
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "But nine years ago a survey crew went down the upper tunnel and never came back through this door.",
+  "intent": "Replace a tiny solitary walker with a readable group disappearing around a bend. Establish which side is waiting."
+ },
+ {
+  "parent": "NC092",
+  "start": 18894,
+  "end": 18994,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Nell was the last person to hear them. They rang the emergency bell. Her supervisor told her to wait for a pressure reading.",
+  "intent": "Keep Nell as the listener during the order. Use a visibly earlier version of the station and the same wheel."
+ },
+ {
+  "parent": "NC092",
+  "start": 18994,
+  "end": 19125,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Nell was the last person to hear them. They rang the emergency bell. Her supervisor told her to wait for a pressure reading.",
+  "intent": "Keep Nell as the listener during the order. Use a visibly earlier version of the station and the same wheel."
+ },
+ {
+  "parent": "NC093",
+  "start": 19125,
+  "end": 19391,
+  "eye": [
+   -0.43,
+   -4.58,
+   1.66
+  ],
+  "target": [
+   -0.1,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "By the time the dial reached zero, the ringing had stopped. Nell has spent nine years wondering what would have happened if she'd opened it sooner.",
+  "intent": "Keep the hesitation. Ensure the number and needle agree. Match the exact camera angle to NC134."
+ },
+ {
+  "parent": "NC094",
+  "start": 19391,
+  "end": 19471,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "June cuts in. She knows what happened to that crew. One of them is sitting right next to her.",
+  "intent": "Let June turn and pass the handset to someone outside frame. Hold back the face until the greeting."
+ },
+ {
+  "parent": "NC094",
+  "start": 19471,
+  "end": 19577,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "June cuts in. She knows what happened to that crew. One of them is sitting right next to her.",
+  "intent": "Let June turn and pass the handset to someone outside frame. Hold back the face until the greeting."
+ },
+ {
+  "parent": "NC095",
+  "start": 19577,
+  "end": 19714,
+  "eye": [
+   0.5,
+   -2.43,
+   1.69
+  ],
+  "target": [
+   -0.17,
+   -0.3,
+   1.38
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "A man's voice comes on. He says, hello, little sister.",
+  "intent": "Establish a grip through the handle. Shift only the eyes and shoulders before letting the fingers slacken."
+ },
+ {
+  "parent": "NC096",
+  "start": 19714,
+  "end": 19754,
+  "eye": [
+   0.5,
+   -2.43,
+   1.69
+  ],
+  "target": [
+   -0.17,
+   -0.3,
+   1.38
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Nell drops the cup she's holding. It rolls under the desk. Nobody picks it up.",
+  "intent": "Keep the accelerating drop and low angle. Let the handle cause a wobble, cast a floor shadow and let the cup pass behind the desk leg."
+ },
+ {
+  "parent": "NC096",
+  "start": 19754,
+  "end": 19872,
+  "eye": [
+   1,
+   -2.61,
+   0.29
+  ],
+  "target": [
+   0.87,
+   -0.42,
+   0.38
+  ],
+  "lens_vertical_degrees": 30,
+  "cue": "Nell drops the cup she's holding. It rolls under the desk. Nobody picks it up.",
+  "intent": "Keep the accelerating drop and low angle. Let the handle cause a wobble, cast a floor shadow and let the cup pass behind the desk leg."
+ },
+ {
+  "parent": "NC097",
+  "start": 19872,
+  "end": 20160,
+  "eye": [
+   0.6,
+   -6.48,
+   2.24
+  ],
+  "target": [
+   0,
+   0,
+   1.08
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "The crew had found another exit. A hatch in the old canteen. The company told them the lock crew had been evacuated. Each side thought the other had left them.",
+  "intent": "Show people emerging into the canteen. A repeated tunnel diagram alone cannot establish where the crew survived."
+ },
+ {
+  "parent": "NC098",
+  "start": 20160,
+  "end": 20411,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "There\u2019s a handle just inside the tunnel, past the last steel door. A rod runs to the stair bell. No electricity needed.",
+  "intent": "Connect the section to real cellar and stair shots. Retain the revised axial motion and physically anchor the striker."
+ },
+ {
+  "parent": "NC099",
+  "start": 20411,
+  "end": 20511,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "Nell\u2019s brother tells you the signal. \u201cTwo rings. Wait. Then three. That means we\u2019re at your door.\u201d",
+  "intent": "Hold the exact contact for readability. Show the disconnected electrical path separately and let one pulse travel from the handle."
+ },
+ {
+  "parent": "NC099",
+  "start": 20511,
+  "end": 20639,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Nell\u2019s brother tells you the signal. \u201cTwo rings. Wait. Then three. That means we\u2019re at your door.\u201d",
+  "intent": "Hold the exact contact for readability. Show the disconnected electrical path separately and let one pulse travel from the handle."
+ },
+ {
+  "parent": "NC100",
+  "start": 20639,
+  "end": 20694,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "You ask why June sent the spare bell instead of writing all that down.",
+  "intent": "Have the keeper examine the taped spare and gesture at the missing information."
+ },
+ {
+  "parent": "NC100",
+  "start": 20694,
+  "end": 20757,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "You ask why June sent the spare bell instead of writing all that down.",
+  "intent": "Have the keeper examine the taped spare and gesture at the missing information."
+ },
+ {
+  "parent": "NC101",
+  "start": 20757,
+  "end": 20894,
+  "eye": [
+   0.4,
+   -2.63,
+   1.4
+  ],
+  "target": [
+   0,
+   0,
+   1.4243000000000001
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "She says she did. Three pages. In the green basket with the red lid.",
+  "intent": "Show the pages being packed in a short recalled insert. Carry the lid color into the underwater shot."
+ },
+ {
+  "parent": "NC102",
+  "start": 20894,
+  "end": 21076,
+  "eye": [
+   1,
+   -7,
+   3.7
+  ],
+  "target": [
+   0,
+   0,
+   -0.52
+  ],
+  "lens_vertical_degrees": 42,
+  "cue": "You look over the side at the river. Somewhere down there is a very useful set of instructions.",
+  "intent": "The carrier is visible briefly. Add three trapped sheets and allow time for the visual joke."
+ },
+ {
+  "parent": "NC103",
+  "start": 21076,
+  "end": 21345,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Day twenty-four. The warehouse crew gets down a back stairway into the cellar. But the storm has pushed the tide above the door on your side.",
+  "intent": "Show the warehouse crew descending while the tide rises at the opposite hatch. The exterior keeper shot omits them."
+ },
+ {
+  "parent": "NC104",
+  "start": 21345,
+  "end": 21555,
+  "eye": [
+   0.6,
+   -3,
+   1.6
+  ],
+  "target": [
+   0.42,
+   0,
+   1.36
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The pressure on the outer hatch pins it shut. The next tide low enough to expose it comes in thirty-six days.",
+  "intent": "Demonstrate why the hatch cannot move. Ground the wait of thirty-six days in a projected level curve."
+ },
+ {
+  "parent": "NC105",
+  "start": 21555,
+  "end": 21707,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "June has food. Nell\u2019s brother has both lamps. The upper tunnel\u2019s dry.",
+  "intent": "Light the group in the dry tunnel. Keep the person holding the lamp identifiable and respect the dialogue ambiguity."
+ },
+ {
+  "parent": "NC106",
+  "start": 21707,
+  "end": 21900,
+  "eye": [
+   0.39,
+   -2.14,
+   1.65
+  ],
+  "target": [
+   0,
+   0.54,
+   1.4
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "There's just one thing. When they went downstairs, somebody followed them.",
+  "intent": "Replace the immediate crowd reveal with a lone follower entering after the group."
+ },
+ {
+  "parent": "NC107",
+  "start": 21900,
+  "end": 22150,
+  "eye": [
+   0.39,
+   -2.14,
+   1.65
+  ],
+  "target": [
+   0,
+   0.54,
+   1.4
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "It's the man from the loading bay. He's on the cellar side of the fire door. You can hear him hitting it through June's radio.",
+  "intent": "Scale the follower to the actual slot. Show each impact from both sides of this door."
+ },
+ {
+  "parent": "NC108",
+  "start": 22150,
+  "end": 22245,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "One knock every few seconds. Then two sets of knocks. Then so many that June has to get right up against the microphone.",
+  "intent": "Build from one source to several and have June bring the mic to her mouth. Tie the changed pose to the noise."
+ },
+ {
+  "parent": "NC108",
+  "start": 22245,
+  "end": 22368,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "One knock every few seconds. Then two sets of knocks. Then so many that June has to get right up against the microphone.",
+  "intent": "Build from one source to several and have June bring the mic to her mouth. Tie the changed pose to the noise."
+ },
+ {
+  "parent": "NC109",
+  "start": 22368,
+  "end": 22603,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Nell\u2019s brother leads them through six steel partitions. One by one, they close the doors behind them.",
+  "intent": "The guide walks in place beside an oversized radio. Advance the crew in depth. Shut the doors in depth order behind them."
+ },
+ {
+  "parent": "NC110",
+  "start": 22603,
+  "end": 22804,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "At the third partition the radio cuts out. That's the last time you hear June's voice for a month.",
+  "intent": "Keep the device at hand scale or give it a clearly separate insert. Lose the signal at partition three and hold on the silent receiver."
+ },
+ {
+  "parent": "NC111",
+  "start": 22804,
+  "end": 23009,
+  "eye": [
+   0.44,
+   -3.02,
+   1.34
+  ],
+  "target": [
+   0,
+   0,
+   0.59
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Day thirty. Kit starts leaving his shoes at the top of the stairs. He says he wants to be ready.",
+  "intent": "The two red blocks dwarf the worn shoes. Remove the actual shoes from Kit\u2019s feet and place them side by side on the tread."
+ },
+ {
+  "parent": "NC112",
+  "start": 23009,
+  "end": 23213,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Day thirty-eight. The wind changes. All the floating wreckage in the harbor piles up against your sea gate.",
+  "intent": "Show the wind reverse and recognizable debris pile against the gate. The standard keeper wide has no visible accumulation."
+ },
+ {
+  "parent": "NC113",
+  "start": 23213,
+  "end": 23429,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "That includes the little white fishing boat. The cabin window is broken. The man who used to be inside it is gone.",
+  "intent": "Keep the occupant absent. Establish the damaged boat at the gate before cutting into the window. Preserve the break in NC129\u2013133."
+ },
+ {
+  "parent": "NC114",
+  "start": 23429,
+  "end": 23643,
+  "eye": [
+   1,
+   -5.34,
+   1
+  ],
+  "target": [
+   0,
+   0,
+   0
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "You find him on the service ladder that evening. His jacket is caught on a rung. His feet are still trying to walk.",
+  "intent": "Expose the snag in an insert. Keep the creature\u2019s weight below the trapped shoulder and clear of support."
+ },
+ {
+  "parent": "NC115",
+  "start": 23643,
+  "end": 23871,
+  "eye": [
+   1,
+   -5.34,
+   1
+  ],
+  "target": [
+   0,
+   0,
+   0
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "You fold the ladder up from the deck. The jacket tears. He drops into the tide and disappears under the walkway.",
+  "intent": "Keep the operator visible on top of the deck until release. Rotate the jacket attachment with the ladder and leave torn cloth behind."
+ },
+ {
+  "parent": "NC116",
+  "start": 23871,
+  "end": 24064,
+  "eye": [
+   3,
+   -9,
+   4.66
+  ],
+  "target": [
+   0,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "That's when you realize something. Every dead person who walked off that pier is still down there.",
+  "intent": "Use a cut beneath the walkway to show the accumulated figures. Replaying a walking crowd on land misses the discovery."
+ },
+ {
+  "parent": "NC117",
+  "start": 24064,
+  "end": 24302,
+  "eye": [
+   3,
+   -9,
+   4.66
+  ],
+  "target": [
+   0,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "For weeks the current has been sweeping them against the lock wall. In two days the water drops low enough to uncover the first steps.",
+  "intent": "Show the direction of drift toward the wall. Reveal the first steps using a single water mask across the full view."
+ },
+ {
+  "parent": "NC118",
+  "start": 24302,
+  "end": 24475,
+  "eye": [
+   3,
+   -9,
+   4.66
+  ],
+  "target": [
+   0,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "On day sixty it'll uncover the door. And everything standing in front of it.",
+  "intent": "Show the soon-exposed hatch and the bodies before it together. A plan view hides their vertical relationship."
+ },
+ {
+  "parent": "NC119",
+  "start": 24475,
+  "end": 24728,
+  "eye": [
+   -1,
+   -4,
+   2.19
+  ],
+  "target": [
+   -2.67,
+   0,
+   1.35
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "Day fifty-nine. You spend the afternoon watching the water fall. At sunset, the first head breaks the surface.",
+  "intent": "Keep sunset and the first emergence. Frame closer so the displacement is legible."
+ },
+ {
+  "parent": "NC120",
+  "start": 24728,
+  "end": 24925,
+  "eye": [
+   3,
+   -9,
+   4.66
+  ],
+  "target": [
+   0,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "Then another. By midnight you count eighty-three. A solid crowd between you and the hatch.",
+  "intent": "Build the 83-person obstruction separately from the pier. Keep the exit visible behind them and avoid the stock marching shot."
+ },
+ {
+  "parent": "NC121",
+  "start": 24925,
+  "end": 25169,
+  "eye": [
+   -0.33,
+   -2.37,
+   1.78
+  ],
+  "target": [
+   0,
+   -0.53,
+   1.46
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "The electric alarm on the stairs keeps shorting in the spray. You cut the wire. At two in the morning you fall asleep in the chair.",
+  "intent": "Show spray causing a short, the physical cut and exhausted sleep. Match the resulting ends to NC006."
+ },
+ {
+  "parent": "NC122",
+  "start": 25169,
+  "end": 25415,
+  "eye": [
+   2.4,
+   -2.87,
+   1.87
+  ],
+  "target": [
+   1.77,
+   0,
+   1.48
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "An hour later, the stair bell rings. Twice. A pause. Then three. The signal.",
+  "intent": "Repeat the opening composition and ring intervals. Keep the bell mounted at the stairs rather than enlarging it beside the keeper."
+ },
+ {
+  "parent": "NC123",
+  "start": 25415,
+  "end": 25546,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "This time, you know who's pulling the handle.",
+  "intent": "Cut to the person pulling the handle before the keeper\u2019s recognition. Keep the electrical alarm inactive."
+ },
+ {
+  "parent": "NC124",
+  "start": 25546,
+  "end": 25857,
+  "eye": [
+   3,
+   -9,
+   4.66
+  ],
+  "target": [
+   0,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "Day sixty. Three in the morning. The tide is still dropping. In forty minutes the hatch will clear the water.",
+  "intent": "Place the remaining drop against the actual hatch. Keep the clock and waterline in the same composition."
+ },
+ {
+  "parent": "NC125",
+  "start": 25857,
+  "end": 26155,
+  "eye": [
+   3,
+   -9,
+   4.66
+  ],
+  "target": [
+   0,
+   0,
+   1.22
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "Eighty-three dead people on the landing. Another thousand on the pier. And twelve people behind a steel door waiting for you to open it.",
+  "intent": "Locate the blocked landing, distant pier and twelve inside in a coherent section. Keep the counts tied to their locations."
+ },
+ {
+  "parent": "NC126",
+  "start": 26155,
+  "end": 26457,
+  "eye": [
+   -1.0,
+   -3.91,
+   1.85
+  ],
+  "target": [
+   -1.82,
+   0,
+   1.14
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "Nell picks up the brass bell June sent. She walks to the far end of the deck, holds it over the railing, and gives it one good swing.",
+  "intent": "Show Nell carrying it to the far end, leaning over and swinging once. Stop the pendulum after the action."
+ },
+ {
+  "parent": "NC127",
+  "start": 26457,
+  "end": 26738,
+  "eye": [
+   2.34,
+   -5.86,
+   2.78
+  ],
+  "target": [
+   0,
+   2,
+   1.59
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "The heads below you turn. A few take a step. Then the tunnel bell rings again. They turn straight back.",
+  "intent": "Show heads turn toward Nell, the first feet move, then bodies reverse to the fixed bell. Cut back from the ringing bell to prove the reversal."
+ },
+ {
+  "parent": "NC128",
+  "start": 26738,
+  "end": 26913,
+  "eye": [
+   0,
+   -3,
+   1.39
+  ],
+  "target": [
+   0,
+   0,
+   1.34
+  ],
+  "lens_vertical_degrees": 41,
+  "cue": "You need the sound to move. Kit looks at the empty trolley wheel above the cabin. Then he looks at the fishing boat.",
+  "intent": "Kit\u2019s second look needs an immediate target. Match to the boat and keep its broken pane visible."
+ },
+ {
+  "parent": "NC128",
+  "start": 26913,
+  "end": 27005,
+  "eye": [
+   0.25,
+   -3.18,
+   1.53
+  ],
+  "target": [
+   0,
+   -1.14,
+   1.45
+  ],
+  "lens_vertical_degrees": 31,
+  "cue": "You need the sound to move. Kit looks at the empty trolley wheel above the cabin. Then he looks at the fishing boat.",
+  "intent": "Kit\u2019s second look needs an immediate target. Match to the boat and keep its broken pane visible."
+ },
+ {
+  "parent": "NC129",
+  "start": 27005,
+  "end": 27272,
+  "eye": [
+   4,
+   -9,
+   5
+  ],
+  "target": [
+   0,
+   0,
+   2.11
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "You still have the boat. You still have the mail line. And for the first time in two months the river is running hard out to sea.",
+  "intent": "The closed-looking window bank loses NC113\u2019s damage. Keep the loose frame legible, show the mail line and the flow direction."
+ },
+ {
+  "parent": "NC130",
+  "start": 27272,
+  "end": 27540,
+  "eye": [
+   2.32,
+   -5.8,
+   3.9
+  ],
+  "target": [
+   0.38,
+   0,
+   2.73
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "Nell hangs the spare bell from the mast. Kit ties the clapper to the loose window frame. Every time the boat rolls, the frame swings.",
+  "intent": "Keep both helpers. Draw the fastening and slack-to-taut motion. Pin both boots to the rolling deck and isolate the clapper strike."
+ },
+ {
+  "parent": "NC131",
+  "start": 27540,
+  "end": 27717,
+  "eye": [
+   4,
+   -10,
+   6.72
+  ],
+  "target": [
+   0,
+   1,
+   0.66
+  ],
+  "lens_vertical_degrees": 46,
+  "cue": "The first ring brings six of them off the stairs. The next brings twenty.",
+  "intent": "Preserve staggered starts. Spread movement down the actual stairs and ramp. The group compresses too soon and hides the second departure."
+ },
+ {
+  "parent": "NC132",
+  "start": 27717,
+  "end": 27995,
+  "eye": [
+   4,
+   -10,
+   6.72
+  ],
+  "target": [
+   0,
+   1,
+   0.66
+  ],
+  "lens_vertical_degrees": 46,
+  "cue": "You let the line run through your hands. The fishing boat drifts along the outside of the wall. Thirty yards. Sixty. Ninety.",
+  "intent": "Route the line through both palms and a bow fitting, away from the roof. Feed it hand over hand and keep followers advancing."
+ },
+ {
+  "parent": "NC133",
+  "start": 27995,
+  "end": 28264,
+  "eye": [
+   4,
+   -10,
+   6.72
+  ],
+  "target": [
+   0,
+   1,
+   0.66
+  ],
+  "lens_vertical_degrees": 46,
+  "cue": "The crowd follows the sound right down the sloping ramp. The last few vanish under the water, still reaching for that little white boat.",
+  "intent": "Most travel is over before this line. Retain walkers on the slope through the phrase, then occlude feet, hips, shoulders and last fingers."
+ },
+ {
+  "parent": "NC134",
+  "start": 28264,
+  "end": 28344,
+  "eye": [
+   0.6,
+   -3,
+   1.6
+  ],
+  "target": [
+   0.42,
+   0,
+   1.36
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The gauge touches zero. Nell's hand is on the wheel. This time nobody tells her to wait.",
+  "intent": "Keep zero. Stop the profile foot cycle. Regrip around the near arc before the elbows straighten. Show the latch releasing."
+ },
+ {
+  "parent": "NC134",
+  "start": 28344,
+  "end": 28478,
+  "eye": [
+   -0.43,
+   -4.58,
+   1.66
+  ],
+  "target": [
+   -0.1,
+   0,
+   1.18
+  ],
+  "lens_vertical_degrees": 34,
+  "cue": "The gauge touches zero. Nell's hand is on the wheel. This time nobody tells her to wait.",
+  "intent": "Keep zero. Stop the profile foot cycle. Regrip around the near arc before the elbows straighten. Show the latch releasing."
+ },
+ {
+  "parent": "NC135",
+  "start": 28478,
+  "end": 28678,
+  "eye": [
+   0.69,
+   -6.22,
+   2.33
+  ],
+  "target": [
+   -0.61,
+   0,
+   1.24
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "The hatch opens. A work lamp shines straight into your eyes. A man with a gray beard steps through and pulls Nell into his arms.",
+  "intent": "Have the brother cross the sill carrying the light. Lower it visibly, close the distance, turn shoulders inward and settle into a two-arm hug."
+ },
+ {
+  "parent": "NC135",
+  "start": 28678,
+  "end": 28741,
+  "eye": [
+   0.32,
+   -2.97,
+   1.88
+  ],
+  "target": [
+   0,
+   0,
+   1.31
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "The hatch opens. A work lamp shines straight into your eyes. A man with a gray beard steps through and pulls Nell into his arms.",
+  "intent": "Have the brother cross the sill carrying the light. Lower it visibly, close the distance, turn shoulders inward and settle into a two-arm hug."
+ },
+ {
+  "parent": "NC136",
+  "start": 28741,
+  "end": 28826,
+  "eye": [
+   0.69,
+   -6.22,
+   2.33
+  ],
+  "target": [
+   -0.61,
+   0,
+   1.24
+  ],
+  "lens_vertical_degrees": 38,
+  "cue": "Kit is halfway down the stairs before his mother even sees him. He's wearing one shoe.",
+  "intent": "Restore headroom at the first tread. Show real knee compression and June discovering Kit late. Separate forearms from his face in the hug."
+ },
+ {
+  "parent": "NC136",
+  "start": 28826,
+  "end": 28911,
+  "eye": [
+   0.32,
+   -2.97,
+   1.88
+  ],
+  "target": [
+   0,
+   0,
+   1.08
+  ],
+  "lens_vertical_degrees": 35,
+  "cue": "Kit is halfway down the stairs before his mother even sees him. He's wearing one shoe.",
+  "intent": "Restore headroom at the first tread. Show real knee compression and June discovering Kit late. Separate forearms from his face in the hug."
+ },
+ {
+  "parent": "NC137",
+  "start": 28911,
+  "end": 29148,
+  "eye": [
+   1.4,
+   -8.99,
+   5.96
+  ],
+  "target": [
+   0,
+   0,
+   1.16
+  ],
+  "lens_vertical_degrees": 36,
+  "cue": "At sunrise you count twenty-four people in the cabin. For the first time in sixty days, you're off duty.",
+  "intent": "Replace the eight-by-three standing layout. Seat some people, stagger others around shared activities and light them from the same sunrise."
+ },
+ {
+  "parent": "NC138",
+  "start": 29148,
+  "end": 29398,
+  "eye": [
+   1,
+   -6,
+   2.47
+  ],
+  "target": [
+   0,
+   0,
+   1
+  ],
+  "lens_vertical_degrees": 37,
+  "cue": "June puts a sandwich on the desk. You ask if she's got mustard. She laughs. Then the radio comes alive.",
+  "intent": "Show June sliding the food into frame. Match the earlier exchange and animate the laugh before the interruption."
+ },
+ {
+  "parent": "NC139",
+  "start": 29398,
+  "end": 29483,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "It's the operator at the next lock, eight miles down the coast. He wants to know if you've lost a white fishing boat.",
+  "intent": "Establish the distant caller by a visual change of location or a receiver insert. Keep the radio at believable scale in shared shots."
+ },
+ {
+  "parent": "NC139",
+  "start": 29483,
+  "end": 29590,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "It's the operator at the next lock, eight miles down the coast. He wants to know if you've lost a white fishing boat.",
+  "intent": "Establish the distant caller by a visual change of location or a receiver insert. Keep the radio at believable scale in shared shots."
+ },
+ {
+  "parent": "NC140",
+  "start": 29590,
+  "end": 29655,
+  "eye": [
+   0.79,
+   -3.69,
+   1.51
+  ],
+  "target": [
+   0.16,
+   0,
+   1.25
+  ],
+  "lens_vertical_degrees": 33,
+  "cue": "You tell him yes. He asks you to come get it. You ask why.",
+  "intent": "Animate a slight puzzled eye move, then hold through the pause. Avoid a premature view of the boat."
+ },
+ {
+  "parent": "NC140",
+  "start": 29655,
+  "end": 29739,
+  "eye": [
+   0.4,
+   -2.51,
+   1.58
+  ],
+  "target": [
+   -0.24,
+   -0.08,
+   1.41
+  ],
+  "lens_vertical_degrees": 32,
+  "cue": "You tell him yes. He asks you to come get it. You ask why.",
+  "intent": "Animate a slight puzzled eye move, then hold through the pause. Avoid a premature view of the boat."
+ },
+ {
+  "parent": "NC141",
+  "start": 29739,
+  "end": 29894,
+  "eye": [
+   2,
+   -6,
+   13
+  ],
+  "target": [
+   1,
+   0,
+   0
+  ],
+  "lens_vertical_degrees": 28,
+  "cue": "\u201cIt\u2019s been going in circles for twenty minutes. And it\u2019s bringing half the city with it.\u201d",
+  "intent": "Keep the tangent rotation. Generate a fading wake from prior stern positions. Break the dotted ellipse and spaced queue into disturbed water and uneven groups."
+ },
+ {
+  "parent": "NC141",
+  "start": 29894,
+  "end": 30030,
+  "eye": [
+   1,
+   -7,
+   17
+  ],
+  "target": [
+   -1,
+   0,
+   0
+  ],
+  "lens_vertical_degrees": 54,
+  "cue": "\u201cIt\u2019s been going in circles for twenty minutes. And it\u2019s bringing half the city with it.\u201d",
+  "intent": "Keep the tangent rotation. Generate a fading wake from prior stern positions. Break the dotted ellipse and spaced queue into disturbed water and uneven groups."
+ }
+]

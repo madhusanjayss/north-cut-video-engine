@@ -1,0 +1,16 @@
+box|The box lands hard enough to pop both latches. A sandwich, a coil of cable, and about forty little brass keys scatter across your deck.
+runner|The woman takes two steps back. She runs. She jumps. Her hands hit the edge and slide right off.
+depth|You hear the splash. Then you see her hanging from the rubber bumper underneath the walkway.
+crowd|The first dead man follows her over. So does the second. Neither one reaches for anything on the way down.
+ladder|She waits until the pier clears. Then she climbs up the service ladder, takes the sandwich out of your hand, and asks if you've got mustard.
+pair|Her name is Nell. She used to fix the pumps here. Which is good, because at sunrise the power goes out.
+wide|The river gate is shut. The sea gate is shut. The walkway is up. For the moment, nothing can get to you.
+room|You check the emergency cupboard. Six cases of food, twenty meals in each. Two people, one meal each per day. Sixty days if you eat light.
+tank|The drinking water tank holds six hundred liters. At five liters a day between you, the water will outlast the food.
+battery|Power is the problem. The little battery bank runs the radio and the cabin lights. One lift of the walkway would drain it.
+gate|The big gates don't need electricity. They move on the tide. But you have to get the water level exactly the same on both sides first.
+map|Nell draws two lines on the window. When they meet, you've got about nine minutes to move a gate by hand.
+face|You ask how often that happens. Twice a day, she says. On a good day.
+wide|Day four. You learn what a bad day looks like.
+boat|A white fishing boat drifts toward the sea gate. A bedsheet hangs from the mast. Somebody has painted a number on it.
+sign|Eleven. Then a hand reaches up, crosses it out, and writes ten.

@@ -1,0 +1,39 @@
+from flips import *
+import base64,html
+o=Path('outputs')
+notes=Path('work/r5notes.txt').read_text(encoding='utf-8-sig').splitlines()
+priority={3,4,11,15,19,21,22,24,37,43,44,45,69,77,79,80,81,84,109,111,113,115,121,127,129,130,131,132,133,134,135,136,137,141}
+def time(t):return '%02d:%05.2f'%(t//60,t%60)
+rows=[]
+for i,r in enumerate(b):
+ art,action=notes[i].split('|')
+ rows.append(dict(id=r['id'],frames=r['frames'],time=time(r['frames'][0]/30),priority='First' if i in priority else 'Full pass',voice=r['text'],asset_work=art,animation_work=action,intervals=[dict(id=c['id'],frames=c['frames'],sample=time(mid(c))) for c in r['children']]))
+assert [f for row in rows for c in row['intervals'] for f in range(*c['frames'])]==list(range(30030))
+(o/'R5_Beat_Plan.json').write_text(json.dumps(dict(source='R4_Film.mp4',fps=30,range_rule='Inclusive start, exclusive end. Each review interval is a sample window, not necessarily an edit.',beats=rows),indent=2,ensure_ascii=False),encoding='utf8')
+def data(n):return 'data:image/jpeg;base64,'+base64.b64encode(Path('work/'+n+'.jpg').read_bytes()).decode()
+titles=['Pier turn','Gap crossing','Ladder','Basket catch','Gate wheel','Moon gesture','Radio failure','Cup release','Jacket snag','Mast rigging','Mail line','Hatch wheel','Siblings','Stair reunion']
+ids=[4,21,24,43,44,69,84,96,115,130,132,134,135,136]
+hint=['Watch depth, large and small silhouettes, then reaction framing.','Study passing poses, planted shoes and the transition from running to lifting.','See the rear body angle and how the shot cuts closer to the obstacle.','Study how weight hangs below a fixed point. Apply that pull to Kit.','Watch a character commit body weight to a control and see the consequence.','Compare shoulder shapes, eyelids, gaze and the reverse angle.','Notice the fingertip, change of device state and immediate facial response.','Look at overlapping limbs and the separation between held objects and people.','Trace the pull from the support to the feet and the cut to the threat.','Look at the hand, device and light changing in sequence.','Compare receding surfaces, reflections and small figures against water.','Study the action followed by its mechanical payoff.','Notice how the cast share space with the object between them.','Compare overhead reaches, rear silhouette and spatial continuity.']
+a="""<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>North Cut • R4 motion review</title><style>*{box-sizing:border-box}body{background:#101925;color:#edf1fa;font:16px/1.48 system-ui;margin:3% auto;max-width:1220px;padding:0 3%}h1{font-size:clamp(32px,5vw,58px);margin:5px 0;letter-spacing:-.04em}h2{margin:16px 0 6px}b,small,label{color:#ffd065}p{max-width:900px;margin:10px 0}button,select,input{font:inherit;background:#223753;color:white;border:1px solid #4d6789;border-radius:6px;padding:8px;max-width:100%;margin:4px 0}button,select{cursor:pointer}input[type=range]{width:48%;vertical-align:middle;accent-color:#efb651}section{padding:15px;background:#172539;border-radius:12px}header{position:sticky;top:0;background:#101925fa;padding:10px 0;z-index:2}article{border-top:1px solid #40536b;padding:16px 0}aside{color:#bfcfdf;max-width:970px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{aspect-ratio:16/9;background-size:400% 800%;background-repeat:no-repeat;background-color:#111}figure{margin:0}img{width:100%;display:block}a{color:#ffd065} @media(max-width:620px){.grid{grid-template-columns:1fr}header{position:static}input[type=range]{width:90%}}</style><b>DIRECTOR’S REVIEW &nbsp; / &nbsp; REVISION 4</b><h1>North Cut in motion</h1><p>Compare 14 pairs of four-second samples. Each side shows eight stills per second, without sound. The reference demonstrates a technique in a different story. Check the film at 30 fps before judging exact contact.</p><section><select aria-label="Motion pair" id=pick>"""
+items=[]
+for j,(t,i,r) in enumerate(pairs):
+ a+=f'<option value="{j}">{j+1:02} · {time(t)} / {titles[j]}</option>'
+ items.append([data('flip%d-0'%j),data('flip%d-1'%j),t,r,['Crane','Train','Bridge','Island'][i],hint[j],rows[ids[j]]['animation_work']])
+a+="""</select> <button id=prev>Previous</button> <button id=next>Next</button><div class=grid><figure><small id=la></small><div class=tile id=left></div></figure><figure><small id=lb></small><div class=tile id=right></div></figure></div><button id=play>Play</button> <button id=back>−1</button> <button id=fwd>+1</button> <input aria-label="Sample" id=range type=range min=0 max=31 value=0> <select aria-label="Speed" id=speed><option value=125>1×</option><option value=250>½×</option></select><p id=hint></p><b>Revision 5</b><p id=fix></p></section><h2>142 beats · 293 sampled intervals</h2><aside>Each still is sampled near the middle of its review interval. The time next to a beat ID is the start of the parent beat. “First” identifies work to prove before the full pass. Review images are for comparison only.</aside><header><input id=q placeholder="NC069, ladder, 15:26 …" aria-label="Search"><select id=sel aria-label="Priority"><option value="">All priorities</option><option>First</option><option>Full pass</option></select> <button id=reset>Clear</button> <b id=count></b></header>"""
+for row in rows:
+ a+=f"""<article data-p="{row['priority']}"><b>{row['id']} &nbsp; {row['time']} &nbsp; / &nbsp; {row['priority']}</b><aside>{html.escape(row['voice'])}</aside><div class=grid>"""
+ for c in row['intervals']:a+=f"""<figure><img loading=lazy width=480 style="height:auto;aspect-ratio:16/9" alt="{c['id']}" src="{data(c['id'])}"><small>{c['id']} · {c['sample']}</small></figure>"""
+ a+='</div><p><b>Asset work &nbsp;</b>'+html.escape(row['asset_work'])+'</p><p><b>Animation &nbsp;</b>'+html.escape(row['animation_work'])+'</p></article>'
+a+='<script>const clips='+json.dumps(items,ensure_ascii=False)+""";
+const el=x=>document.getElementById(x),p=el('pick'),r=el('range'),rows=[...document.querySelectorAll('article')];let timer;
+function stamp(s){return Math.floor(s/60).toString().padStart(2,'0')+':'+(s%60).toFixed(2).padStart(5,'0')}
+function paint(n){r.value=(n+32)%32;n=+r.value;const a=clips[+p.value];for(let id of ['left','right'])el(id).style.backgroundPosition=(n%4*100/3)+'% '+(Math.floor(n/4)*100/7)+'%';el('la').textContent='North Cut R4 · '+stamp(a[2]+n/8);el('lb').textContent=a[4]+' · '+stamp(a[3]+n/8)}
+function choose(j){p.value=(j+clips.length)%clips.length;let a=clips[+p.value];el('left').style.backgroundImage='url('+a[0]+')';el('right').style.backgroundImage='url('+a[1]+')';el('hint').textContent=a[5];el('fix').textContent=a[6];paint(0)}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function run(){timer=setInterval(()=>paint(+r.value+1),+el('speed').value);el('play').textContent='Pause'}
+el('play').onclick=()=>timer?stop():run();el('speed').onchange=()=>{if(timer){stop();run()}};r.oninput=()=>{stop();paint(+r.value)};el('fwd').onclick=()=>{stop();paint(+r.value+1)};el('back').onclick=()=>{stop();paint(+r.value-1)};p.onchange=()=>choose(+p.value);el('prev').onclick=()=>choose(+p.value-1);el('next').onclick=()=>choose(+p.value+1);choose(0);
+function filter(){let n=0;for(let a of rows){a.hidden=!!((el('sel').value&&a.dataset.p!==el('sel').value)||!a.textContent.toLowerCase().includes(el('q').value.toLowerCase().trim()));if(!a.hidden)n++}el('count').textContent=n+' / 142'}
+el('q').oninput=el('sel').onchange=filter;el('reset').onclick=()=>{el('q').value=el('sel').value='';filter()};filter()</script></html>"""
+(o/'R4_Motion_Review.html').write_text(a,encoding='utf8')
+Path('work/check.js').write_text(a.split('<script>')[1].split('</script>')[0],encoding='utf8')
+print(len(a),len(rows),len(cs),len(priority))

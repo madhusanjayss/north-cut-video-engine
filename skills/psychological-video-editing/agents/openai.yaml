@@ -1,0 +1,4 @@
+interface:
+  display_name: "Psychological Video Editing"
+  short_description: "Direct hooks, visual pacing, story loops and emotional payoffs"
+  default_prompt: "Use $psychological-video-editing to map this story and produce a timecoded edit plan with hooks, attention risks, motion, contrast and payoffs."

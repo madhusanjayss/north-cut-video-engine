@@ -1,0 +1,798 @@
+[
+  {
+    "id": "cast.lock_keeper",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.lock_keeper.png"
+  },
+  {
+    "id": "cast.nell",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.nell.png"
+  },
+  {
+    "id": "cast.kit",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.kit.png"
+  },
+  {
+    "id": "cast.Mira",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Mira.png"
+  },
+  {
+    "id": "cast.Sol",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Sol.png"
+  },
+  {
+    "id": "cast.Leo",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Leo.png"
+  },
+  {
+    "id": "cast.Rae",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Rae.png"
+  },
+  {
+    "id": "cast.Cal",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Cal.png"
+  },
+  {
+    "id": "cast.Bev",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Bev.png"
+  },
+  {
+    "id": "cast.Tom",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Tom.png"
+  },
+  {
+    "id": "cast.Gwen",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Gwen.png"
+  },
+  {
+    "id": "cast.Ash",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Ash.png"
+  },
+  {
+    "id": "cast.june",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.june.png"
+  },
+  {
+    "id": "cast.surveyor",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.surveyor.png"
+  },
+  {
+    "id": "cast.Jean",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Jean.png"
+  },
+  {
+    "id": "cast.Gil",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Gil.png"
+  },
+  {
+    "id": "cast.Ned",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Ned.png"
+  },
+  {
+    "id": "cast.Pat",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Pat.png"
+  },
+  {
+    "id": "cast.Lex",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Lex.png"
+  },
+  {
+    "id": "cast.Lou",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Lou.png"
+  },
+  {
+    "id": "cast.Em",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Em.png"
+  },
+  {
+    "id": "cast.Hal",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Hal.png"
+  },
+  {
+    "id": "cast.Vic",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Vic.png"
+  },
+  {
+    "id": "cast.Joy",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      278
+    ],
+    "anchors": {
+      "feet": [
+        0,
+        0
+      ],
+      "neck": [
+        0,
+        -182
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/cast.Joy.png"
+  },
+  {
+    "id": "prop.tide_bell",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.tide_bell.png"
+  },
+  {
+    "id": "prop.tide_wheel",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.tide_wheel.png"
+  },
+  {
+    "id": "prop.mail_trolley",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.mail_trolley.png"
+  },
+  {
+    "id": "prop.square_key",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.square_key.png"
+  },
+  {
+    "id": "prop.flood_meter",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.flood_meter.png"
+  },
+  {
+    "id": "prop.lock_radio",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.lock_radio.png"
+  },
+  {
+    "id": "prop.work_lamp",
+    "version": 3,
+    "source": "../assets/harbor.js",
+    "origin": [
+      120,
+      150
+    ],
+    "anchors": {
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/prop.work_lamp.png"
+  },
+  {
+    "id": "hand.point",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      121
+    ],
+    "anchors": {
+      "wrist": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/hand.point.png"
+  },
+  {
+    "id": "hand.grip",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      121
+    ],
+    "anchors": {
+      "wrist": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/hand.grip.png"
+  },
+  {
+    "id": "hand.slip",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      121
+    ],
+    "anchors": {
+      "wrist": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/hand.slip.png"
+  },
+  {
+    "id": "hand.open",
+    "version": 3,
+    "source": "people.mjs",
+    "origin": [
+      120,
+      121
+    ],
+    "anchors": {
+      "wrist": [
+        0,
+        0
+      ]
+    },
+    "size": [
+      240,
+      300
+    ],
+    "preview": "library/hand.open.png"
+  }
+]

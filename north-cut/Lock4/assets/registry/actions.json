@@ -1,0 +1,4648 @@
+[
+  {
+    "id": "action.walk",
+    "name": "walk",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.86,
+    "distance": 136,
+    "curve": "gait",
+    "amplitude": 1,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.run",
+    "name": "run",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 3,
+    "duration": 0.52,
+    "distance": 216,
+    "curve": "gait",
+    "amplitude": 1,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sprint",
+    "name": "sprint",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 3,
+    "duration": 0.42,
+    "distance": 240,
+    "curve": "lean",
+    "amplitude": 10,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sneak",
+    "name": "sneak",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1.4,
+    "distance": 90,
+    "curve": "crouch",
+    "amplitude": 0.55,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.limp",
+    "name": "limp",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1.2,
+    "distance": 112,
+    "curve": "dip",
+    "amplitude": 12,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.crawl",
+    "name": "crawl",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1.5,
+    "distance": 75,
+    "curve": "crouch",
+    "amplitude": 1.5,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.climb",
+    "name": "climb",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1,
+    "distance": -100,
+    "curve": "climb",
+    "amplitude": 45,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.descend_stairs",
+    "name": "descend stairs",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1,
+    "distance": 125,
+    "curve": "dip",
+    "amplitude": 7,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.ascend_stairs",
+    "name": "ascend stairs",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1.1,
+    "distance": 130,
+    "curve": "lean",
+    "amplitude": 6,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.walk_backward",
+    "name": "walk backward",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.96,
+    "distance": -136,
+    "curve": "gait",
+    "amplitude": -1,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sidestep",
+    "name": "sidestep",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.72,
+    "distance": 100,
+    "curve": "sway",
+    "amplitude": 9,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.start",
+    "name": "start",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.6,
+    "distance": 45,
+    "curve": "lean",
+    "amplitude": 8,
+    "loop": false,
+    "start": 0,
+    "end": 2,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.stop",
+    "name": "stop",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 0,
+    "duration": 0.4,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": -7,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.change_direction",
+    "name": "change direction",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.7,
+    "distance": 0,
+    "curve": "turn",
+    "amplitude": 3.14159,
+    "loop": false,
+    "start": 0,
+    "end": 2,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.jump",
+    "name": "jump",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 4,
+    "duration": 0.8,
+    "distance": 0,
+    "curve": "jump",
+    "amplitude": 76,
+    "loop": false,
+    "start": 0,
+    "end": 4,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.land",
+    "name": "land",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 0,
+    "duration": 0.38,
+    "distance": 0,
+    "curve": "dip",
+    "amplitude": 21,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.fall",
+    "name": "fall",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 23,
+    "duration": 0.9,
+    "distance": 0,
+    "curve": "fall",
+    "amplitude": 1,
+    "loop": false,
+    "start": 0,
+    "end": 23,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sit_down",
+    "name": "sit down",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 1,
+    "duration": 0.8,
+    "distance": 0,
+    "curve": "sit",
+    "amplitude": 1,
+    "loop": false,
+    "start": 0,
+    "end": 1,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.stand_up",
+    "name": "stand up",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 0,
+    "duration": 0.76,
+    "distance": 0,
+    "curve": "rise",
+    "amplitude": 1,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.kneel",
+    "name": "kneel",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 0,
+    "duration": 1,
+    "distance": 0,
+    "curve": "crouch",
+    "amplitude": 1.15,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.crouch",
+    "name": "crouch",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 0,
+    "duration": 0.85,
+    "distance": 0,
+    "curve": "crouch",
+    "amplitude": 0.8,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sit",
+    "name": "sit",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 1,
+    "duration": 2,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.lie_down",
+    "name": "lie down",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 19,
+    "duration": 2,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.balance",
+    "name": "balance",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 24,
+    "duration": 1.7,
+    "distance": 0,
+    "curve": "sway",
+    "amplitude": 12,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.hide",
+    "name": "hide",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 0,
+    "duration": 1.8,
+    "distance": 0,
+    "curve": "crouch",
+    "amplitude": 1.65,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.step_back",
+    "name": "step back",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.55,
+    "distance": -80,
+    "curve": "lean",
+    "amplitude": -9,
+    "loop": false,
+    "start": 0,
+    "end": 2,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.nervous_pace",
+    "name": "nervous pace",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.76,
+    "distance": 60,
+    "curve": "sway",
+    "amplitude": 7,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.shuffle",
+    "name": "shuffle",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1.3,
+    "distance": 64,
+    "curve": "dip",
+    "amplitude": 3,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.hop",
+    "name": "hop",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 4,
+    "duration": 0.58,
+    "distance": 72,
+    "curve": "jump",
+    "amplitude": 45,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.skip",
+    "name": "skip",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.62,
+    "distance": 130,
+    "curve": "jump",
+    "amplitude": 28,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.march",
+    "name": "march",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.74,
+    "distance": 140,
+    "curve": "dip",
+    "amplitude": 9,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.stumble",
+    "name": "stumble",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 0.6,
+    "distance": 83,
+    "curve": "dip",
+    "amplitude": 18,
+    "loop": false,
+    "start": 0,
+    "end": 2,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.tiptoe",
+    "name": "tiptoe",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 2,
+    "duration": 1.24,
+    "distance": 91,
+    "curve": "jump",
+    "amplitude": 7,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.dash_start",
+    "name": "dash start",
+    "type": "action",
+    "tags": [
+      "legs"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "legs",
+    "pose": 3,
+    "duration": 0.44,
+    "distance": 156,
+    "curve": "lean",
+    "amplitude": 15,
+    "loop": false,
+    "start": 0,
+    "end": 3,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.idle",
+    "name": "idle",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 2.1,
+    "distance": 0,
+    "curve": "breathe",
+    "amplitude": 2,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.breathe",
+    "name": "breathe",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 3,
+    "distance": 0,
+    "curve": "breathe",
+    "amplitude": 5,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.stand",
+    "name": "stand",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 2,
+    "distance": 0,
+    "curve": "breathe",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.turn",
+    "name": "turn",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 1,
+    "distance": 0,
+    "curve": "turn",
+    "amplitude": 6.28318,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.lean",
+    "name": "lean",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 1.8,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": 12,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.stretch",
+    "name": "stretch",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 4,
+    "duration": 2,
+    "distance": 0,
+    "curve": "stretch",
+    "amplitude": 18,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.peek",
+    "name": "peek",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 15,
+    "duration": 1.4,
+    "distance": 0,
+    "curve": "sway",
+    "amplitude": 21,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.tremble",
+    "name": "tremble",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 0.13,
+    "distance": 0,
+    "curve": "sway",
+    "amplitude": 4,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.cry",
+    "name": "cry",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 21,
+    "duration": 0.62,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 6,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.laugh",
+    "name": "laugh",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 0.39,
+    "distance": 0,
+    "curve": "dip",
+    "amplitude": 7,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.celebrate",
+    "name": "celebrate",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 20,
+    "duration": 0.74,
+    "distance": 0,
+    "curve": "jump",
+    "amplitude": 31,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.panic",
+    "name": "panic",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 22,
+    "duration": 0.3,
+    "distance": 0,
+    "curve": "sway",
+    "amplitude": 8,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.recoil",
+    "name": "recoil",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 24,
+    "duration": 0.55,
+    "distance": 0,
+    "curve": "sway",
+    "amplitude": -25,
+    "loop": false,
+    "start": 0,
+    "end": 24,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.disappointed",
+    "name": "disappointed",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 16,
+    "duration": 1.5,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 10,
+    "loop": false,
+    "start": 0,
+    "end": 16,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.confident",
+    "name": "confident",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 10,
+    "duration": 2,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": -5,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.exhausted",
+    "name": "exhausted",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 16,
+    "duration": 1.6,
+    "distance": 0,
+    "curve": "breathe",
+    "amplitude": 10,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.bow",
+    "name": "bow",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 1.2,
+    "distance": 0,
+    "curve": "dip",
+    "amplitude": 26,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.flinch",
+    "name": "flinch",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 0.28,
+    "distance": 0,
+    "curve": "dip",
+    "amplitude": 12,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sleep",
+    "name": "sleep",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 19,
+    "duration": 3.2,
+    "distance": 0,
+    "curve": "breathe",
+    "amplitude": 3,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.shiver",
+    "name": "shiver",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 11,
+    "duration": 0.18,
+    "distance": 0,
+    "curve": "sway",
+    "amplitude": 3,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sneeze",
+    "name": "sneeze",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 0.52,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 19,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.yawn",
+    "name": "yawn",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 7,
+    "duration": 2.6,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": -11,
+    "loop": false,
+    "start": 0,
+    "end": 7,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sigh",
+    "name": "sigh",
+    "type": "action",
+    "tags": [
+      "body"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "body",
+    "pose": 0,
+    "duration": 2.1,
+    "distance": 0,
+    "curve": "dip",
+    "amplitude": 9,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.look_around",
+    "name": "look around",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 2,
+    "distance": 0,
+    "curve": "scan",
+    "amplitude": 1,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.listen",
+    "name": "listen",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 1.6,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": -8,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.nod",
+    "name": "nod",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 0.76,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 8,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.shake_head",
+    "name": "shake head",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 0.62,
+    "distance": 0,
+    "curve": "scan",
+    "amplitude": 1.4,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.look_up",
+    "name": "look up",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 15,
+    "duration": 1,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": -6,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.look_down",
+    "name": "look down",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 16,
+    "duration": 1,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 4,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.double_take",
+    "name": "double take",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 0.47,
+    "distance": 0,
+    "curve": "scan",
+    "amplitude": 1.6,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.agree",
+    "name": "agree",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 0.47,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 5,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.ponder",
+    "name": "ponder",
+    "type": "action",
+    "tags": [
+      "head"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "head",
+    "pose": 0,
+    "duration": 2.8,
+    "distance": 0,
+    "curve": "lean",
+    "amplitude": 7,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.talk",
+    "name": "talk",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 25,
+    "duration": 1.3,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 15,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.point",
+    "name": "point",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 6,
+    "duration": 1.1,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 7,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.wave",
+    "name": "wave",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 26,
+    "duration": 0.64,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": 20,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.shrug",
+    "name": "shrug",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 24,
+    "duration": 1.2,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 16,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.explain",
+    "name": "explain",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 25,
+    "duration": 1.8,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 24,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.raise_hand",
+    "name": "raise hand",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 7,
+    "duration": 0.85,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 38,
+    "loop": false,
+    "start": 0,
+    "end": 7,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.cross_arms",
+    "name": "cross arms",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 11,
+    "duration": 2,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.clap",
+    "name": "clap",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.53,
+    "distance": 0,
+    "curve": "clap",
+    "amplitude": 32,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.facepalm",
+    "name": "facepalm",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 1.4,
+    "distance": 0,
+    "curve": "face",
+    "amplitude": 13,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.think",
+    "name": "think",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 8,
+    "duration": 2.2,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 3,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.gesture",
+    "name": "gesture",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 24,
+    "duration": 1.2,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 34,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.call",
+    "name": "call",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 1.1,
+    "distance": 0,
+    "curve": "face",
+    "amplitude": 45,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.pick_up",
+    "name": "pick up",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 14,
+    "duration": 0.8,
+    "distance": 0,
+    "curve": "scoop",
+    "amplitude": 47,
+    "loop": false,
+    "start": 0,
+    "end": 14,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [
+      "hand.right"
+    ],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.put_down",
+    "name": "put down",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 14,
+    "duration": 0.8,
+    "distance": 0,
+    "curve": "scoop",
+    "amplitude": -47,
+    "loop": false,
+    "start": 0,
+    "end": 14,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [
+      "hand.right"
+    ],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.carry",
+    "name": "carry",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 29,
+    "duration": 1.1,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.hold",
+    "name": "hold",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 14,
+    "duration": 2,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.push",
+    "name": "push",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 27,
+    "duration": 1.3,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 20,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.pull",
+    "name": "pull",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 28,
+    "duration": 1.3,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": -22,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.open",
+    "name": "open",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.9,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 40,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.close",
+    "name": "close",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.84,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": -40,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.throw",
+    "name": "throw",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.75,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": 62,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.catch",
+    "name": "catch",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.62,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 28,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.read",
+    "name": "read",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 17,
+    "duration": 2.3,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 2,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.write",
+    "name": "write",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.48,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 6,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.type",
+    "name": "type",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 18,
+    "duration": 0.34,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.use_phone",
+    "name": "use phone",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 13,
+    "duration": 1.2,
+    "distance": 0,
+    "curve": "nod",
+    "amplitude": 4,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.operate_controls",
+    "name": "operate controls",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 18,
+    "duration": 0.52,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 9,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.press_button",
+    "name": "press button",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.46,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 25,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.open_door",
+    "name": "open door",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 1.4,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": -30,
+    "loop": false,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.angry_gesture",
+    "name": "angry gesture",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.53,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 21,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.point_up",
+    "name": "point up",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 7,
+    "duration": 1,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.hands_on_hips",
+    "name": "hands on hips",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 10,
+    "duration": 1,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.scratch_head",
+    "name": "scratch head",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 9,
+    "duration": 0.48,
+    "distance": 0,
+    "curve": "still",
+    "amplitude": 0,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.give",
+    "name": "give",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 12,
+    "duration": 0.74,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": 29,
+    "loop": false,
+    "start": 0,
+    "end": 12,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.receive",
+    "name": "receive",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 12,
+    "duration": 0.7,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": -29,
+    "loop": false,
+    "start": 0,
+    "end": 12,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.count_coins",
+    "name": "count coins",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.55,
+    "distance": 0,
+    "curve": "clap",
+    "amplitude": 12,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.scan_shelf",
+    "name": "scan shelf",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 6,
+    "duration": 2.1,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": 25,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.hail_bus",
+    "name": "hail bus",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 7,
+    "duration": 0.86,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": 33,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.signal_stop",
+    "name": "signal stop",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 1.6,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 50,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.check_watch",
+    "name": "check watch",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 1.6,
+    "distance": 0,
+    "curve": "clap",
+    "amplitude": 9,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.present_chart",
+    "name": "present chart",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 6,
+    "duration": 2.4,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": 13,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.lift_box",
+    "name": "lift box",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 29,
+    "duration": 1.5,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 25,
+    "loop": false,
+    "start": 0,
+    "end": 29,
+    "keys": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.ring_bell",
+    "name": "ring bell",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.68,
+    "distance": 0,
+    "curve": "raise",
+    "amplitude": 9,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.direct_traffic",
+    "name": "direct traffic",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 24,
+    "duration": 1.7,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": 48,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.sort_mail",
+    "name": "sort mail",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.83,
+    "distance": 0,
+    "curve": "reach",
+    "amplitude": -13,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.wipe_brow",
+    "name": "wipe brow",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 1.2,
+    "distance": 0,
+    "curve": "face",
+    "amplitude": 26,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.shield_eyes",
+    "name": "shield eyes",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 2,
+    "distance": 0,
+    "curve": "face",
+    "amplitude": 36,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "action.beckon",
+    "name": "beckon",
+    "type": "action",
+    "tags": [
+      "arms"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/actions.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "track": "arms",
+    "pose": 0,
+    "duration": 0.72,
+    "distance": 0,
+    "curve": "wave",
+    "amplitude": -18,
+    "loop": true,
+    "start": 0,
+    "end": 0,
+    "keys": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "speed": [
+      0.1,
+      5
+    ],
+    "interruptible": true,
+    "blend": "channel override",
+    "attachments": [],
+    "directions": [
+      "left",
+      "right"
+    ],
+    "rig": "human.v1"
+  }
+]

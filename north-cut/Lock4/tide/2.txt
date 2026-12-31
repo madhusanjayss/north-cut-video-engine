@@ -1,0 +1,18 @@
+scope|Through the binoculars you see ten people on the roof of the boat. Below them, one man keeps bumping into the cabin window from the inside.
+boat|The boat's taking on water. A boy is bailing with a plastic lunch box. Most of what he scoops out blows straight back in.
+face|Nell watches the marks on the wall. The tide is coming up. In six minutes you can open the sea gate.
+map|But the current will carry the boat past the entrance in four.
+rope|You drop the old mail basket from its wire. The boy sees it swing over the water. He stands on the rail to catch it.
+boat|The boat rolls. He misses. The basket comes back with a very surprised looking fish in it.
+face|You dump the fish. Nell gives you a look. That was dinner.
+rope|On the second swing the boy catches the basket. Someone ties the line to the bow. The little boat swings around and settles against the wall.
+depth|The two white lines meet. Nell turns the wheel. The gate opens just far enough.
+gate|You pull the boat inside. Ten people climb onto the deck. The man behind the glass stays on the boat.
+room|Nobody says a word for a while. Then the boy asks where he can put his shoes.
+box|You look at the cupboard. You've eaten eight meals. A hundred and twelve left. Twelve mouths.
+sign|Yesterday you had nearly two months of food. Today you have nine days.
+pair|The boy's name is Kit. His mother ran the harbor canteen. He knows exactly where she kept the spare supplies.
+map|He points across the river to a green warehouse. It's less than three hundred yards away.
+crowd|Between you and the warehouse are two hundred dead people, pressed shoulder to shoulder against the fence.
+key|Kit digs through the keys on the floor. He picks out a short one with a square hole in it.
+face|He says, why would we use the front door?

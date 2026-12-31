@@ -1,0 +1,19 @@
+map|Day six. The old canteen used to send hot meals out to the ships on a little overhead trolley.
+wire|Most of the cable is still there. One end goes through a hatch in the warehouse. The other ends right above your roof.
+key|The square key fits the trolley brake. Kit gives it a turn. Somewhere across the water, a counterweight drops.
+rope|A green metal basket rolls out over the river. It squeals the entire way.
+crowd|Down on the pier, every head follows it. When it stops above your cabin, so do they.
+box|Inside are three bags of onions, a dented tin of peaches and a delivery slip from the night the city fell.
+sign|On the back, in blue pen, somebody has written, send back empty. Still packing.
+face|Kit knows the handwriting. His mother makes the letter G backwards.
+wire|You send the basket back. It vanishes through the hatch. Five minutes. Ten. Then the cable moves.
+rope|This time the basket comes back with a single piece of paper. The ink is wet.
+sign|Twelve of us. Can't leave. How many on your side?
+room|Kit writes twelve. You add a second line. What do you need?
+battery|The answer arrives before dark. Light. The warehouse has enough dry food for both groups. But the only clean water is in the cellar.
+depth|The cellar is flooding. They need to see the markings on the pipes before they can shut the right valve.
+pair|You've got two work lamps. Nell packs both. You ask what you're supposed to do when it gets dark.
+wide|She points at the moon. Very funny.
+rope|At midnight the first food shipment arrives. Then another. Over the next week, the basket makes eighty trips.
+tank|By day fourteen you've got enough food to last past day sixty. The warehouse has clean water. Kit gets a note from his mother every morning.
+bell|And then, one morning, the basket arrives with a bell inside.

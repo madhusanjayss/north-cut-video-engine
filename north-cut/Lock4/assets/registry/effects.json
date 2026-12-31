@@ -1,0 +1,380 @@
+[
+  {
+    "id": "effect.smoke",
+    "name": "smoke",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.dust",
+    "name": "dust",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.fog",
+    "name": "fog",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.rain",
+    "name": "rain",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.wind",
+    "name": "wind",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.clouds",
+    "name": "clouds",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.sparks",
+    "name": "sparks",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.electricity",
+    "name": "electricity",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.flash",
+    "name": "flash",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.beam",
+    "name": "beam",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.glow",
+    "name": "glow",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.flicker",
+    "name": "flicker",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.particles",
+    "name": "particles",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.footstep_dust",
+    "name": "footstep dust",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.splash",
+    "name": "splash",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.reflection",
+    "name": "reflection",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.moving_shadow",
+    "name": "moving shadow",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.ambient",
+    "name": "ambient",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.speed_lines",
+    "name": "speed lines",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.trail",
+    "name": "trail",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.shake",
+    "name": "shake",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.impact",
+    "name": "impact",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.reaction",
+    "name": "reaction",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.tears",
+    "name": "tears",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.sweat",
+    "name": "sweat",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.question",
+    "name": "question",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  },
+  {
+    "id": "effect.exclamation",
+    "name": "exclamation",
+    "type": "effect",
+    "tags": [
+      "fx"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/draw.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "seeded": true
+  }
+]

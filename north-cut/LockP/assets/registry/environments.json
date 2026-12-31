@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "environment.pips_bedroom",
+    "name": "pips bedroom",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 0,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.pips_living_room",
+    "name": "pips living room",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 1,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.pips_kitchen",
+    "name": "pips kitchen",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 2,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.house_exterior",
+    "name": "house exterior",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 3,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.apartment_building",
+    "name": "apartment building",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 4,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.office_interior",
+    "name": "office interior",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 5,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.corporate_headquarters",
+    "name": "corporate headquarters",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 6,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.bank_exterior",
+    "name": "bank exterior",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 7,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.bank_interior",
+    "name": "bank interior",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 8,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.supermarket",
+    "name": "supermarket",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 9,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.restaurant",
+    "name": "restaurant",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 10,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.factory",
+    "name": "factory",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 11,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.warehouse",
+    "name": "warehouse",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 12,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.school",
+    "name": "school",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 13,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.classroom",
+    "name": "classroom",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 14,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.hospital",
+    "name": "hospital",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 15,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.government_building",
+    "name": "government building",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 16,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.shopping_centre",
+    "name": "shopping centre",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 17,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.public_park",
+    "name": "public park",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 18,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.city_street",
+    "name": "city street",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 19,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.traffic_intersection",
+    "name": "traffic intersection",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 20,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.data_centre",
+    "name": "data centre",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 21,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.research_laboratory",
+    "name": "research laboratory",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 22,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.farm",
+    "name": "farm",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 23,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.complete_city_overview",
+    "name": "complete city overview",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "engine/source/world.js",
+    "origin": "Invisible City RC2 • adapted",
+    "license": "project use only",
+    "index": 24,
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.bus_shelter",
+    "name": "bus shelter",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 25,
+    "layout": [
+      "bench",
+      "wayfinder",
+      "bin",
+      "streetlamp"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.rooftop",
+    "name": "rooftop",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 26,
+    "layout": [
+      "satellite",
+      "ladder",
+      "window",
+      "siren"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.workshop",
+    "name": "workshop",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 27,
+    "layout": [
+      "toolbox",
+      "hammer",
+      "wrench",
+      "ladder"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.waiting_room",
+    "name": "waiting room",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 28,
+    "layout": [
+      "bench",
+      "clock",
+      "plant_pot",
+      "window"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.post_office",
+    "name": "post office",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 29,
+    "layout": [
+      "mailbox",
+      "envelope",
+      "letter",
+      "desk"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.courtyard",
+    "name": "courtyard",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 30,
+    "layout": [
+      "tree",
+      "bench",
+      "flower",
+      "streetlamp"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.station",
+    "name": "station",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 31,
+    "layout": [
+      "train",
+      "clock",
+      "wayfinder",
+      "suitcase"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  },
+  {
+    "id": "environment.construction_site",
+    "name": "construction site",
+    "type": "environment",
+    "tags": [
+      "night",
+      "morning",
+      "city"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/urban.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "index": 32,
+    "layout": [
+      "cone",
+      "barrier",
+      "ladder",
+      "helmet"
+    ],
+    "points": {
+      "left": [
+        400,
+        850
+      ],
+      "center": [
+        960,
+        850
+      ],
+      "right": [
+        1520,
+        850
+      ]
+    },
+    "regions": {
+      "sidewalk": [
+        130,
+        760,
+        1790,
+        930
+      ]
+    }
+  }
+]

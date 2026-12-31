@@ -1,0 +1,50 @@
+{
+  "streams": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "30/1",
+      "duration": "1001.000000",
+      "nb_frames": "30030"
+    },
+    {
+      "sample_rate": "48000",
+      "avg_frame_rate": "0/0",
+      "duration": "1001.000000",
+      "nb_frames": "46923"
+    },
+    {
+      "avg_frame_rate": "0/0",
+      "duration": "1001.022000",
+      "nb_frames": "8"
+    }
+  ],
+  "chapters": [
+    {
+      "start_time": "0.000000"
+    },
+    {
+      "start_time": "120.583000"
+    },
+    {
+      "start_time": "236.487000"
+    },
+    {
+      "start_time": "353.614000"
+    },
+    {
+      "start_time": "488.270000"
+    },
+    {
+      "start_time": "614.610000"
+    },
+    {
+      "start_time": "730.006000"
+    },
+    {
+      "start_time": "851.547000"
+    }
+  ],
+  "all_pts_uniform": true,
+  "measurements": "\n\n  Integrated loudness:\n    I:         -14.5 LUFS\n    Threshold: -25.8 LUFS\n\n  Loudness range:\n    LRA:         4.5 LU\n    Threshold: -35.8 LUFS\n    LRA low:   -18.2 LUFS\n    LRA high:  -13.7 LUFS\n\n  True peak:\n    Peak:       -1.7 dBFS\n[out#0/null @ 000001e8fd8b4680] video:12434KiB audio:93844KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe=30030 fps=761 q=-0.0 Lsize=N/A time=00:16:41.00 bitrate=N/A speed=25.4x elapsed=0:00:39.46    \n"
+}

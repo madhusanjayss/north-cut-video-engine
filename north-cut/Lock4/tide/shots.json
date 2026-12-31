@@ -1,0 +1,1990 @@
+[
+  {
+    "id": "NC000",
+    "frames_30fps_exclusive_end": [
+      0,
+      157
+    ],
+    "time": "00:00.00",
+    "sample": "00:03.34",
+    "old_stage": "stairs",
+    "priority": "P1",
+    "voice": "At three in the morning, somebody rings the bell at the bottom of your stairs.",
+    "direction": "Start underwater on the vibrating stair rail. Tilt up through the waterline to the single lit cabin. Conceal the source of the ringing.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC001",
+    "frames_30fps_exclusive_end": [
+      157,
+      361
+    ],
+    "time": "00:05.23",
+    "sample": "00:08.72",
+    "old_stage": "stairs",
+    "priority": "P1",
+    "voice": "You sleep in a glass box above the harbor. The bottom of your stairs is under sixteen feet of water.",
+    "direction": "Reverse from inside the glass to a sectional wide that shows the actual cabin supports and submerged stair bottom. Anchor the 16 ft bracket vertically between them.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC002",
+    "frames_30fps_exclusive_end": [
+      361,
+      548
+    ],
+    "time": "00:12.03",
+    "sample": "00:15.40",
+    "old_stage": "listen",
+    "priority": "P1",
+    "voice": "You sit up. Two more rings. A pause. Then three.",
+    "direction": "Animate the sleeper pushing out of a chair. Cut from a hand gripping the armrest to the eyes counting the last three rings.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC003",
+    "frames_30fps_exclusive_end": [
+      548,
+      695
+    ],
+    "time": "00:18.27",
+    "sample": "00:20.99",
+    "old_stage": "turn",
+    "priority": "P1",
+    "voice": "Out in the dark, a thousand dead people are standing on the old ferry pier.",
+    "direction": "Show the old pier across the harbor from the operator’s window. Separate scattered near silhouettes from the mass stretching into fog.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC004",
+    "frames_30fps_exclusive_end": [
+      695,
+      809
+    ],
+    "time": "00:23.17",
+    "sample": "00:25.23",
+    "old_stage": "turn",
+    "priority": "P1",
+    "voice": "Every single one of them turns toward you.",
+    "direction": "Send a ripple of eye, head, shoulder and last foot turns toward the cabin. Leave the back row a beat behind. No marching before the cue.",
+    "benchmark": "30 Dec · 00:01 · Ensemble"
+  },
+  {
+    "id": "NC005",
+    "frames_30fps_exclusive_end": [
+      809,
+      987
+    ],
+    "time": "00:26.97",
+    "sample": "00:30.17",
+    "old_stage": "switch",
+    "priority": "P0",
+    "voice": "You reach for the switch that kills the bell. Your fingers are an inch away when you remember something.",
+    "direction": "Enter with a blue sleeve and gloved finger. Stop short of the switch with a clear strip of background still visible. Hold through the realization.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC006",
+    "frames_30fps_exclusive_end": [
+      987,
+      1081
+    ],
+    "time": "00:32.90",
+    "sample": "00:34.67",
+    "old_stage": "wire-base",
+    "priority": "P1",
+    "voice": "You cut that wire yesterday.",
+    "direction": "Match cut to separated copper ends inside the same housing. Include the custom cable routing that will recur on day 59.",
+    "benchmark": "30 Dec · 22:40.8 · Cause and effect"
+  },
+  {
+    "id": "NC007",
+    "frames_30fps_exclusive_end": [
+      1081,
+      1259
+    ],
+    "time": "00:36.03",
+    "sample": "00:39.37",
+    "old_stage": "day-base",
+    "priority": "P1",
+    "voice": "Day one. Sixty days before the bell rings, you take the worst job in the city.",
+    "direction": "Use the same frame in daylight with intact wiring. Introduce day one once and follow the operator into work.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC008",
+    "frames_30fps_exclusive_end": [
+      1259,
+      1413
+    ],
+    "time": "00:41.97",
+    "sample": "00:44.66",
+    "old_stage": "wide-base",
+    "priority": "P1",
+    "voice": "You're the night operator at the North Cut. A shipping lock between the river and the sea.",
+    "direction": "Track past the signed cabin window to the lock in three-quarter perspective. Locate the keeper against the machinery.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC009",
+    "frames_30fps_exclusive_end": [
+      1413,
+      1632
+    ],
+    "time": "00:47.10",
+    "sample": "00:50.90",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "On your left, a city of four million people. On your right, open water. In the middle, you.",
+    "direction": "Establish city left and open sea right. Draw a single path on the geography, then fade it while the camera continues.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC010",
+    "frames_30fps_exclusive_end": [
+      1632,
+      1867
+    ],
+    "time": "00:54.40",
+    "sample": "00:58.50",
+    "old_stage": "gate-base",
+    "priority": "P1",
+    "voice": "Two steel gates. A concrete chamber long enough to park a football field inside. And a little blue cabin up on legs.",
+    "direction": "Track along the chamber wall past a human-scale ladder to the two gates and raised cabin. Give the far gate real distance.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC011",
+    "frames_30fps_exclusive_end": [
+      1867,
+      2074
+    ],
+    "time": "01:02.23",
+    "sample": "01:05.84",
+    "old_stage": "room-base",
+    "priority": "P1",
+    "voice": "The chair squeaks. The kettle leaks. The radio only works if you lean a screwdriver against the back of it.",
+    "direction": "Three tactile inserts. Chair spring compresses, kettle drips, screwdriver braces the back of the radio and restores the light.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC012",
+    "frames_30fps_exclusive_end": [
+      2074,
+      2220
+    ],
+    "time": "01:09.13",
+    "sample": "01:11.79",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "You're twenty minutes into your shift when the last ferry comes in sideways.",
+    "direction": "Show the ferry broadside drifting off the normal approach line. Leave room for the full superstructure and a diagonal wake.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC013",
+    "frames_30fps_exclusive_end": [
+      2220,
+      2440
+    ],
+    "time": "01:14.00",
+    "sample": "01:17.81",
+    "old_stage": "boat-base",
+    "priority": "P1",
+    "voice": "The captain misses the landing by fifty yards. He hits a row of wooden pilings and the passenger doors spring open.",
+    "direction": "Keep the landing in frame as pilings flex and doors spring apart. Cut inside to passengers losing balance.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC014",
+    "frames_30fps_exclusive_end": [
+      2440,
+      2680
+    ],
+    "time": "01:21.33",
+    "sample": "01:25.49",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "People pour out. A few of them run. Most of them walk. The ones walking catch the ones who fall.",
+    "direction": "Let runners break through a slower stream coming through those doors. Show an obstruction and bodies changing course.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC015",
+    "frames_30fps_exclusive_end": [
+      2680,
+      2857
+    ],
+    "time": "01:29.33",
+    "sample": "01:32.62",
+    "old_stage": "runner-base",
+    "priority": "P1",
+    "voice": "A woman in an orange coat sprints along the wall. She's carrying a red metal toolbox.",
+    "direction": "Track Nell in profile, carrying weight with both arms. Offset the toolbox’s bounce from her stride. Make orange unique in this crowd.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC016",
+    "frames_30fps_exclusive_end": [
+      2857,
+      3070
+    ],
+    "time": "01:35.23",
+    "sample": "01:38.94",
+    "old_stage": "gate-base",
+    "priority": "P1",
+    "voice": "Behind her, the pier is filling up. Ahead of her, there's a six foot gap where the walkway folds back.",
+    "direction": "Look past Nell to the missing span and back toward the nearest pursuer. Retain the same rail, gap and far bumper in all subsequent shots.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC017",
+    "frames_30fps_exclusive_end": [
+      3070,
+      3245
+    ],
+    "time": "01:42.33",
+    "sample": "01:45.37",
+    "old_stage": "lever-base",
+    "priority": "P1",
+    "voice": "You can lower it from the cabin. Takes four seconds to go down. Twelve to come back up.",
+    "direction": "Frame the keeper’s finger above the bridge control. Overlay a brief hinge arc with four down and twelve up beside the actual mechanism.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC018",
+    "frames_30fps_exclusive_end": [
+      3245,
+      3411
+    ],
+    "time": "01:48.17",
+    "sample": "01:51.16",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "You count the distance between her and the first dead man. You've got maybe eight.",
+    "direction": "Return to the same profile wide. Close the gap behind Nell while the operator estimates eight seconds. Keep both hazards in frame.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC019",
+    "frames_30fps_exclusive_end": [
+      3411,
+      3617
+    ],
+    "time": "01:53.70",
+    "sample": "01:57.39",
+    "old_stage": "runner-base",
+    "priority": "P1",
+    "voice": "She sees you through the glass. She shakes her head. Then she throws you the box.",
+    "direction": "Cut on the exchanged look through glass. Head shake, wind-up, two-hand release and a turning box crossing the established gap.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC020",
+    "frames_30fps_exclusive_end": [
+      3617,
+      3944
+    ],
+    "time": "02:00.57",
+    "sample": "02:06.75",
+    "old_stage": "box-base",
+    "priority": "P1",
+    "voice": "The box lands hard enough to pop both latches. A sandwich, a coil of cable, and about forty little brass keys scatter across your deck.",
+    "direction": "Impact dents the lid. Spring both latches. Spill the cable, sandwich and keys with different friction. End close on the square-hole key.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC021",
+    "frames_30fps_exclusive_end": [
+      3944,
+      4144
+    ],
+    "time": "02:11.47",
+    "sample": "02:14.96",
+    "old_stage": "leap",
+    "priority": "P0",
+    "voice": "The woman takes two steps back. She runs. She jumps. Her hands hit the edge and slide right off.",
+    "direction": "Keep Nell in profile throughout the two retreat steps, plant, running takeoff and falling reach. Both hands briefly bear weight on the far lip before peeling free.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC022",
+    "frames_30fps_exclusive_end": [
+      4144,
+      4303
+    ],
+    "time": "02:18.13",
+    "sample": "02:20.78",
+    "old_stage": "bumper",
+    "priority": "P0",
+    "voice": "You hear the splash. Then you see her hanging from the rubber bumper underneath the walkway.",
+    "direction": "Follow the body down behind spray. Reveal tense arms over the bumper and wet boots dragging. Hold a low angle under the edge.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC023",
+    "frames_30fps_exclusive_end": [
+      4303,
+      4503
+    ],
+    "time": "02:23.43",
+    "sample": "02:26.96",
+    "old_stage": "crowd-base",
+    "priority": "P0",
+    "voice": "The first dead man follows her over. So does the second. Neither one reaches for anything on the way down.",
+    "direction": "Keep the gap visible. Two pursuers independently overrun the edge without reaching. Use two separate splashes and Nell’s reaction.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC024",
+    "frames_30fps_exclusive_end": [
+      4503,
+      4761
+    ],
+    "time": "02:30.10",
+    "sample": "02:34.60",
+    "old_stage": "ladder-base",
+    "priority": "P0",
+    "voice": "She waits until the pier clears. Then she climbs up the service ladder, takes the sandwich out of your hand, and asks if you've got mustard.",
+    "direction": "Follow alternating wet grips up the service ladder. Complete the sandwich transfer in the same frame and hold the mustard reaction.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC025",
+    "frames_30fps_exclusive_end": [
+      4761,
+      4977
+    ],
+    "time": "02:38.70",
+    "sample": "02:42.49",
+    "old_stage": "pair-base",
+    "priority": "P1",
+    "voice": "Her name is Nell. She used to fix the pumps here. Which is good, because at sunrise the power goes out.",
+    "direction": "Introduce Nell beside a pump she recognizes. At sunrise lose power in practical lamps and motor noise while daylight remains.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC026",
+    "frames_30fps_exclusive_end": [
+      4977,
+      5195
+    ],
+    "time": "02:45.90",
+    "sample": "02:49.65",
+    "old_stage": "wide-base",
+    "priority": "P1",
+    "voice": "The river gate is shut. The sea gate is shut. The walkway is up. For the moment, nothing can get to you.",
+    "direction": "Show the closed gate leaves and folded walkway in one high overview. Trace the inaccessible route briefly with a finger or line.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC027",
+    "frames_30fps_exclusive_end": [
+      5195,
+      5493
+    ],
+    "time": "02:53.17",
+    "sample": "02:58.37",
+    "old_stage": "room-base",
+    "priority": "P1",
+    "voice": "You check the emergency cupboard. Six cases of food, twenty meals in each. Two people, one meal each per day. Sixty days if you eat light.",
+    "direction": "Open the cupboard. Count six cases with twenty meals apiece. Show two portions removed from a day’s allowance.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC028",
+    "frames_30fps_exclusive_end": [
+      5493,
+      5707
+    ],
+    "time": "03:03.10",
+    "sample": "03:06.84",
+    "old_stage": "tank-base",
+    "priority": "P1",
+    "voice": "The drinking water tank holds six hundred liters. At five liters a day between you, the water will outlast the food.",
+    "direction": "Draw a tank with inspection glass and connected pipes. Compare the daily draw against the food horizon in one simple overlay.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC029",
+    "frames_30fps_exclusive_end": [
+      5707,
+      5958
+    ],
+    "time": "03:10.23",
+    "sample": "03:14.67",
+    "old_stage": "battery-base",
+    "priority": "P1",
+    "voice": "Power is the problem. The little battery bank runs the radio and the cabin lights. One lift of the walkway would drain it.",
+    "direction": "Route battery power to lights and radio, then demonstrate the projected drain of one walkway lift using the same indicator.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC030",
+    "frames_30fps_exclusive_end": [
+      5958,
+      6196
+    ],
+    "time": "03:18.60",
+    "sample": "03:22.79",
+    "old_stage": "gate-base",
+    "priority": "P1",
+    "voice": "The big gates don't need electricity. They move on the tide. But you have to get the water level exactly the same on both sides first.",
+    "direction": "Use a section through real gate leaves with unequal levels and opposing arrows. Animate equalization and reduced resistance.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC031",
+    "frames_30fps_exclusive_end": [
+      6196,
+      6394
+    ],
+    "time": "03:26.53",
+    "sample": "03:29.98",
+    "old_stage": "map-base",
+    "priority": "P0",
+    "voice": "Nell draws two lines on the window. When they meet, you've got about nine minutes to move a gate by hand.",
+    "direction": "Have Nell mark the window in perspective. Match the two lines to the moving levels outside and start the nine-minute interval on alignment.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC032",
+    "frames_30fps_exclusive_end": [
+      6394,
+      6570
+    ],
+    "time": "03:33.13",
+    "sample": "03:36.27",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "You ask how often that happens. Twice a day, she says. On a good day.",
+    "direction": "Give Nell the response in a two-shot. Two fingers, a glance at the water, then a doubtful pause. Preserve the eyeline.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC033",
+    "frames_30fps_exclusive_end": [
+      6570,
+      6668
+    ],
+    "time": "03:39.00",
+    "sample": "03:40.89",
+    "old_stage": "wide-base",
+    "priority": "P1",
+    "voice": "Day four. You learn what a bad day looks like.",
+    "direction": "Change the same window view to day four. A white shape appears offshore before the boat is identified.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC034",
+    "frames_30fps_exclusive_end": [
+      6668,
+      6896
+    ],
+    "time": "03:42.27",
+    "sample": "03:46.07",
+    "old_stage": "boat-base",
+    "priority": "P1",
+    "voice": "A white fishing boat drifts toward the sea gate. A bedsheet hangs from the mast. Somebody has painted a number on it.",
+    "direction": "Track the drifting Minnow with its full mast. Cloth billows around the number while rooftop passengers shift their weight.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC035",
+    "frames_30fps_exclusive_end": [
+      6896,
+      7095
+    ],
+    "time": "03:49.87",
+    "sample": "03:53.31",
+    "old_stage": "roof",
+    "priority": "P1",
+    "voice": "Eleven. Then a hand reaches up, crosses it out, and writes ten.",
+    "direction": "Keep the sheet attached to the mast. A sleeve leads to a brush crossing out eleven and writing ten on a clear part of the fabric.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC036",
+    "frames_30fps_exclusive_end": [
+      7095,
+      7387
+    ],
+    "time": "03:56.50",
+    "sample": "04:02.09",
+    "old_stage": "scope-base",
+    "priority": "P1",
+    "voice": "Through the binoculars you see ten people on the roof of the boat. Below them, one man keeps bumping into the cabin window from the inside.",
+    "direction": "Use a genuine binocular view. Count ten distinct people above, then dip to one figure repeatedly bumping the inside glass.",
+    "benchmark": "30 Dec · 00:01 · Ensemble"
+  },
+  {
+    "id": "NC037",
+    "frames_30fps_exclusive_end": [
+      7387,
+      7635
+    ],
+    "time": "04:06.23",
+    "sample": "04:10.59",
+    "old_stage": "boat-base",
+    "priority": "P0",
+    "voice": "The boat's taking on water. A boy is bailing with a plastic lunch box. Most of what he scoops out blows straight back in.",
+    "direction": "Cut close on Kit kneeling. Show the lunch box scooping and the wind returning the same spray into the boat.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC038",
+    "frames_30fps_exclusive_end": [
+      7635,
+      7853
+    ],
+    "time": "04:14.50",
+    "sample": "04:18.38",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "Nell watches the marks on the wall. The tide is coming up. In six minutes you can open the sea gate.",
+    "direction": "Match Nell’s gaze to a rising wet line on the wall. Show the six-minute estimate there instead of a generic pressure reading.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC039",
+    "frames_30fps_exclusive_end": [
+      7853,
+      7979
+    ],
+    "time": "04:21.77",
+    "sample": "04:24.03",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "But the current will carry the boat past the entrance in four.",
+    "direction": "Compare four minutes of drift and six until opening on one overhead plan. End with the projected boat position beyond the mouth.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC040",
+    "frames_30fps_exclusive_end": [
+      7979,
+      8196
+    ],
+    "time": "04:25.97",
+    "sample": "04:29.83",
+    "old_stage": "rope-base",
+    "priority": "P1",
+    "voice": "You drop the old mail basket from its wire. The boy sees it swing over the water. He stands on the rail to catch it.",
+    "direction": "Release a recognizable rescue basket from a fixed block. Keep the wire attached as Kit climbs onto the rolling rail.",
+    "benchmark": "25 Dec · 09:27.4 · Suspended weight"
+  },
+  {
+    "id": "NC041",
+    "frames_30fps_exclusive_end": [
+      8196,
+      8396
+    ],
+    "time": "04:33.20",
+    "sample": "04:36.67",
+    "old_stage": "boat-base",
+    "priority": "P1",
+    "voice": "The boat rolls. He misses. The basket comes back with a very surprised looking fish in it.",
+    "direction": "The rolling deck pulls his hands below the rim. Dip the basket through water and reveal a correctly scaled fish inside.",
+    "benchmark": "25 Dec · 09:27.4 · Suspended weight"
+  },
+  {
+    "id": "NC042",
+    "frames_30fps_exclusive_end": [
+      8396,
+      8533
+    ],
+    "time": "04:39.87",
+    "sample": "04:42.29",
+    "old_stage": "face-base",
+    "priority": "P0",
+    "voice": "You dump the fish. Nell gives you a look. That was dinner.",
+    "direction": "Pour the fish out in frame. Cut to Nell looking at the keeper and then the water. Leave room for the dry punchline.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC043",
+    "frames_30fps_exclusive_end": [
+      8533,
+      8796
+    ],
+    "time": "04:44.43",
+    "sample": "04:48.99",
+    "old_stage": "catch",
+    "priority": "P0",
+    "voice": "On the second swing the boy catches the basket. Someone ties the line to the bow. The little boat swings around and settles against the wall.",
+    "direction": "Track the attached basket into Kit’s two-handed grip. Bend his knees, tie the bow line in a separate insert and show the resulting hull yaw against the wall.",
+    "benchmark": "25 Dec · 09:27.4 · Suspended weight"
+  },
+  {
+    "id": "NC044",
+    "frames_30fps_exclusive_end": [
+      8796,
+      8987
+    ],
+    "time": "04:53.20",
+    "sample": "04:56.60",
+    "old_stage": "depth-base",
+    "priority": "P0",
+    "voice": "The two white lines meet. Nell turns the wheel. The gate opens just far enough.",
+    "direction": "Align the two water marks. Match cut to Nell’s hands rolling the wheel and then a narrow daylight gap between the gate leaves.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC045",
+    "frames_30fps_exclusive_end": [
+      8987,
+      9204
+    ],
+    "time": "04:59.57",
+    "sample": "05:03.35",
+    "old_stage": "gate-base",
+    "priority": "P1",
+    "voice": "You pull the boat inside. Ten people climb onto the deck. The man behind the glass stays on the boat.",
+    "direction": "Pull the boat through. Group ten identifiable survivors crossing a fixed plank. End with the isolated figure behind glass.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC046",
+    "frames_30fps_exclusive_end": [
+      9204,
+      9370
+    ],
+    "time": "05:06.80",
+    "sample": "05:09.75",
+    "old_stage": "room-base",
+    "priority": "P1",
+    "voice": "Nobody says a word for a while. Then the boy asks where he can put his shoes.",
+    "direction": "Hold on the wet silent arrivals. Kit looks down at his shoes and up to the keeper before asking. Establish the shoes for later.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC047",
+    "frames_30fps_exclusive_end": [
+      9370,
+      9589
+    ],
+    "time": "05:12.33",
+    "sample": "05:16.22",
+    "old_stage": "case",
+    "priority": "P0",
+    "voice": "You look at the cupboard. You've eaten eight meals. A hundred and twelve left. Twelve mouths.",
+    "direction": "Remove eight meals. Show 112 meals divided among twelve people as nine full days with four meals remaining. Replace the ambiguous 9 + 4.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC048",
+    "frames_30fps_exclusive_end": [
+      9589,
+      9749
+    ],
+    "time": "05:19.63",
+    "sample": "05:22.49",
+    "old_stage": "sign-base",
+    "priority": "P0",
+    "voice": "Yesterday you had nearly two months of food. Today you have nine days.",
+    "direction": "Change the same cupboard forecast from nearly sixty days to nine. Leave nine on screen through the end of the sentence.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC049",
+    "frames_30fps_exclusive_end": [
+      9749,
+      9962
+    ],
+    "time": "05:24.97",
+    "sample": "05:28.69",
+    "old_stage": "pair-base",
+    "priority": "P1",
+    "voice": "The boy's name is Kit. His mother ran the harbor canteen. He knows exactly where she kept the spare supplies.",
+    "direction": "Draw Kit recalling June’s work, with a short matching insert of her identifiable glasses and the green canteen hatch.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC050",
+    "frames_30fps_exclusive_end": [
+      9962,
+      10122
+    ],
+    "time": "05:32.07",
+    "sample": "05:34.84",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "He points across the river to a green warehouse. It's less than three hundred yards away.",
+    "direction": "Use an over-shoulder point at the real warehouse across water. Anchor the distance measure on the two banks.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC051",
+    "frames_30fps_exclusive_end": [
+      10122,
+      10331
+    ],
+    "time": "05:37.40",
+    "sample": "05:41.13",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "Between you and the warehouse are two hundred dead people, pressed shoulder to shoulder against the fence.",
+    "direction": "Track along a bowing fence under crowd pressure and reveal the blocked front entrance. Keep the warehouse in the same screen direction.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC052",
+    "frames_30fps_exclusive_end": [
+      10331,
+      10494
+    ],
+    "time": "05:44.37",
+    "sample": "05:47.33",
+    "old_stage": "key-base",
+    "priority": "P1",
+    "voice": "Kit digs through the keys on the floor. He picks out a short one with a square hole in it.",
+    "direction": "Kneel Kit over the scattered keys. Let a fingertip find the distinctive square opening and pick it up at plausible scale.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC053",
+    "frames_30fps_exclusive_end": [
+      10494,
+      10608
+    ],
+    "time": "05:49.80",
+    "sample": "05:51.84",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "He says, why would we use the front door?",
+    "direction": "Turn from Kit’s knowing expression up to the overhead line. Reveal the alternative visually before explaining it.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC054",
+    "frames_30fps_exclusive_end": [
+      10608,
+      10863
+    ],
+    "time": "05:53.60",
+    "sample": "05:58.59",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "Day six. The old canteen used to send hot meals out to the ships on a little overhead trolley.",
+    "direction": "Match the hatch to a brief earlier delivery of a steaming meal. Return to the day-six empty trolley wheel.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC055",
+    "frames_30fps_exclusive_end": [
+      10863,
+      11088
+    ],
+    "time": "06:02.10",
+    "sample": "06:06.03",
+    "old_stage": "wire-base",
+    "priority": "P1",
+    "voice": "Most of the cable is still there. One end goes through a hatch in the warehouse. The other ends right above your roof.",
+    "direction": "Follow the remaining cable continuously through its supports to the warehouse hatch and back to the roof.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC056",
+    "frames_30fps_exclusive_end": [
+      11088,
+      11353
+    ],
+    "time": "06:09.60",
+    "sample": "06:14.29",
+    "old_stage": "key-base",
+    "priority": "P0",
+    "voice": "The square key fits the trolley brake. Kit gives it a turn. Somewhere across the water, a counterweight drops.",
+    "direction": "Insert key into the square brake socket, rotate the wrist, retract the pawl and release the counterweight across the cut.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC057",
+    "frames_30fps_exclusive_end": [
+      11353,
+      11546
+    ],
+    "time": "06:18.43",
+    "sample": "06:21.82",
+    "old_stage": "rope-base",
+    "priority": "P1",
+    "voice": "A green metal basket rolls out over the river. It squeals the entire way.",
+    "direction": "Start the wheel under load and track the green carrier hanging from it. Match the squeal to wheel rotation and deceleration.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC058",
+    "frames_30fps_exclusive_end": [
+      11546,
+      11749
+    ],
+    "time": "06:24.87",
+    "sample": "06:28.54",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "Down on the pier, every head follows it. When it stops above your cabin, so do they.",
+    "direction": "Tilt down from the cable to heads following the moving sound. Stop the gaze precisely with the wheel.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC059",
+    "frames_30fps_exclusive_end": [
+      11749,
+      11983
+    ],
+    "time": "06:31.63",
+    "sample": "06:35.86",
+    "old_stage": "box-base",
+    "priority": "P1",
+    "voice": "Inside are three bags of onions, a dented tin of peaches and a delivery slip from the night the city fell.",
+    "direction": "Look inside the basket at three onion bags, dented tin and damp delivery slip. Remove the slip with a visible grip.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC060",
+    "frames_30fps_exclusive_end": [
+      11983,
+      12189
+    ],
+    "time": "06:39.43",
+    "sample": "06:43.10",
+    "old_stage": "note",
+    "priority": "P1",
+    "voice": "On the back, in blue pen, somebody has written, send back empty. Still packing.",
+    "direction": "Flip the slip in hand. Keep the message in blue irregular handwriting on actual paper. Join the reversed G to PACKING.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC061",
+    "frames_30fps_exclusive_end": [
+      12189,
+      12346
+    ],
+    "time": "06:46.30",
+    "sample": "06:49.26",
+    "old_stage": "note",
+    "priority": "P1",
+    "voice": "Kit knows the handwriting. His mother makes the letter G backwards.",
+    "direction": "Match a handwritten sample to the G. Cut to Kit recognizing it. Preserve the reversed letter without mirroring the whole page.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC062",
+    "frames_30fps_exclusive_end": [
+      12346,
+      12632
+    ],
+    "time": "06:51.53",
+    "sample": "06:56.58",
+    "old_stage": "wire-base",
+    "priority": "P1",
+    "voice": "You send the basket back. It vanishes through the hatch. Five minutes. Ten. Then the cable moves.",
+    "direction": "Send the empty carrier through the hatch. Compress five and ten minutes through two matched views and a changing shadow.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC063",
+    "frames_30fps_exclusive_end": [
+      12632,
+      12796
+    ],
+    "time": "07:01.07",
+    "sample": "07:04.02",
+    "old_stage": "rope-base",
+    "priority": "P1",
+    "voice": "This time the basket comes back with a single piece of paper. The ink is wet.",
+    "direction": "Have Kit retrieve just one sheet. Catch the wet ink in a moving glint and keep the damp corner between fingers.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC064",
+    "frames_30fps_exclusive_end": [
+      12796,
+      12946
+    ],
+    "time": "07:06.53",
+    "sample": "07:09.25",
+    "old_stage": "sign-base",
+    "priority": "P1",
+    "voice": "Twelve of us. Can't leave. How many on your side?",
+    "direction": "Frame the whole question on paper for one reading. Let the viewer see twelve before cutting to the cabin group.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC065",
+    "frames_30fps_exclusive_end": [
+      12946,
+      13103
+    ],
+    "time": "07:11.53",
+    "sample": "07:14.40",
+    "old_stage": "room-base",
+    "priority": "P1",
+    "voice": "Kit writes twelve. You add a second line. What do you need?",
+    "direction": "Show Kit writing 12 and a second hand adding the question on the same sheet. Preserve the direction and ink color.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC066",
+    "frames_30fps_exclusive_end": [
+      13103,
+      13403
+    ],
+    "time": "07:16.77",
+    "sample": "07:22.02",
+    "old_stage": "battery-base",
+    "priority": "P1",
+    "voice": "The answer arrives before dark. Light. The warehouse has enough dry food for both groups. But the only clean water is in the cellar.",
+    "direction": "Reveal LIGHT on the answer slip, then look down into the unlit warehouse cellar. Avoid an unrelated battery panel.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC067",
+    "frames_30fps_exclusive_end": [
+      13403,
+      13587
+    ],
+    "time": "07:26.77",
+    "sample": "07:30.00",
+    "old_stage": "depth-base",
+    "priority": "P1",
+    "voice": "The cellar is flooding. They need to see the markings on the pipes before they can shut the right valve.",
+    "direction": "Bring water up around the valve bank. Let a weak beam fail to reveal which pipe marking matters.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC068",
+    "frames_30fps_exclusive_end": [
+      13587,
+      13785
+    ],
+    "time": "07:32.90",
+    "sample": "07:36.41",
+    "old_stage": "pair-base",
+    "priority": "P1",
+    "voice": "You've got two work lamps. Nell packs both. You ask what you're supposed to do when it gets dark.",
+    "direction": "Pack both work lamps one at a time. Let the remaining cabin pool of light disappear on the second removal.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC069",
+    "frames_30fps_exclusive_end": [
+      13785,
+      13910
+    ],
+    "time": "07:39.50",
+    "sample": "07:41.76",
+    "old_stage": "wide-base",
+    "priority": "P0",
+    "voice": "She points at the moon. Very funny.",
+    "direction": "Align Nell’s extended forefinger, head turn and the actual moon. Reverse to the keeper’s deadpan reaction.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC070",
+    "frames_30fps_exclusive_end": [
+      13910,
+      14170
+    ],
+    "time": "07:43.67",
+    "sample": "07:48.40",
+    "old_stage": "rope-base",
+    "priority": "P1",
+    "voice": "At midnight the first food shipment arrives. Then another. Over the next week, the basket makes eighty trips.",
+    "direction": "Match cut on the pulley at midnight, dawn and rain. Alternate full and empty baskets with the growing stores.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC071",
+    "frames_30fps_exclusive_end": [
+      14170,
+      14468
+    ],
+    "time": "07:52.33",
+    "sample": "07:57.52",
+    "old_stage": "tank-base",
+    "priority": "P1",
+    "voice": "By day fourteen you've got enough food to last past day sixty. The warehouse has clean water. Kit gets a note from his mother every morning.",
+    "direction": "Crosscut full shelves, clean running water and Kit’s accumulating notes with the same handwriting. Mark day fourteen once.",
+    "benchmark": "30 Dec · 00:01 · Ensemble"
+  },
+  {
+    "id": "NC072",
+    "frames_30fps_exclusive_end": [
+      14468,
+      14648
+    ],
+    "time": "08:02.27",
+    "sample": "08:05.57",
+    "old_stage": "bell-base",
+    "priority": "P0",
+    "voice": "And then, one morning, the basket arrives with a bell inside.",
+    "direction": "Open the red lid and reveal the spare bell nestled inside, affecting the basket’s angle. Keep the bell smaller than the carrier.",
+    "benchmark": "30 Dec · 22:40.8 · Cause and effect"
+  },
+  {
+    "id": "NC073",
+    "frames_30fps_exclusive_end": [
+      14648,
+      14922
+    ],
+    "time": "08:08.27",
+    "sample": "08:13.55",
+    "old_stage": "box-base",
+    "priority": "P0",
+    "voice": "It's an old brass ship's bell. There's a strip of red tape around the handle and a note tied to the clapper.",
+    "direction": "Macro insert on frayed red tape and the note physically tied to the clapper. Maintain this design all the way to the mast.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC074",
+    "frames_30fps_exclusive_end": [
+      14922,
+      15049
+    ],
+    "time": "08:17.40",
+    "sample": "08:19.81",
+    "old_stage": "sign-base",
+    "priority": "P1",
+    "voice": "If you hear this underwater, open the door.",
+    "direction": "Read the tied instruction in the same shot. Let the string and bell edge remain visible and unobscured.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC075",
+    "frames_30fps_exclusive_end": [
+      15049,
+      15288
+    ],
+    "time": "08:21.63",
+    "sample": "08:25.83",
+    "old_stage": "pair-base",
+    "priority": "P1",
+    "voice": "You turn the note over. Nell takes it from you. For once, she has absolutely nothing to say.",
+    "direction": "Rotate the note to its blank back, pass it into Nell’s hand, then hold her unusual silence with the others watching.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC076",
+    "frames_30fps_exclusive_end": [
+      15288,
+      15558
+    ],
+    "time": "08:29.60",
+    "sample": "08:34.50",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "Day eighteen. You find the door on a drawing in the back of a filing cabinet. It's under the stairs, halfway down the lock wall.",
+    "direction": "Pull a folded plan from the cabinet. Match its hidden door symbol to the real submerged landing without exposing both tunnels yet.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC077",
+    "frames_30fps_exclusive_end": [
+      15558,
+      15745
+    ],
+    "time": "08:38.60",
+    "sample": "08:41.84",
+    "old_stage": "depth-base",
+    "priority": "P1",
+    "voice": "Behind it is a service tunnel. It runs underneath the river and comes up in the warehouse cellar.",
+    "direction": "Trace only the known path beneath the river into the cellar. Use a cutaway rather than showing people already inside.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC078",
+    "frames_30fps_exclusive_end": [
+      15745,
+      15990
+    ],
+    "time": "08:44.83",
+    "sample": "08:49.07",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "Kit wants to walk over to see his mother. Nell says the tunnel filled with water nine years ago. She was there when they sealed it.",
+    "direction": "Stage Kit starting forward with the plan and Nell stopping him. Let her eyes settle on the old seal date.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC079",
+    "frames_30fps_exclusive_end": [
+      15990,
+      16242
+    ],
+    "time": "08:53.00",
+    "sample": "08:57.36",
+    "old_stage": "bell-base",
+    "priority": "P1",
+    "voice": "Then why send the bell? Nell doesn't answer. She takes the drawing up to the roof and stays there until dark.",
+    "direction": "Follow Nell taking the drawing to the roof. Hold her small silhouette against darkening glass and sky.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC080",
+    "frames_30fps_exclusive_end": [
+      16242,
+      16479
+    ],
+    "time": "09:01.40",
+    "sample": "09:05.69",
+    "old_stage": "wide-base",
+    "priority": "P1",
+    "voice": "Day twenty-three. A storm comes in off the sea. The first wave tears the weather station off the pier.",
+    "direction": "Show the weather station before the wave. Bend supports at the impact point and sweep the assembly away. Protect interior masks.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC081",
+    "frames_30fps_exclusive_end": [
+      16479,
+      16704
+    ],
+    "time": "09:09.30",
+    "sample": "09:13.17",
+    "old_stage": "wire-base",
+    "priority": "P1",
+    "voice": "The second takes the trolley cable. You watch it whip across the water. The green basket disappears.",
+    "direction": "Second crest catches the trolley line. Snap one end, whip the free segment and sink the red-lidded carrier beneath foam.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC082",
+    "frames_30fps_exclusive_end": [
+      16704,
+      16902
+    ],
+    "time": "09:16.80",
+    "sample": "09:20.34",
+    "old_stage": "room-base",
+    "priority": "P1",
+    "voice": "Kit is standing at the window with a letter in his hand. He folds it up and slides it into his pocket.",
+    "direction": "Keep the camera at Kit’s window. Animate two folds, pocket insertion and empty fingers resting on the jacket.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC083",
+    "frames_30fps_exclusive_end": [
+      16902,
+      17074
+    ],
+    "time": "09:23.40",
+    "sample": "09:26.43",
+    "old_stage": "battery-base",
+    "priority": "P1",
+    "voice": "Then the radio crackles. A woman's voice comes through. North Cut, are you receiving?",
+    "direction": "Rack attention from the dark window to the radio speaker vibrating. Light the same indicator established on day one.",
+    "benchmark": "30 Dec · 22:40.8 · Cause and effect"
+  },
+  {
+    "id": "NC084",
+    "frames_30fps_exclusive_end": [
+      17074,
+      17365
+    ],
+    "time": "09:29.13",
+    "sample": "09:34.19",
+    "old_stage": "face-base",
+    "priority": "P0",
+    "voice": "Kit grabs the microphone so fast he knocks the screwdriver loose. The radio dies. You've never seen twelve people look for a screwdriver that hard.",
+    "direction": "Kit lunges, the microphone lead knocks the screwdriver away, the indicator dies. Show the search and the tool reseated before voice resumes.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC085",
+    "frames_30fps_exclusive_end": [
+      17365,
+      17621
+    ],
+    "time": "09:38.83",
+    "sample": "09:43.33",
+    "old_stage": "radio-base",
+    "priority": "P1",
+    "voice": "When the voice comes back, it belongs to his mother. Her name is June. The storm has knocked the warehouse fence flat.",
+    "direction": "Reveal June at the warehouse phone with the fallen fence visible behind her. Keep weather outside the building.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC086",
+    "frames_30fps_exclusive_end": [
+      17621,
+      17859
+    ],
+    "time": "09:47.37",
+    "sample": "09:51.48",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "The dead are in the loading bay. The twelve survivors have moved upstairs. There's a steel door between them and the stairs.",
+    "direction": "Track from breached loading bay up to the last survivor clearing the landing. Close the steel door into the foreground.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC087",
+    "frames_30fps_exclusive_end": [
+      17859,
+      18081
+    ],
+    "time": "09:55.30",
+    "sample": "09:59.15",
+    "old_stage": "radio-base",
+    "priority": "P1",
+    "voice": "You ask how long it'll hold. June says, hang on. You hear a chair scrape. Then a heavy knock.",
+    "direction": "Show June setting the handset down. Follow chair legs scraping toward the door and let a single impact shift the chair.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC088",
+    "frames_30fps_exclusive_end": [
+      18081,
+      18233
+    ],
+    "time": "10:02.70",
+    "sample": "10:05.43",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "She comes back on. A little less time than when you asked.",
+    "direction": "Return June to the microphone with a changed expression. Hold the uneasy joke before the next cut.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC089",
+    "frames_30fps_exclusive_end": [
+      18233,
+      18438
+    ],
+    "time": "10:07.77",
+    "sample": "10:11.46",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "Nell spreads the drawing on the floor. There's something she didn't tell you about that tunnel.",
+    "direction": "Nell kneels and unfolds the original drawing on the floor. Reveal a second folded layer under her palm.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC090",
+    "frames_30fps_exclusive_end": [
+      18438,
+      18711
+    ],
+    "time": "10:14.60",
+    "sample": "10:19.88",
+    "old_stage": "section",
+    "priority": "P1",
+    "voice": "There are two tunnels. One for water. One for people. The lower one flooded. The upper one was supposed to stay dry.",
+    "direction": "Separate the dry upper walkway from the flooded lower conduit in section. Label actual endpoints and keep scale consistent.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC091",
+    "frames_30fps_exclusive_end": [
+      18711,
+      18894
+    ],
+    "time": "10:23.70",
+    "sample": "10:26.87",
+    "old_stage": "section",
+    "priority": "P1",
+    "voice": "But nine years ago a survey crew went down the upper tunnel and never came back through this door.",
+    "direction": "Trace the earlier survey team’s route into the upper passage. Stop their lamp traces at the blind turn.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC092",
+    "frames_30fps_exclusive_end": [
+      18894,
+      19125
+    ],
+    "time": "10:29.80",
+    "sample": "10:33.83",
+    "old_stage": "pair-base",
+    "priority": "P1",
+    "voice": "Nell was the last person to hear them. They rang the emergency bell. Her supervisor told her to wait for a pressure reading.",
+    "direction": "Identify younger Nell in the flashback at the same panel. Show her hand arrested above the wheel as the order arrives.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC093",
+    "frames_30fps_exclusive_end": [
+      19125,
+      19391
+    ],
+    "time": "10:37.50",
+    "sample": "10:42.08",
+    "old_stage": "bell-base",
+    "priority": "P0",
+    "voice": "By the time the dial reached zero, the ringing had stopped. Nell has spent nine years wondering what would have happened if she'd opened it sooner.",
+    "direction": "Track the dial down to zero as the last vibration stops. Hold on a hand failing to move. Match this angle in NC134.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC094",
+    "frames_30fps_exclusive_end": [
+      19391,
+      19577
+    ],
+    "time": "10:46.37",
+    "sample": "10:49.78",
+    "old_stage": "radio-base",
+    "priority": "P1",
+    "voice": "June cuts in. She knows what happened to that crew. One of them is sitting right next to her.",
+    "direction": "Move from June’s handset to a second waiting hand beside her. Delay the full identity until the greeting.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC095",
+    "frames_30fps_exclusive_end": [
+      19577,
+      19714
+    ],
+    "time": "10:52.57",
+    "sample": "10:55.08",
+    "old_stage": "drop",
+    "priority": "P1",
+    "voice": "A man's voice comes on. He says, hello, little sister.",
+    "direction": "Keep the cup already gripped. Let Nell’s eyes lift on the familiar voice, shoulders freeze and fingers relax before the drop.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC096",
+    "frames_30fps_exclusive_end": [
+      19714,
+      19872
+    ],
+    "time": "10:57.13",
+    "sample": "11:00.08",
+    "old_stage": "drop",
+    "priority": "P0",
+    "voice": "Nell drops the cup she's holding. It rolls under the desk. Nobody picks it up.",
+    "direction": "Retain the improved release. Let the handle strike, wobble, roll and settle behind a desk leg. Hold Nell’s hand open as attention stays off the cup.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC097",
+    "frames_30fps_exclusive_end": [
+      19872,
+      20160
+    ],
+    "time": "11:02.40",
+    "sample": "11:07.38",
+    "old_stage": "section",
+    "priority": "P1",
+    "voice": "The crew had found another exit. A hatch in the old canteen. The company told them the lock crew had been evacuated. Each side thought the other had left them.",
+    "direction": "Reveal the actual alternate hatch and waiting canteen interior. Show the crew emerging instead of looping a figure along a corridor.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC098",
+    "frames_30fps_exclusive_end": [
+      20160,
+      20411
+    ],
+    "time": "11:12.00",
+    "sample": "11:16.39",
+    "old_stage": "link",
+    "priority": "P1",
+    "voice": "The bell came from the canteen end of the tunnel. A matching bell hangs below your stairs. A long steel rod connects the two ends.",
+    "direction": "Track from cellar handle through guided rod to the stair bell. Show both ends in their physical settings.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC099",
+    "frames_30fps_exclusive_end": [
+      20411,
+      20639
+    ],
+    "time": "11:20.37",
+    "sample": "11:24.25",
+    "old_stage": "link",
+    "priority": "P0",
+    "voice": "If you pull the handle in the cellar, the bell rings here. It doesn't need power. It works even when the outside landing is underwater.",
+    "direction": "One handle stroke drives an axial rod, pivoted striker and ringing bell in order. Keep the disconnected wire still below.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC100",
+    "frames_30fps_exclusive_end": [
+      20639,
+      20757
+    ],
+    "time": "11:27.97",
+    "sample": "11:30.11",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "You ask why June sent the spare bell instead of writing all that down.",
+    "direction": "Return to the portable spare. Frame it beside the operator’s questioning hand to distinguish it from the linked installation.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC101",
+    "frames_30fps_exclusive_end": [
+      20757,
+      20894
+    ],
+    "time": "11:31.90",
+    "sample": "11:34.27",
+    "old_stage": "radio-base",
+    "priority": "P1",
+    "voice": "She says she did. Three pages. In the green basket with the red lid.",
+    "direction": "Show June counting three written sheets and recalling the red lid. Reuse the carrier lost in the storm.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC102",
+    "frames_30fps_exclusive_end": [
+      20894,
+      21076
+    ],
+    "time": "11:36.47",
+    "sample": "11:39.66",
+    "old_stage": "depth-base",
+    "priority": "P1",
+    "voice": "You look over the side at the river. Somewhere down there is a very useful set of instructions.",
+    "direction": "Look down from the rail to the red lid and three trapped sheets underwater. Pause briefly on the visual joke.",
+    "benchmark": "30 Dec · 19:17 · Water perspective"
+  },
+  {
+    "id": "NC103",
+    "frames_30fps_exclusive_end": [
+      21076,
+      21345
+    ],
+    "time": "11:42.53",
+    "sample": "11:47.37",
+    "old_stage": "day-base",
+    "priority": "P1",
+    "voice": "Day twenty-four. The warehouse crew gets down a back stairway into the cellar. But the storm has pushed the tide above the door on your side.",
+    "direction": "Lead the group down the back stairs. Match to the rising exterior level closing over the far hatch.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC104",
+    "frames_30fps_exclusive_end": [
+      21345,
+      21555
+    ],
+    "time": "11:51.50",
+    "sample": "11:55.09",
+    "old_stage": "gauge-base",
+    "priority": "P1",
+    "voice": "The pressure on the outer hatch pins it shut. The next tide low enough to expose it comes in thirty-six days.",
+    "direction": "Show pressure arrows on the actual leaf, a failed turn and the projected low-water date thirty-six days away.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC105",
+    "frames_30fps_exclusive_end": [
+      21555,
+      21707
+    ],
+    "time": "11:58.50",
+    "sample": "12:01.24",
+    "old_stage": "tunnel-base",
+    "priority": "P1",
+    "voice": "June has food. Her brother has the lamps you sent. They can wait in the dry tunnel.",
+    "direction": "Use the two familiar lamps to light provisions and waiting faces. Keep the visible group identities consistent with the warehouse roster.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC106",
+    "frames_30fps_exclusive_end": [
+      21707,
+      21900
+    ],
+    "time": "12:03.57",
+    "sample": "12:06.79",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "There's just one thing. When they went downstairs, somebody followed them.",
+    "direction": "Reveal one delayed shadow entering the cellar after everyone has passed. Keep it separate from the main crowd.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC107",
+    "frames_30fps_exclusive_end": [
+      21900,
+      22150
+    ],
+    "time": "12:10.00",
+    "sample": "12:14.90",
+    "old_stage": "door-base",
+    "priority": "P1",
+    "voice": "It's the man from the loading bay. He's on the cellar side of the fire door. You can hear him hitting it through June's radio.",
+    "direction": "Isolate the loading-bay figure behind the door slot at plausible head height. Transmit one impact through the handset.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC108",
+    "frames_30fps_exclusive_end": [
+      22150,
+      22368
+    ],
+    "time": "12:18.33",
+    "sample": "12:22.12",
+    "old_stage": "radio-base",
+    "priority": "P1",
+    "voice": "One knock every few seconds. Then two sets of knocks. Then so many that June has to get right up against the microphone.",
+    "direction": "Layer a second set of knuckles, then many shadows. Push in as June shields the microphone to be heard.",
+    "benchmark": "30 Dec · 00:01 · Ensemble"
+  },
+  {
+    "id": "NC109",
+    "frames_30fps_exclusive_end": [
+      22368,
+      22603
+    ],
+    "time": "12:25.60",
+    "sample": "12:29.75",
+    "old_stage": "map-base",
+    "priority": "P0",
+    "voice": "Her brother leads everyone deeper into the tunnel. There are six steel partitions along the way. They close each one behind them.",
+    "direction": "Use the bearded surveyor as guide. Repeat distinct numbered doors in perspective and show each seal closing behind the group.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC110",
+    "frames_30fps_exclusive_end": [
+      22603,
+      22804
+    ],
+    "time": "12:33.43",
+    "sample": "12:36.98",
+    "old_stage": "battery-base",
+    "priority": "P1",
+    "voice": "At the third partition the radio cuts out. That's the last time you hear June's voice for a month.",
+    "direction": "At partition three cut the indicator and voice together. Match the silent radio to a month of the keeper waiting.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC111",
+    "frames_30fps_exclusive_end": [
+      22804,
+      23009
+    ],
+    "time": "12:40.13",
+    "sample": "12:43.88",
+    "old_stage": "day-base",
+    "priority": "P1",
+    "voice": "Day thirty. Kit starts leaving his shoes at the top of the stairs. He says he wants to be ready.",
+    "direction": "Kit deliberately places both shoes on the top tread. Keep their scale, pairing and position fixed for the reunion.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC112",
+    "frames_30fps_exclusive_end": [
+      23009,
+      23213
+    ],
+    "time": "12:46.97",
+    "sample": "12:50.59",
+    "old_stage": "wide-base",
+    "priority": "P1",
+    "voice": "Day thirty-eight. The wind changes. All the floating wreckage in the harbor piles up against your sea gate.",
+    "direction": "Reverse the wind flag and drift direction. Pile identifiable floating debris against the sea gate.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC113",
+    "frames_30fps_exclusive_end": [
+      23213,
+      23429
+    ],
+    "time": "12:53.77",
+    "sample": "12:57.51",
+    "old_stage": "boat-base",
+    "priority": "P0",
+    "voice": "That includes the little white fishing boat. The cabin window is broken. The man who used to be inside it is gone.",
+    "direction": "Remove the captive from the boat. Show the broken empty window with its loose hinged frame. Preserve the damage for the bell rig.",
+    "benchmark": "30 Dec · 19:17 · Water perspective"
+  },
+  {
+    "id": "NC114",
+    "frames_30fps_exclusive_end": [
+      23429,
+      23643
+    ],
+    "time": "13:00.97",
+    "sample": "13:04.72",
+    "old_stage": "snag",
+    "priority": "P0",
+    "voice": "You find him on the service ladder that evening. His jacket is caught on a rung. His feet are still trying to walk.",
+    "direction": "Identify the same jacket at the ladder. Hold one fold on a specific rung while both unsupported feet continue stepping.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC115",
+    "frames_30fps_exclusive_end": [
+      23643,
+      23871
+    ],
+    "time": "13:08.10",
+    "sample": "13:12.12",
+    "old_stage": "snag",
+    "priority": "P0",
+    "voice": "You fold the ladder up from the deck. The jacket tears. He drops into the tide and disappears under the walkway.",
+    "direction": "Show a hand folding the ladder. Raise the snag with its rung until cloth tears, leave a scrap attached and send the body into displaced water.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC116",
+    "frames_30fps_exclusive_end": [
+      23871,
+      24064
+    ],
+    "time": "13:15.70",
+    "sample": "13:19.17",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "That's when you realize something. Every dead person who walked off that pier is still down there.",
+    "direction": "Look beneath the walkway and match earlier splash locations to submerged figures settling at the wall.",
+    "benchmark": "30 Dec · 19:17 · Water perspective"
+  },
+  {
+    "id": "NC117",
+    "frames_30fps_exclusive_end": [
+      24064,
+      24302
+    ],
+    "time": "13:22.13",
+    "sample": "13:26.24",
+    "old_stage": "depth-base",
+    "priority": "P1",
+    "voice": "For weeks the current has been sweeping them against the lock wall. In two days the water drops low enough to uncover the first steps.",
+    "direction": "Carry drifting objects along the current toward the stairs. Drop the water mask past the first tread while architecture remains fixed.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC118",
+    "frames_30fps_exclusive_end": [
+      24302,
+      24475
+    ],
+    "time": "13:30.07",
+    "sample": "13:33.11",
+    "old_stage": "map-base",
+    "priority": "P1",
+    "voice": "On day sixty it'll uncover the door. And everything standing in front of it.",
+    "direction": "Use a projected waterline to expose the door and the obstruction together. Return to present water height after the forecast.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC119",
+    "frames_30fps_exclusive_end": [
+      24475,
+      24728
+    ],
+    "time": "13:35.83",
+    "sample": "13:40.35",
+    "old_stage": "day-base",
+    "priority": "P1",
+    "voice": "Day fifty-nine. You spend the afternoon watching the water fall. At sunset, the first head breaks the surface.",
+    "direction": "Lock the camera on the surface at sunset. Let the first crown slowly break it and create a small outward ripple.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC120",
+    "frames_30fps_exclusive_end": [
+      24728,
+      24925
+    ],
+    "time": "13:44.27",
+    "sample": "13:47.69",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "Then another. By midnight you count eighty-three. A solid crowd between you and the hatch.",
+    "direction": "Match to midnight with the blocked hatch still visible. Distinguish the 83 at the landing from the distant pier mass.",
+    "benchmark": "30 Dec · 00:01 · Ensemble"
+  },
+  {
+    "id": "NC121",
+    "frames_30fps_exclusive_end": [
+      24925,
+      25169
+    ],
+    "time": "13:50.83",
+    "sample": "13:55.12",
+    "old_stage": "wire-base",
+    "priority": "P1",
+    "voice": "The electric alarm on the stairs keeps shorting in the spray. You cut the wire. At two in the morning you fall asleep in the chair.",
+    "direction": "Spray causes a short. Show the tool severing the previously intact cable, then the operator sinking into the chair at two.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC122",
+    "frames_30fps_exclusive_end": [
+      25169,
+      25415
+    ],
+    "time": "13:58.97",
+    "sample": "14:03.31",
+    "old_stage": "bell-base",
+    "priority": "P1",
+    "voice": "One hour later the bell rings. Twice. Then three times. Just like June's brother said it would.",
+    "direction": "Repeat the opening angles and exact double, pause, triple pattern. This time include a cut to the mechanical linkage.",
+    "benchmark": "30 Dec · 22:40.8 · Cause and effect"
+  },
+  {
+    "id": "NC123",
+    "frames_30fps_exclusive_end": [
+      25415,
+      25546
+    ],
+    "time": "14:07.17",
+    "sample": "14:09.57",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "This time, you know who's pulling the handle.",
+    "direction": "Reveal who is pulling the cellar handle and let the operator recognize the pattern. Keep the electrical circuit dead.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC124",
+    "frames_30fps_exclusive_end": [
+      25546,
+      25857
+    ],
+    "time": "14:11.53",
+    "sample": "14:17.44",
+    "old_stage": "day-base",
+    "priority": "P1",
+    "voice": "Day sixty. Three in the morning. The tide is still dropping. In forty minutes the hatch will clear the water.",
+    "direction": "Anchor the forty-minute estimate to the last water mark over the hatch. Use the same geometry as the opening.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC125",
+    "frames_30fps_exclusive_end": [
+      25857,
+      26155
+    ],
+    "time": "14:21.90",
+    "sample": "14:27.13",
+    "old_stage": "crowd-base",
+    "priority": "P1",
+    "voice": "Eighty-three dead people on the landing. Another thousand on the pier. And twelve people behind a steel door waiting for you to open it.",
+    "direction": "Present a spatial three-part overview of blocked landing, remote pier and twelve waiting beyond the hatch.",
+    "benchmark": "15 Dec · 00:14 · Visual explanation"
+  },
+  {
+    "id": "NC126",
+    "frames_30fps_exclusive_end": [
+      26155,
+      26457
+    ],
+    "time": "14:31.83",
+    "sample": "14:37.20",
+    "old_stage": "pair-base",
+    "priority": "P0",
+    "voice": "Nell picks up the brass bell June sent. She walks to the far end of the deck, holds it over the railing, and gives it one good swing.",
+    "direction": "Nell lifts the taped spare, walks to the rail and swings once with follow-through. Keep the bell tethered to her grip.",
+    "benchmark": "25 Dec · 09:27.4 · Suspended weight"
+  },
+  {
+    "id": "NC127",
+    "frames_30fps_exclusive_end": [
+      26457,
+      26738
+    ],
+    "time": "14:41.90",
+    "sample": "14:46.87",
+    "old_stage": "bell-base",
+    "priority": "P0",
+    "voice": "The heads below you turn. A few take a step. Then the tunnel bell rings again. They turn straight back.",
+    "direction": "Turn a few heads toward Nell then reverse them on the fixed signal. Keep people at environmental scale and out of the cabin interior.",
+    "benchmark": "30 Dec · 22:40.8 · Cause and effect"
+  },
+  {
+    "id": "NC128",
+    "frames_30fps_exclusive_end": [
+      26738,
+      27005
+    ],
+    "time": "14:51.27",
+    "sample": "14:55.97",
+    "old_stage": "face-base",
+    "priority": "P0",
+    "voice": "You need the sound to move. Kit looks at the empty trolley wheel above the cabin. Then he looks at the fishing boat.",
+    "direction": "Follow Kit’s two glances from the empty trolley wheel to the damaged boat. Do not restore the lost carrier.",
+    "benchmark": "30 Dec · 03:59 · Body language"
+  },
+  {
+    "id": "NC129",
+    "frames_30fps_exclusive_end": [
+      27005,
+      27272
+    ],
+    "time": "15:00.17",
+    "sample": "15:04.86",
+    "old_stage": "boat-base",
+    "priority": "P1",
+    "voice": "You still have the boat. You still have the mail line. And for the first time in two months the river is running hard out to sea.",
+    "direction": "Show the surviving mail line, boat and outbound current in one plan. Distinguish this rope from the snapped supply cable.",
+    "benchmark": "30 Dec · 19:17 · Water perspective"
+  },
+  {
+    "id": "NC130",
+    "frames_30fps_exclusive_end": [
+      27272,
+      27540
+    ],
+    "time": "15:09.07",
+    "sample": "15:13.91",
+    "old_stage": "mount",
+    "priority": "P0",
+    "voice": "Nell hangs the spare bell from the mast. Kit ties the clapper to the loose window frame. Every time the boat rolls, the frame swings.",
+    "direction": "Tie the bell hanger to the mast, then clapper to window. Roll the deck so the hinged frame pulls the clapper into contact.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC131",
+    "frames_30fps_exclusive_end": [
+      27540,
+      27717
+    ],
+    "time": "15:18.00",
+    "sample": "15:21.16",
+    "old_stage": "lure",
+    "priority": "P0",
+    "voice": "The first ring brings six of them off the stairs. The next brings twenty.",
+    "direction": "Make six distinct walkers leave the steps, then twenty after the next strike. Keep a visible path between them and the boat.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC132",
+    "frames_30fps_exclusive_end": [
+      27717,
+      27995
+    ],
+    "time": "15:23.90",
+    "sample": "15:28.79",
+    "old_stage": "boat-base",
+    "priority": "P0",
+    "voice": "You let the line run through your hands. The fishing boat drifts along the outside of the wall. Thirty yards. Sixty. Ninety.",
+    "direction": "Show line feeding through gloves and becoming taut. Follow the boat past three wall marks at thirty, sixty and ninety yards.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC133",
+    "frames_30fps_exclusive_end": [
+      27995,
+      28264
+    ],
+    "time": "15:33.17",
+    "sample": "15:37.82",
+    "old_stage": "crowd-base",
+    "priority": "P0",
+    "voice": "The crowd follows the sound right down the sloping ramp. The last few vanish under the water, still reaching for that little white boat.",
+    "direction": "Use a real sloping ramp descending below the water mask. Progressively hide legs, torsos and hands as the crowd follows.",
+    "benchmark": "19 Dec · 00:05.6 · Profile stride"
+  },
+  {
+    "id": "NC134",
+    "frames_30fps_exclusive_end": [
+      28264,
+      28478
+    ],
+    "time": "15:42.13",
+    "sample": "15:45.98",
+    "old_stage": "zero",
+    "priority": "P0",
+    "voice": "The gauge touches zero. Nell's hand is on the wheel. This time nobody tells her to wait.",
+    "direction": "Preserve the visible zero. Match the flashback framing and show Nell’s connected arm and second grip turning the resistant wheel immediately.",
+    "benchmark": "19 Dec · 03:19 · Load-bearing grip"
+  },
+  {
+    "id": "NC135",
+    "frames_30fps_exclusive_end": [
+      28478,
+      28741
+    ],
+    "time": "15:49.27",
+    "sample": "15:53.85",
+    "old_stage": "hug",
+    "priority": "P0",
+    "voice": "The hatch opens. A work lamp shines straight into your eyes. A man with a gray beard steps through and pulls Nell into his arms.",
+    "direction": "Slide the actual hatch open, sweep a lamp beam across Nell, reveal her bearded brother crossing the sill, then turn both into a full embrace.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC136",
+    "frames_30fps_exclusive_end": [
+      28741,
+      28911
+    ],
+    "time": "15:58.03",
+    "sample": "16:01.02",
+    "old_stage": "hug",
+    "priority": "P0",
+    "voice": "Kit is halfway down the stairs before his mother even sees him. He's wearing one shoe.",
+    "direction": "Place Kit’s supporting foot on each actual tread. Show the missing shoe, June’s late recognition and a kneeling catch on the landing.",
+    "benchmark": "15 Dec · 13:58.8 · Shared space"
+  },
+  {
+    "id": "NC137",
+    "frames_30fps_exclusive_end": [
+      28911,
+      29148
+    ],
+    "time": "16:03.70",
+    "sample": "16:07.90",
+    "old_stage": "group",
+    "priority": "P0",
+    "voice": "At sunrise you count twenty-four people in the cabin. For the first time in sixty days, you're off duty.",
+    "direction": "Replace the roster grid with a sunrise cutaway of twenty-four people in small groups sitting, leaning, sharing food and attending to others.",
+    "benchmark": "30 Dec · 00:01 · Ensemble"
+  },
+  {
+    "id": "NC138",
+    "frames_30fps_exclusive_end": [
+      29148,
+      29398
+    ],
+    "time": "16:11.60",
+    "sample": "16:15.98",
+    "old_stage": "room-base",
+    "priority": "P1",
+    "voice": "June puts a sandwich on the desk. You ask if she's got mustard. She laughs. Then the radio comes alive.",
+    "direction": "June slides the sandwich across a real desk. Match the earlier handoff, hold the mustard laugh and interrupt it with the radio.",
+    "benchmark": "25 Dec · 16:54 · Hand contact"
+  },
+  {
+    "id": "NC139",
+    "frames_30fps_exclusive_end": [
+      29398,
+      29590
+    ],
+    "time": "16:19.93",
+    "sample": "16:23.31",
+    "old_stage": "radio-base",
+    "priority": "P1",
+    "voice": "It's the operator at the next lock, eight miles down the coast. He wants to know if you've lost a white fishing boat.",
+    "direction": "Place the radio in the keeper’s hand and cut briefly to the downstream lock operator looking out of a window.",
+    "benchmark": "25 Dec · 00:06 · Harbor depth"
+  },
+  {
+    "id": "NC140",
+    "frames_30fps_exclusive_end": [
+      29590,
+      29739
+    ],
+    "time": "16:26.33",
+    "sample": "16:28.82",
+    "old_stage": "face-base",
+    "priority": "P1",
+    "voice": "You tell him yes. He asks if you could please come and get it.",
+    "direction": "Hold the keeper’s puzzled reply and the caller’s pause. Leave the boat out of frame until the punchline.",
+    "benchmark": "30 Dec · 07:23 · Facial acting"
+  },
+  {
+    "id": "NC141",
+    "frames_30fps_exclusive_end": [
+      29739,
+      30030
+    ],
+    "time": "16:31.30",
+    "sample": "16:36.37",
+    "old_stage": "end",
+    "priority": "P1",
+    "voice": "There's a pause. Then he says, it's been going around in circles for twenty minutes. And it's bringing half the city with it.",
+    "direction": "End from above with hull turning tangent to its path, fading curved foam behind the stern, shore-bound crowd and clear water separating them.",
+    "benchmark": "30 Dec · 19:17 · Water perspective"
+  }
+]

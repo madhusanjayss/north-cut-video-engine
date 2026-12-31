@@ -1,0 +1,18 @@
+project "North Cut | Cast blocking" {
+ resolution: 1920x1080;
+ fps: 24;
+ seed: 184;
+}
+scene "Cabin" {
+ background: "environment.city_street" { variant: night; }
+ character keeper: "character.lock_keeper" { position: (570, 890); facing: right; emotion: alert; }
+ character mechanic: "character.nell" { position: (1250, 890); facing: left; emotion: worried; }
+ asset bell: "prop.tide_bell" { position: (930, 750); }
+ parallel {
+   keeper: look_at bell;
+   mechanic: emotion surprised over 0.5s;
+   camera: closeup mechanic over 1s;
+ }
+ wait 1s;
+}
+

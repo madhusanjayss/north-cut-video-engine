@@ -1,0 +1,17 @@
+depth|There are two tunnels. One for water. One for people. The lower one flooded. The upper one was supposed to stay dry.
+map|But nine years ago a survey crew went down the upper tunnel and never came back through this door.
+pair|Nell was the last person to hear them. They rang the emergency bell. Her supervisor told her to wait for a pressure reading.
+bell|By the time the dial reached zero, the ringing had stopped. Nell has spent nine years wondering what would have happened if she'd opened it sooner.
+radio|June cuts in. She knows what happened to that crew. One of them is sitting right next to her.
+face|A man's voice comes on. He says, hello, little sister.
+pair|Nell drops the cup she's holding. It rolls under the desk. Nobody picks it up.
+map|The crew had found another exit. A hatch in the old canteen. The company told them the lock crew had been evacuated. Each side thought the other had left them.
+bell|The bell came from the canteen end of the tunnel. A matching bell hangs below your stairs. A long steel rod connects the two ends.
+wire|If you pull the handle in the cellar, the bell rings here. It doesn't need power. It works even when the outside landing is underwater.
+face|You ask why June sent the spare bell instead of writing all that down.
+radio|She says she did. Three pages. In the green basket with the red lid.
+depth|You look over the side at the river. Somewhere down there is a very useful set of instructions.
+day|Day twenty-four. The warehouse crew gets down a back stairway into the cellar. But the storm has pushed the tide above the door on your side.
+gauge|The pressure on the outer hatch pins it shut. The next tide low enough to expose it comes in thirty-six days.
+tunnel|June has food. Her brother has the lamps you sent. They can wait in the dry tunnel.
+crowd|There's just one thing. When they went downstairs, somebody followed them.

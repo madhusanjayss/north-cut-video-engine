@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Everyone becomes a millionaire",
+    "events": [
+      {
+        "tick": 1,
+        "type": "millionaire"
+      }
+    ]
+  },
+  {
+    "title": "Shortage",
+    "events": [
+      {
+        "tick": 1,
+        "type": "shortage"
+      },
+      {
+        "tick": 2,
+        "type": "market"
+      }
+    ]
+  },
+  {
+    "title": "Automation",
+    "events": [
+      {
+        "tick": 2,
+        "type": "automate",
+        "business": 1
+      },
+      {
+        "tick": 3,
+        "type": "produce",
+        "business": 1,
+        "amount": 6
+      }
+    ]
+  },
+  {
+    "title": "Network outage",
+    "events": [
+      {
+        "tick": 2,
+        "type": "outage"
+      }
+    ]
+  },
+  {
+    "title": "Growth",
+    "events": [
+      {
+        "tick": 1,
+        "type": "population",
+        "amount": 24
+      }
+    ]
+  }
+]

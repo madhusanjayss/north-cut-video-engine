@@ -1,0 +1,708 @@
+[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+ScriptType: v4.00+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Base,Arial,86,&H00FFFFFF,&H00FFFFFF,&H00130D08,&H70000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,68,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.45,0:00:02.33,Base,,0,0,0,,At three in the {\c&H50CDFF&}morning,{\r}
+Dialogue: 0,0:00:02.33,0:00:03.50,Base,,0,0,0,,{\c&H50CDFF&}somebody{\r} rings the bell at
+Dialogue: 0,0:00:03.50,0:00:04.71,Base,,0,0,0,,the bottom of your {\c&H50CDFF&}stairs.{\r}
+Dialogue: 0,0:00:05.39,0:00:06.30,Base,,0,0,0,,You {\c&H50CDFF&}sleep{\r} in a glass
+Dialogue: 0,0:00:06.30,0:00:07.57,Base,,0,0,0,,box above the {\c&H50CDFF&}harbor.{\r}
+Dialogue: 0,0:00:08.13,0:00:09.37,Base,,0,0,0,,The {\c&H50CDFF&}bottom{\r} of your stairs
+Dialogue: 0,0:00:09.37,0:00:10.55,Base,,0,0,0,,is under {\c&H50CDFF&}sixteen{\r} feet of
+Dialogue: 0,0:00:10.55,0:00:11.01,Base,,0,0,0,,{\c&H50CDFF&}water.{\r}
+Dialogue: 0,0:00:12.53,0:00:13.09,Base,,0,0,0,,{\c&H50CDFF&}You{\r} sit up.
+Dialogue: 0,0:00:13.84,0:00:14.64,Base,,0,0,0,,Two more {\c&H50CDFF&}rings.{\r}
+Dialogue: 0,0:00:15.29,0:00:15.86,Base,,0,0,0,,A {\c&H50CDFF&}pause.{\r}
+Dialogue: 0,0:00:16.66,0:00:17.18,Base,,0,0,0,,Then {\c&H50CDFF&}three.{\r}
+Dialogue: 0,0:00:18.81,0:00:19.42,Base,,0,0,0,,Out in the {\c&H50CDFF&}dark,{\r}
+Dialogue: 0,0:00:19.42,0:00:20.66,Base,,0,0,0,,a {\c&H50CDFF&}thousand{\r} dead people are
+Dialogue: 0,0:00:20.66,0:00:21.90,Base,,0,0,0,,{\c&H50CDFF&}standing{\r} on the old ferry
+Dialogue: 0,0:00:21.90,0:00:22.29,Base,,0,0,0,,{\c&H50CDFF&}pier.{\r}
+Dialogue: 0,0:00:23.49,0:00:24.64,Base,,0,0,0,,Every {\c&H50CDFF&}single{\r} one of them
+Dialogue: 0,0:00:25.09,0:00:26.14,Base,,0,0,0,,turns {\c&H50CDFF&}toward{\r} you.
+Dialogue: 0,0:00:27.45,0:00:28.45,Base,,0,0,0,,You reach for the {\c&H50CDFF&}switch{\r}
+Dialogue: 0,0:00:28.45,0:00:29.42,Base,,0,0,0,,that {\c&H50CDFF&}kills{\r} the bell.
+Dialogue: 0,0:00:29.79,0:00:30.69,Base,,0,0,0,,Your {\c&H50CDFF&}fingers{\r} are an inch
+Dialogue: 0,0:00:30.69,0:00:31.93,Base,,0,0,0,,away when you remember {\c&H50CDFF&}something.{\r}
+Dialogue: 0,0:00:33.31,0:00:34.95,Base,,0,0,0,,You cut that wire {\c&H50CDFF&}yesterday.{\r}
+Dialogue: 0,0:00:36.75,0:00:37.26,Base,,0,0,0,,Day {\c&H50CDFF&}one.{\r}
+Dialogue: 0,0:00:38.00,0:00:39.29,Base,,0,0,0,,Sixty days {\c&H50CDFF&}before{\r} the bell
+Dialogue: 0,0:00:39.29,0:00:39.66,Base,,0,0,0,,{\c&H50CDFF&}rings,{\r}
+Dialogue: 0,0:00:39.66,0:00:40.62,Base,,0,0,0,,you take the {\c&H50CDFF&}worst{\r} job
+Dialogue: 0,0:00:40.62,0:00:41.18,Base,,0,0,0,,in the {\c&H50CDFF&}city.{\r}
+Dialogue: 0,0:00:42.24,0:00:43.29,Base,,0,0,0,,You're the night {\c&H50CDFF&}operator{\r} at
+Dialogue: 0,0:00:43.29,0:00:43.97,Base,,0,0,0,,the {\c&H50CDFF&}North{\r} Cut.
+Dialogue: 0,0:00:43.97,0:00:45.42,Base,,0,0,0,,A {\c&H50CDFF&}shipping{\r} lock between the
+Dialogue: 0,0:00:45.42,0:00:46.24,Base,,0,0,0,,{\c&H50CDFF&}river{\r} and the sea.
+Dialogue: 0,0:00:47.40,0:00:47.96,Base,,0,0,0,,On your {\c&H50CDFF&}left,{\r}
+Dialogue: 0,0:00:48.36,0:00:49.46,Base,,0,0,0,,a city of four {\c&H50CDFF&}million{\r}
+Dialogue: 0,0:00:49.46,0:00:49.78,Base,,0,0,0,,{\c&H50CDFF&}people.{\r}
+Dialogue: 0,0:00:49.78,0:00:50.82,Base,,0,0,0,,On your {\c&H50CDFF&}right,{\r}
+Dialogue: 0,0:00:51.25,0:00:51.94,Base,,0,0,0,,open {\c&H50CDFF&}water.{\r}
+Dialogue: 0,0:00:51.94,0:00:53.08,Base,,0,0,0,,In the {\c&H50CDFF&}middle,{\r}
+Dialogue: 0,0:00:53.18,0:00:53.51,Base,,0,0,0,,{\c&H50CDFF&}you.{\r}
+Dialogue: 0,0:00:54.75,0:00:55.60,Base,,0,0,0,,Two steel {\c&H50CDFF&}gates.{\r}
+Dialogue: 0,0:00:56.11,0:00:57.51,Base,,0,0,0,,A {\c&H50CDFF&}concrete{\r} chamber long enough
+Dialogue: 0,0:00:57.51,0:00:58.77,Base,,0,0,0,,to park a {\c&H50CDFF&}football{\r} field
+Dialogue: 0,0:00:58.77,0:00:59.32,Base,,0,0,0,,{\c&H50CDFF&}inside.{\r}
+Dialogue: 0,0:00:59.65,0:01:00.66,Base,,0,0,0,,And a {\c&H50CDFF&}little{\r} blue cabin
+Dialogue: 0,0:01:00.66,0:01:01.41,Base,,0,0,0,,up on {\c&H50CDFF&}legs.{\r}
+Dialogue: 0,0:01:02.54,0:01:03.62,Base,,0,0,0,,The chair {\c&H50CDFF&}squeaks.{\r}
+Dialogue: 0,0:01:03.62,0:01:04.48,Base,,0,0,0,,The {\c&H50CDFF&}kettle{\r} leaks.
+Dialogue: 0,0:01:04.48,0:01:06.24,Base,,0,0,0,,The {\c&H50CDFF&}radio{\r} only works if
+Dialogue: 0,0:01:06.24,0:01:07.52,Base,,0,0,0,,you lean a {\c&H50CDFF&}screwdriver{\r} against
+Dialogue: 0,0:01:07.52,0:01:08.16,Base,,0,0,0,,the {\c&H50CDFF&}back{\r} of it.
+Dialogue: 0,0:01:09.57,0:01:10.59,Base,,0,0,0,,You're twenty {\c&H50CDFF&}minutes{\r} into your
+Dialogue: 0,0:01:10.59,0:01:12.05,Base,,0,0,0,,{\c&H50CDFF&}shift{\r} when the last ferry
+Dialogue: 0,0:01:12.05,0:01:13.21,Base,,0,0,0,,comes in {\c&H50CDFF&}sideways.{\r}
+Dialogue: 0,0:01:14.28,0:01:15.47,Base,,0,0,0,,The {\c&H50CDFF&}captain{\r} misses the landing
+Dialogue: 0,0:01:15.47,0:01:16.59,Base,,0,0,0,,by fifty {\c&H50CDFF&}yards.{\r}
+Dialogue: 0,0:01:16.91,0:01:17.63,Base,,0,0,0,,He {\c&H50CDFF&}hits{\r} a row of
+Dialogue: 0,0:01:17.63,0:01:19.50,Base,,0,0,0,,wooden pilings and the {\c&H50CDFF&}passenger{\r}
+Dialogue: 0,0:01:19.50,0:01:20.49,Base,,0,0,0,,doors {\c&H50CDFF&}spring{\r} open.
+Dialogue: 0,0:01:21.63,0:01:22.53,Base,,0,0,0,,{\c&H50CDFF&}People{\r} pour out.
+Dialogue: 0,0:01:23.17,0:01:23.94,Base,,0,0,0,,A few of {\c&H50CDFF&}them{\r} run.
+Dialogue: 0,0:01:24.49,0:01:25.31,Base,,0,0,0,,Most of them {\c&H50CDFF&}walk.{\r}
+Dialogue: 0,0:01:26.15,0:01:27.40,Base,,0,0,0,,The ones {\c&H50CDFF&}walking{\r} catch the
+Dialogue: 0,0:01:27.40,0:01:28.15,Base,,0,0,0,,ones who {\c&H50CDFF&}fall.{\r}
+Dialogue: 0,0:01:30.00,0:01:30.89,Base,,0,0,0,,A woman in an {\c&H50CDFF&}orange{\r}
+Dialogue: 0,0:01:30.89,0:01:32.35,Base,,0,0,0,,coat {\c&H50CDFF&}sprints{\r} along the wall.
+Dialogue: 0,0:01:32.70,0:01:33.70,Base,,0,0,0,,She's {\c&H50CDFF&}carrying{\r} a red metal
+Dialogue: 0,0:01:33.70,0:01:34.37,Base,,0,0,0,,{\c&H50CDFF&}toolbox.{\r}
+Dialogue: 0,0:01:35.56,0:01:36.09,Base,,0,0,0,,{\c&H50CDFF&}Behind{\r} her,
+Dialogue: 0,0:01:36.47,0:01:37.62,Base,,0,0,0,,the pier is {\c&H50CDFF&}filling{\r} up.
+Dialogue: 0,0:01:38.37,0:01:38.88,Base,,0,0,0,,{\c&H50CDFF&}Ahead{\r} of her,
+Dialogue: 0,0:01:39.11,0:01:40.12,Base,,0,0,0,,{\c&H50CDFF&}there's{\r} a six foot gap
+Dialogue: 0,0:01:40.12,0:01:41.54,Base,,0,0,0,,where the {\c&H50CDFF&}walkway{\r} folds back.
+Dialogue: 0,0:01:42.56,0:01:43.28,Base,,0,0,0,,You can {\c&H50CDFF&}lower{\r} it from
+Dialogue: 0,0:01:43.28,0:01:43.76,Base,,0,0,0,,the {\c&H50CDFF&}cabin.{\r}
+Dialogue: 0,0:01:44.28,0:01:45.28,Base,,0,0,0,,Takes four {\c&H50CDFF&}seconds{\r} to go
+Dialogue: 0,0:01:45.28,0:01:45.61,Base,,0,0,0,,{\c&H50CDFF&}down.{\r}
+Dialogue: 0,0:01:46.08,0:01:47.21,Base,,0,0,0,,{\c&H50CDFF&}Twelve{\r} to come back up.
+Dialogue: 0,0:01:48.61,0:01:49.73,Base,,0,0,0,,You count the {\c&H50CDFF&}distance{\r} between
+Dialogue: 0,0:01:49.73,0:01:50.62,Base,,0,0,0,,her and the {\c&H50CDFF&}first{\r} dead
+Dialogue: 0,0:01:50.62,0:01:50.87,Base,,0,0,0,,{\c&H50CDFF&}man.{\r}
+Dialogue: 0,0:01:51.58,0:01:52.67,Base,,0,0,0,,{\c&H50CDFF&}You've{\r} got maybe eight.
+Dialogue: 0,0:01:54.20,0:01:55.03,Base,,0,0,0,,She sees you {\c&H50CDFF&}through{\r} the
+Dialogue: 0,0:01:55.03,0:01:55.48,Base,,0,0,0,,{\c&H50CDFF&}glass.{\r}
+Dialogue: 0,0:01:56.01,0:01:56.82,Base,,0,0,0,,She {\c&H50CDFF&}shakes{\r} her head.
+Dialogue: 0,0:01:57.75,0:01:58.49,Base,,0,0,0,,Then she {\c&H50CDFF&}throws{\r} you the
+Dialogue: 0,0:01:58.49,0:01:58.92,Base,,0,0,0,,{\c&H50CDFF&}box.{\r}
+Dialogue: 0,0:02:02.03,0:02:03.36,Base,,0,0,0,,The box lands hard {\c&H50CDFF&}enough{\r}
+Dialogue: 0,0:02:03.36,0:02:04.77,Base,,0,0,0,,to pop both {\c&H50CDFF&}latches.{\r}
+Dialogue: 0,0:02:05.28,0:02:06.09,Base,,0,0,0,,A {\c&H50CDFF&}sandwich,{\r}
+Dialogue: 0,0:02:06.13,0:02:07.09,Base,,0,0,0,,a coil of {\c&H50CDFF&}cable,{\r}
+Dialogue: 0,0:02:07.09,0:02:08.85,Base,,0,0,0,,and about forty {\c&H50CDFF&}little{\r} brass
+Dialogue: 0,0:02:08.85,0:02:10.61,Base,,0,0,0,,keys {\c&H50CDFF&}scatter{\r} across your deck.
+Dialogue: 0,0:02:11.80,0:02:12.98,Base,,0,0,0,,The {\c&H50CDFF&}woman{\r} takes two steps
+Dialogue: 0,0:02:12.98,0:02:13.41,Base,,0,0,0,,{\c&H50CDFF&}back.{\r}
+Dialogue: 0,0:02:13.87,0:02:14.55,Base,,0,0,0,,She {\c&H50CDFF&}runs.{\r}
+Dialogue: 0,0:02:14.55,0:02:15.29,Base,,0,0,0,,She {\c&H50CDFF&}jumps.{\r}
+Dialogue: 0,0:02:15.55,0:02:16.59,Base,,0,0,0,,Her {\c&H50CDFF&}hands{\r} hit the edge
+Dialogue: 0,0:02:16.59,0:02:17.58,Base,,0,0,0,,and {\c&H50CDFF&}slide{\r} right off.
+Dialogue: 0,0:02:18.12,0:02:19.11,Base,,0,0,0,,You hear the {\c&H50CDFF&}splash.{\r}
+Dialogue: 0,0:02:19.62,0:02:20.64,Base,,0,0,0,,Then you see her {\c&H50CDFF&}hanging{\r}
+Dialogue: 0,0:02:20.64,0:02:21.94,Base,,0,0,0,,from the rubber bumper {\c&H50CDFF&}underneath{\r}
+Dialogue: 0,0:02:21.94,0:02:22.52,Base,,0,0,0,,the {\c&H50CDFF&}walkway.{\r}
+Dialogue: 0,0:02:23.81,0:02:25.08,Base,,0,0,0,,The first dead man {\c&H50CDFF&}follows{\r}
+Dialogue: 0,0:02:25.08,0:02:25.51,Base,,0,0,0,,her {\c&H50CDFF&}over.{\r}
+Dialogue: 0,0:02:25.96,0:02:26.81,Base,,0,0,0,,So does the {\c&H50CDFF&}second.{\r}
+Dialogue: 0,0:02:27.09,0:02:28.52,Base,,0,0,0,,Neither one reaches for {\c&H50CDFF&}anything{\r}
+Dialogue: 0,0:02:28.52,0:02:29.18,Base,,0,0,0,,on the way {\c&H50CDFF&}down.{\r}
+Dialogue: 0,0:02:30.50,0:02:31.66,Base,,0,0,0,,She {\c&H50CDFF&}waits{\r} until the pier
+Dialogue: 0,0:02:31.66,0:02:32.20,Base,,0,0,0,,{\c&H50CDFF&}clears.{\r}
+Dialogue: 0,0:02:32.79,0:02:33.67,Base,,0,0,0,,Then she {\c&H50CDFF&}climbs{\r} up the
+Dialogue: 0,0:02:33.67,0:02:34.38,Base,,0,0,0,,{\c&H50CDFF&}service{\r} ladder,
+Dialogue: 0,0:02:34.65,0:02:35.69,Base,,0,0,0,,takes the {\c&H50CDFF&}sandwich{\r} out of
+Dialogue: 0,0:02:35.69,0:02:36.17,Base,,0,0,0,,your {\c&H50CDFF&}hand,{\r}
+Dialogue: 0,0:02:36.36,0:02:37.27,Base,,0,0,0,,and asks if {\c&H50CDFF&}you've{\r} got
+Dialogue: 0,0:02:37.27,0:02:37.75,Base,,0,0,0,,{\c&H50CDFF&}mustard.{\r}
+Dialogue: 0,0:02:39.10,0:02:39.78,Base,,0,0,0,,Her name is {\c&H50CDFF&}Nell.{\r}
+Dialogue: 0,0:02:40.26,0:02:41.00,Base,,0,0,0,,She {\c&H50CDFF&}used{\r} to fix the
+Dialogue: 0,0:02:41.00,0:02:41.57,Base,,0,0,0,,{\c&H50CDFF&}pumps{\r} here.
+Dialogue: 0,0:02:42.32,0:02:42.90,Base,,0,0,0,,{\c&H50CDFF&}Which{\r} is good,
+Dialogue: 0,0:02:42.90,0:02:44.57,Base,,0,0,0,,{\c&H50CDFF&}because{\r} at sunrise the power
+Dialogue: 0,0:02:44.57,0:02:45.11,Base,,0,0,0,,{\c&H50CDFF&}goes{\r} out.
+Dialogue: 0,0:02:46.13,0:02:47.40,Base,,0,0,0,,The {\c&H50CDFF&}river{\r} gate is shut.
+Dialogue: 0,0:02:47.62,0:02:48.85,Base,,0,0,0,,The sea gate is {\c&H50CDFF&}shut.{\r}
+Dialogue: 0,0:02:49.15,0:02:50.17,Base,,0,0,0,,The {\c&H50CDFF&}walkway{\r} is up.
+Dialogue: 0,0:02:50.74,0:02:51.23,Base,,0,0,0,,For the {\c&H50CDFF&}moment,{\r}
+Dialogue: 0,0:02:51.23,0:02:52.17,Base,,0,0,0,,{\c&H50CDFF&}nothing{\r} can get to you.
+Dialogue: 0,0:02:53.63,0:02:55.10,Base,,0,0,0,,You check the {\c&H50CDFF&}emergency{\r} cupboard.
+Dialogue: 0,0:02:55.54,0:02:56.72,Base,,0,0,0,,Six {\c&H50CDFF&}cases{\r} of food,
+Dialogue: 0,0:02:56.89,0:02:57.99,Base,,0,0,0,,{\c&H50CDFF&}twenty{\r} meals in each.
+Dialogue: 0,0:02:58.39,0:02:59.00,Base,,0,0,0,,Two {\c&H50CDFF&}people,{\r}
+Dialogue: 0,0:02:59.14,0:03:00.28,Base,,0,0,0,,one {\c&H50CDFF&}meal{\r} each per day.
+Dialogue: 0,0:03:00.66,0:03:01.99,Base,,0,0,0,,{\c&H50CDFF&}Sixty{\r} days if you eat
+Dialogue: 0,0:03:01.99,0:03:02.22,Base,,0,0,0,,{\c&H50CDFF&}light.{\r}
+Dialogue: 0,0:03:03.46,0:03:04.74,Base,,0,0,0,,The {\c&H50CDFF&}drinking{\r} water tank holds
+Dialogue: 0,0:03:04.74,0:03:05.75,Base,,0,0,0,,six {\c&H50CDFF&}hundred{\r} liters.
+Dialogue: 0,0:03:06.19,0:03:07.17,Base,,0,0,0,,At five {\c&H50CDFF&}liters{\r} a day
+Dialogue: 0,0:03:07.17,0:03:07.68,Base,,0,0,0,,{\c&H50CDFF&}between{\r} you,
+Dialogue: 0,0:03:07.68,0:03:08.82,Base,,0,0,0,,the water will {\c&H50CDFF&}outlast{\r} the
+Dialogue: 0,0:03:08.82,0:03:09.15,Base,,0,0,0,,{\c&H50CDFF&}food.{\r}
+Dialogue: 0,0:03:10.75,0:03:12.04,Base,,0,0,0,,Power is the {\c&H50CDFF&}problem.{\r}
+Dialogue: 0,0:03:12.77,0:03:14.02,Base,,0,0,0,,The little {\c&H50CDFF&}battery{\r} bank runs
+Dialogue: 0,0:03:14.02,0:03:15.08,Base,,0,0,0,,the {\c&H50CDFF&}radio{\r} and the cabin
+Dialogue: 0,0:03:15.08,0:03:15.53,Base,,0,0,0,,{\c&H50CDFF&}lights.{\r}
+Dialogue: 0,0:03:15.82,0:03:17.07,Base,,0,0,0,,One lift of the {\c&H50CDFF&}walkway{\r}
+Dialogue: 0,0:03:17.07,0:03:17.62,Base,,0,0,0,,{\c&H50CDFF&}would{\r} drain it.
+Dialogue: 0,0:03:19.04,0:03:20.01,Base,,0,0,0,,The big {\c&H50CDFF&}gates{\r} don't need
+Dialogue: 0,0:03:20.01,0:03:20.72,Base,,0,0,0,,{\c&H50CDFF&}electricity.{\r}
+Dialogue: 0,0:03:20.92,0:03:21.85,Base,,0,0,0,,They move on the {\c&H50CDFF&}tide.{\r}
+Dialogue: 0,0:03:22.24,0:03:22.87,Base,,0,0,0,,But you {\c&H50CDFF&}have{\r} to get
+Dialogue: 0,0:03:22.87,0:03:24.29,Base,,0,0,0,,the water level {\c&H50CDFF&}exactly{\r} the
+Dialogue: 0,0:03:24.29,0:03:25.71,Base,,0,0,0,,same on both sides {\c&H50CDFF&}first.{\r}
+Dialogue: 0,0:03:26.82,0:03:27.99,Base,,0,0,0,,Nell {\c&H50CDFF&}draws{\r} two lines on
+Dialogue: 0,0:03:27.99,0:03:28.43,Base,,0,0,0,,the {\c&H50CDFF&}window.{\r}
+Dialogue: 0,0:03:29.01,0:03:29.64,Base,,0,0,0,,When they {\c&H50CDFF&}meet,{\r}
+Dialogue: 0,0:03:29.89,0:03:31.07,Base,,0,0,0,,you've got about nine {\c&H50CDFF&}minutes{\r}
+Dialogue: 0,0:03:31.07,0:03:31.79,Base,,0,0,0,,to {\c&H50CDFF&}move{\r} a gate by
+Dialogue: 0,0:03:31.79,0:03:32.20,Base,,0,0,0,,{\c&H50CDFF&}hand.{\r}
+Dialogue: 0,0:03:33.55,0:03:34.43,Base,,0,0,0,,You ask how {\c&H50CDFF&}often{\r} that
+Dialogue: 0,0:03:34.43,0:03:34.98,Base,,0,0,0,,{\c&H50CDFF&}happens.{\r}
+Dialogue: 0,0:03:35.52,0:03:36.13,Base,,0,0,0,,{\c&H50CDFF&}Twice{\r} a day,
+Dialogue: 0,0:03:36.38,0:03:36.83,Base,,0,0,0,,she {\c&H50CDFF&}says.{\r}
+Dialogue: 0,0:03:37.28,0:03:37.95,Base,,0,0,0,,On a {\c&H50CDFF&}good{\r} day.
+Dialogue: 0,0:03:39.50,0:03:40.06,Base,,0,0,0,,Day {\c&H50CDFF&}four.{\r}
+Dialogue: 0,0:03:40.49,0:03:41.27,Base,,0,0,0,,You {\c&H50CDFF&}learn{\r} what a bad
+Dialogue: 0,0:03:41.27,0:03:41.92,Base,,0,0,0,,day {\c&H50CDFF&}looks{\r} like.
+Dialogue: 0,0:03:42.28,0:03:44.28,Base,,0,0,0,,A white {\c&H50CDFF&}fishing{\r} boat drifts
+Dialogue: 0,0:03:44.28,0:03:45.13,Base,,0,0,0,,{\c&H50CDFF&}toward{\r} the sea gate.
+Dialogue: 0,0:03:45.54,0:03:46.63,Base,,0,0,0,,A {\c&H50CDFF&}bedsheet{\r} hangs from the
+Dialogue: 0,0:03:46.63,0:03:47.06,Base,,0,0,0,,{\c&H50CDFF&}mast.{\r}
+Dialogue: 0,0:03:47.48,0:03:48.75,Base,,0,0,0,,{\c&H50CDFF&}Somebody{\r} has painted a number
+Dialogue: 0,0:03:48.75,0:03:49.05,Base,,0,0,0,,on {\c&H50CDFF&}it.{\r}
+Dialogue: 0,0:03:50.13,0:03:50.54,Base,,0,0,0,,{\c&H50CDFF&}Eleven.{\r}
+Dialogue: 0,0:03:51.28,0:03:52.54,Base,,0,0,0,,Then a hand {\c&H50CDFF&}reaches{\r} up,
+Dialogue: 0,0:03:52.86,0:03:53.70,Base,,0,0,0,,{\c&H50CDFF&}crosses{\r} it out,
+Dialogue: 0,0:03:54.03,0:03:54.83,Base,,0,0,0,,and {\c&H50CDFF&}writes{\r} ten.
+Dialogue: 0,0:03:57.94,0:03:59.31,Base,,0,0,0,,Through the {\c&H50CDFF&}binoculars{\r} you see
+Dialogue: 0,0:03:59.31,0:04:00.46,Base,,0,0,0,,ten {\c&H50CDFF&}people{\r} on the roof
+Dialogue: 0,0:04:00.46,0:04:00.96,Base,,0,0,0,,of the {\c&H50CDFF&}boat.{\r}
+Dialogue: 0,0:04:01.56,0:04:02.12,Base,,0,0,0,,{\c&H50CDFF&}Below{\r} them,
+Dialogue: 0,0:04:02.34,0:04:03.63,Base,,0,0,0,,one man keeps {\c&H50CDFF&}bumping{\r} into
+Dialogue: 0,0:04:03.63,0:04:04.67,Base,,0,0,0,,the cabin {\c&H50CDFF&}window{\r} from the
+Dialogue: 0,0:04:04.67,0:04:05.26,Base,,0,0,0,,{\c&H50CDFF&}inside.{\r}
+Dialogue: 0,0:04:06.67,0:04:07.75,Base,,0,0,0,,The {\c&H50CDFF&}boat's{\r} taking on water.
+Dialogue: 0,0:04:07.75,0:04:09.85,Base,,0,0,0,,A boy is {\c&H50CDFF&}bailing{\r} with
+Dialogue: 0,0:04:09.85,0:04:11.03,Base,,0,0,0,,a {\c&H50CDFF&}plastic{\r} lunch box.
+Dialogue: 0,0:04:11.32,0:04:12.16,Base,,0,0,0,,Most of what he {\c&H50CDFF&}scoops{\r}
+Dialogue: 0,0:04:12.16,0:04:13.47,Base,,0,0,0,,out blows {\c&H50CDFF&}straight{\r} back in.
+Dialogue: 0,0:04:14.99,0:04:16.08,Base,,0,0,0,,Nell {\c&H50CDFF&}watches{\r} the marks on
+Dialogue: 0,0:04:16.08,0:04:16.42,Base,,0,0,0,,the {\c&H50CDFF&}wall.{\r}
+Dialogue: 0,0:04:17.18,0:04:18.17,Base,,0,0,0,,The tide is {\c&H50CDFF&}coming{\r} up.
+Dialogue: 0,0:04:18.83,0:04:20.01,Base,,0,0,0,,In six {\c&H50CDFF&}minutes{\r} you can
+Dialogue: 0,0:04:20.01,0:04:20.92,Base,,0,0,0,,open the sea {\c&H50CDFF&}gate.{\r}
+Dialogue: 0,0:04:22.09,0:04:23.10,Base,,0,0,0,,But the {\c&H50CDFF&}current{\r} will carry
+Dialogue: 0,0:04:23.10,0:04:24.37,Base,,0,0,0,,the boat past the {\c&H50CDFF&}entrance{\r}
+Dialogue: 0,0:04:24.37,0:04:25.12,Base,,0,0,0,,in {\c&H50CDFF&}four.{\r}
+Dialogue: 0,0:04:26.47,0:04:27.31,Base,,0,0,0,,You {\c&H50CDFF&}drop{\r} the old mail
+Dialogue: 0,0:04:27.31,0:04:28.42,Base,,0,0,0,,{\c&H50CDFF&}basket{\r} from its wire.
+Dialogue: 0,0:04:28.94,0:04:29.94,Base,,0,0,0,,The boy sees it {\c&H50CDFF&}swing{\r}
+Dialogue: 0,0:04:29.94,0:04:30.58,Base,,0,0,0,,over the {\c&H50CDFF&}water.{\r}
+Dialogue: 0,0:04:30.94,0:04:31.76,Base,,0,0,0,,He {\c&H50CDFF&}stands{\r} on the rail
+Dialogue: 0,0:04:31.76,0:04:32.36,Base,,0,0,0,,to {\c&H50CDFF&}catch{\r} it.
+Dialogue: 0,0:04:33.47,0:04:34.41,Base,,0,0,0,,The boat {\c&H50CDFF&}rolls.{\r}
+Dialogue: 0,0:04:34.64,0:04:35.28,Base,,0,0,0,,He {\c&H50CDFF&}misses.{\r}
+Dialogue: 0,0:04:36.00,0:04:37.20,Base,,0,0,0,,The {\c&H50CDFF&}basket{\r} comes back with
+Dialogue: 0,0:04:37.20,0:04:38.76,Base,,0,0,0,,a very {\c&H50CDFF&}surprised{\r} looking fish
+Dialogue: 0,0:04:38.76,0:04:39.02,Base,,0,0,0,,in {\c&H50CDFF&}it.{\r}
+Dialogue: 0,0:04:40.16,0:04:40.98,Base,,0,0,0,,You dump the {\c&H50CDFF&}fish.{\r}
+Dialogue: 0,0:04:41.65,0:04:42.57,Base,,0,0,0,,Nell {\c&H50CDFF&}gives{\r} you a look.
+Dialogue: 0,0:04:42.80,0:04:43.52,Base,,0,0,0,,That was {\c&H50CDFF&}dinner.{\r}
+Dialogue: 0,0:04:44.79,0:04:45.67,Base,,0,0,0,,On the {\c&H50CDFF&}second{\r} swing the
+Dialogue: 0,0:04:45.67,0:04:46.83,Base,,0,0,0,,boy {\c&H50CDFF&}catches{\r} the basket.
+Dialogue: 0,0:04:47.51,0:04:48.60,Base,,0,0,0,,{\c&H50CDFF&}Someone{\r} ties the line to
+Dialogue: 0,0:04:48.60,0:04:49.01,Base,,0,0,0,,the {\c&H50CDFF&}bow.{\r}
+Dialogue: 0,0:04:49.58,0:04:50.98,Base,,0,0,0,,The {\c&H50CDFF&}little{\r} boat swings around
+Dialogue: 0,0:04:50.98,0:04:52.20,Base,,0,0,0,,and {\c&H50CDFF&}settles{\r} against the wall.
+Dialogue: 0,0:04:53.64,0:04:54.79,Base,,0,0,0,,The two {\c&H50CDFF&}white{\r} lines meet.
+Dialogue: 0,0:04:55.44,0:04:56.41,Base,,0,0,0,,Nell turns the {\c&H50CDFF&}wheel.{\r}
+Dialogue: 0,0:04:57.07,0:04:58.33,Base,,0,0,0,,The gate {\c&H50CDFF&}opens{\r} just far
+Dialogue: 0,0:04:58.33,0:04:58.68,Base,,0,0,0,,{\c&H50CDFF&}enough.{\r}
+Dialogue: 0,0:04:59.91,0:05:00.94,Base,,0,0,0,,You pull the boat {\c&H50CDFF&}inside.{\r}
+Dialogue: 0,0:05:01.67,0:05:02.76,Base,,0,0,0,,Ten {\c&H50CDFF&}people{\r} climb onto the
+Dialogue: 0,0:05:02.76,0:05:03.10,Base,,0,0,0,,{\c&H50CDFF&}deck.{\r}
+Dialogue: 0,0:05:03.88,0:05:04.91,Base,,0,0,0,,The man {\c&H50CDFF&}behind{\r} the glass
+Dialogue: 0,0:05:04.91,0:05:05.87,Base,,0,0,0,,{\c&H50CDFF&}stays{\r} on the boat.
+Dialogue: 0,0:05:07.18,0:05:08.14,Base,,0,0,0,,{\c&H50CDFF&}Nobody{\r} says a word for
+Dialogue: 0,0:05:08.14,0:05:08.50,Base,,0,0,0,,a {\c&H50CDFF&}while.{\r}
+Dialogue: 0,0:05:09.25,0:05:10.21,Base,,0,0,0,,Then the boy asks {\c&H50CDFF&}where{\r}
+Dialogue: 0,0:05:10.21,0:05:11.31,Base,,0,0,0,,he can put his {\c&H50CDFF&}shoes.{\r}
+Dialogue: 0,0:05:12.79,0:05:13.59,Base,,0,0,0,,You look at the {\c&H50CDFF&}cupboard.{\r}
+Dialogue: 0,0:05:14.34,0:05:15.60,Base,,0,0,0,,{\c&H50CDFF&}You've{\r} eaten eight meals.
+Dialogue: 0,0:05:16.01,0:05:17.29,Base,,0,0,0,,A {\c&H50CDFF&}hundred{\r} and twelve left.
+Dialogue: 0,0:05:17.85,0:05:18.73,Base,,0,0,0,,Twelve {\c&H50CDFF&}mouths.{\r}
+Dialogue: 0,0:05:20.01,0:05:21.20,Base,,0,0,0,,{\c&H50CDFF&}Yesterday{\r} you had nearly two
+Dialogue: 0,0:05:21.20,0:05:21.92,Base,,0,0,0,,{\c&H50CDFF&}months{\r} of food.
+Dialogue: 0,0:05:22.78,0:05:24.07,Base,,0,0,0,,{\c&H50CDFF&}Today{\r} you have nine days.
+Dialogue: 0,0:05:25.31,0:05:26.26,Base,,0,0,0,,The {\c&H50CDFF&}boy's{\r} name is Kit.
+Dialogue: 0,0:05:26.77,0:05:27.97,Base,,0,0,0,,His {\c&H50CDFF&}mother{\r} ran the harbor
+Dialogue: 0,0:05:27.97,0:05:28.58,Base,,0,0,0,,{\c&H50CDFF&}canteen.{\r}
+Dialogue: 0,0:05:29.19,0:05:30.24,Base,,0,0,0,,He knows {\c&H50CDFF&}exactly{\r} where she
+Dialogue: 0,0:05:30.24,0:05:31.32,Base,,0,0,0,,kept the spare {\c&H50CDFF&}supplies.{\r}
+Dialogue: 0,0:05:32.27,0:05:33.30,Base,,0,0,0,,He {\c&H50CDFF&}points{\r} across the river
+Dialogue: 0,0:05:33.30,0:05:34.37,Base,,0,0,0,,to a green {\c&H50CDFF&}warehouse.{\r}
+Dialogue: 0,0:05:34.75,0:05:35.78,Base,,0,0,0,,It's less than three {\c&H50CDFF&}hundred{\r}
+Dialogue: 0,0:05:35.78,0:05:36.40,Base,,0,0,0,,{\c&H50CDFF&}yards{\r} away.
+Dialogue: 0,0:05:37.89,0:05:39.30,Base,,0,0,0,,Between you and the {\c&H50CDFF&}warehouse{\r}
+Dialogue: 0,0:05:39.30,0:05:40.89,Base,,0,0,0,,are two {\c&H50CDFF&}hundred{\r} dead people,
+Dialogue: 0,0:05:41.29,0:05:42.86,Base,,0,0,0,,pressed {\c&H50CDFF&}shoulder{\r} to shoulder against
+Dialogue: 0,0:05:42.86,0:05:43.36,Base,,0,0,0,,the {\c&H50CDFF&}fence.{\r}
+Dialogue: 0,0:05:44.87,0:05:45.94,Base,,0,0,0,,Kit digs {\c&H50CDFF&}through{\r} the keys
+Dialogue: 0,0:05:45.94,0:05:46.50,Base,,0,0,0,,on the {\c&H50CDFF&}floor.{\r}
+Dialogue: 0,0:05:46.96,0:05:47.78,Base,,0,0,0,,He {\c&H50CDFF&}picks{\r} out a short
+Dialogue: 0,0:05:47.78,0:05:48.77,Base,,0,0,0,,one with a {\c&H50CDFF&}square{\r} hole
+Dialogue: 0,0:05:48.77,0:05:49.00,Base,,0,0,0,,in {\c&H50CDFF&}it.{\r}
+Dialogue: 0,0:05:50.06,0:05:50.37,Base,,0,0,0,,He {\c&H50CDFF&}says,{\r}
+Dialogue: 0,0:05:50.37,0:05:51.37,Base,,0,0,0,,why {\c&H50CDFF&}would{\r} we use the
+Dialogue: 0,0:05:51.37,0:05:51.95,Base,,0,0,0,,{\c&H50CDFF&}front{\r} door?
+Dialogue: 0,0:05:55.06,0:05:55.73,Base,,0,0,0,,Day {\c&H50CDFF&}six.{\r}
+Dialogue: 0,0:05:57.29,0:05:58.31,Base,,0,0,0,,The old {\c&H50CDFF&}canteen{\r} used to
+Dialogue: 0,0:05:58.31,0:05:59.38,Base,,0,0,0,,send hot {\c&H50CDFF&}meals{\r} out to
+Dialogue: 0,0:05:59.38,0:06:00.32,Base,,0,0,0,,the ships on a {\c&H50CDFF&}little{\r}
+Dialogue: 0,0:06:00.32,0:06:01.21,Base,,0,0,0,,{\c&H50CDFF&}overhead{\r} trolley.
+Dialogue: 0,0:06:02.46,0:06:03.32,Base,,0,0,0,,Most of the {\c&H50CDFF&}cable{\r} is
+Dialogue: 0,0:06:03.32,0:06:03.90,Base,,0,0,0,,still {\c&H50CDFF&}there.{\r}
+Dialogue: 0,0:06:04.38,0:06:05.27,Base,,0,0,0,,One end goes {\c&H50CDFF&}through{\r} a
+Dialogue: 0,0:06:05.27,0:06:06.42,Base,,0,0,0,,hatch in the {\c&H50CDFF&}warehouse.{\r}
+Dialogue: 0,0:06:06.75,0:06:07.99,Base,,0,0,0,,The {\c&H50CDFF&}other{\r} ends right above
+Dialogue: 0,0:06:07.99,0:06:08.51,Base,,0,0,0,,your {\c&H50CDFF&}roof.{\r}
+Dialogue: 0,0:06:10.14,0:06:11.45,Base,,0,0,0,,The {\c&H50CDFF&}square{\r} key fits the
+Dialogue: 0,0:06:11.45,0:06:12.14,Base,,0,0,0,,{\c&H50CDFF&}trolley{\r} brake.
+Dialogue: 0,0:06:13.09,0:06:14.12,Base,,0,0,0,,Kit {\c&H50CDFF&}gives{\r} it a turn.
+Dialogue: 0,0:06:15.08,0:06:16.30,Base,,0,0,0,,{\c&H50CDFF&}Somewhere{\r} across the water,
+Dialogue: 0,0:06:16.51,0:06:17.57,Base,,0,0,0,,a {\c&H50CDFF&}counterweight{\r} drops.
+Dialogue: 0,0:06:18.78,0:06:20.56,Base,,0,0,0,,A green metal {\c&H50CDFF&}basket{\r} rolls
+Dialogue: 0,0:06:20.56,0:06:21.35,Base,,0,0,0,,out over the {\c&H50CDFF&}river.{\r}
+Dialogue: 0,0:06:22.04,0:06:23.72,Base,,0,0,0,,It {\c&H50CDFF&}squeals{\r} the entire way.
+Dialogue: 0,0:06:25.45,0:06:26.14,Base,,0,0,0,,Down on the {\c&H50CDFF&}pier,{\r}
+Dialogue: 0,0:06:26.31,0:06:27.62,Base,,0,0,0,,every head {\c&H50CDFF&}follows{\r} it.
+Dialogue: 0,0:06:28.17,0:06:29.08,Base,,0,0,0,,When it {\c&H50CDFF&}stops{\r} above your
+Dialogue: 0,0:06:29.08,0:06:29.55,Base,,0,0,0,,{\c&H50CDFF&}cabin,{\r}
+Dialogue: 0,0:06:29.94,0:06:30.45,Base,,0,0,0,,so do {\c&H50CDFF&}they.{\r}
+Dialogue: 0,0:06:32.30,0:06:33.51,Base,,0,0,0,,{\c&H50CDFF&}Inside{\r} are three bags of
+Dialogue: 0,0:06:33.51,0:06:34.03,Base,,0,0,0,,{\c&H50CDFF&}onions,{\r}
+Dialogue: 0,0:06:34.48,0:06:35.91,Base,,0,0,0,,a dented tin of {\c&H50CDFF&}peaches{\r}
+Dialogue: 0,0:06:36.16,0:06:37.36,Base,,0,0,0,,and a {\c&H50CDFF&}delivery{\r} slip from
+Dialogue: 0,0:06:37.36,0:06:38.38,Base,,0,0,0,,the {\c&H50CDFF&}night{\r} the city fell.
+Dialogue: 0,0:06:39.91,0:06:40.66,Base,,0,0,0,,On the {\c&H50CDFF&}back,{\r}
+Dialogue: 0,0:06:40.70,0:06:41.46,Base,,0,0,0,,in {\c&H50CDFF&}blue{\r} pen,
+Dialogue: 0,0:06:41.75,0:06:42.48,Base,,0,0,0,,{\c&H50CDFF&}somebody{\r} has written,
+Dialogue: 0,0:06:42.65,0:06:43.81,Base,,0,0,0,,send back {\c&H50CDFF&}empty.{\r}
+Dialogue: 0,0:06:44.25,0:06:45.06,Base,,0,0,0,,Still {\c&H50CDFF&}packing.{\r}
+Dialogue: 0,0:06:46.98,0:06:48.11,Base,,0,0,0,,Kit knows the {\c&H50CDFF&}handwriting.{\r}
+Dialogue: 0,0:06:48.54,0:06:49.50,Base,,0,0,0,,His {\c&H50CDFF&}mother{\r} makes the letter
+Dialogue: 0,0:06:49.50,0:06:50.46,Base,,0,0,0,,G {\c&H50CDFF&}backwards.{\r}
+Dialogue: 0,0:06:52.10,0:06:53.13,Base,,0,0,0,,You send the {\c&H50CDFF&}basket{\r} back.
+Dialogue: 0,0:06:53.81,0:06:55.03,Base,,0,0,0,,It {\c&H50CDFF&}vanishes{\r} through the hatch.
+Dialogue: 0,0:06:56.42,0:06:57.05,Base,,0,0,0,,Five {\c&H50CDFF&}minutes.{\r}
+Dialogue: 0,0:06:57.80,0:06:58.10,Base,,0,0,0,,{\c&H50CDFF&}Ten.{\r}
+Dialogue: 0,0:06:58.95,0:07:00.06,Base,,0,0,0,,Then the cable {\c&H50CDFF&}moves.{\r}
+Dialogue: 0,0:07:01.52,0:07:02.57,Base,,0,0,0,,This time the {\c&H50CDFF&}basket{\r} comes
+Dialogue: 0,0:07:02.57,0:07:03.78,Base,,0,0,0,,back with a {\c&H50CDFF&}single{\r} piece
+Dialogue: 0,0:07:03.78,0:07:04.23,Base,,0,0,0,,of {\c&H50CDFF&}paper.{\r}
+Dialogue: 0,0:07:04.87,0:07:05.56,Base,,0,0,0,,The ink is {\c&H50CDFF&}wet.{\r}
+Dialogue: 0,0:07:06.96,0:07:07.81,Base,,0,0,0,,{\c&H50CDFF&}Twelve{\r} of us.
+Dialogue: 0,0:07:08.18,0:07:08.75,Base,,0,0,0,,Can't {\c&H50CDFF&}leave.{\r}
+Dialogue: 0,0:07:09.38,0:07:10.48,Base,,0,0,0,,How many on your {\c&H50CDFF&}side?{\r}
+Dialogue: 0,0:07:12.05,0:07:13.03,Base,,0,0,0,,Kit writes {\c&H50CDFF&}twelve.{\r}
+Dialogue: 0,0:07:13.59,0:07:14.52,Base,,0,0,0,,You add a {\c&H50CDFF&}second{\r} line.
+Dialogue: 0,0:07:15.09,0:07:15.70,Base,,0,0,0,,What do you {\c&H50CDFF&}need?{\r}
+Dialogue: 0,0:07:17.27,0:07:18.71,Base,,0,0,0,,The answer {\c&H50CDFF&}arrives{\r} before dark.
+Dialogue: 0,0:07:19.42,0:07:19.80,Base,,0,0,0,,{\c&H50CDFF&}Light.{\r}
+Dialogue: 0,0:07:21.14,0:07:22.35,Base,,0,0,0,,The {\c&H50CDFF&}warehouse{\r} has enough dry
+Dialogue: 0,0:07:22.35,0:07:23.55,Base,,0,0,0,,food for both {\c&H50CDFF&}groups.{\r}
+Dialogue: 0,0:07:23.55,0:07:25.06,Base,,0,0,0,,But the only {\c&H50CDFF&}clean{\r} water
+Dialogue: 0,0:07:25.06,0:07:25.93,Base,,0,0,0,,is in the {\c&H50CDFF&}cellar.{\r}
+Dialogue: 0,0:07:27.08,0:07:28.11,Base,,0,0,0,,The cellar is {\c&H50CDFF&}flooding.{\r}
+Dialogue: 0,0:07:28.75,0:07:29.37,Base,,0,0,0,,{\c&H50CDFF&}They{\r} need to see the
+Dialogue: 0,0:07:29.37,0:07:30.67,Base,,0,0,0,,{\c&H50CDFF&}markings{\r} on the pipes before
+Dialogue: 0,0:07:30.67,0:07:31.38,Base,,0,0,0,,they can shut the {\c&H50CDFF&}right{\r}
+Dialogue: 0,0:07:31.38,0:07:31.96,Base,,0,0,0,,{\c&H50CDFF&}valve.{\r}
+Dialogue: 0,0:07:33.31,0:07:34.49,Base,,0,0,0,,{\c&H50CDFF&}You've{\r} got two work lamps.
+Dialogue: 0,0:07:34.96,0:07:35.85,Base,,0,0,0,,Nell {\c&H50CDFF&}packs{\r} both.
+Dialogue: 0,0:07:36.82,0:07:37.69,Base,,0,0,0,,You ask what you're {\c&H50CDFF&}supposed{\r}
+Dialogue: 0,0:07:37.69,0:07:38.28,Base,,0,0,0,,to do {\c&H50CDFF&}when{\r} it gets
+Dialogue: 0,0:07:38.28,0:07:38.63,Base,,0,0,0,,{\c&H50CDFF&}dark.{\r}
+Dialogue: 0,0:07:39.85,0:07:40.66,Base,,0,0,0,,She {\c&H50CDFF&}points{\r} at the moon.
+Dialogue: 0,0:07:41.95,0:07:42.50,Base,,0,0,0,,Very {\c&H50CDFF&}funny.{\r}
+Dialogue: 0,0:07:44.47,0:07:45.74,Base,,0,0,0,,At {\c&H50CDFF&}midnight{\r} the first food
+Dialogue: 0,0:07:45.74,0:07:46.46,Base,,0,0,0,,{\c&H50CDFF&}shipment{\r} arrives.
+Dialogue: 0,0:07:47.33,0:07:47.89,Base,,0,0,0,,Then {\c&H50CDFF&}another.{\r}
+Dialogue: 0,0:07:48.84,0:07:49.59,Base,,0,0,0,,Over the next {\c&H50CDFF&}week,{\r}
+Dialogue: 0,0:07:49.82,0:07:51.35,Base,,0,0,0,,the {\c&H50CDFF&}basket{\r} makes eighty trips.
+Dialogue: 0,0:07:52.78,0:07:54.17,Base,,0,0,0,,By day {\c&H50CDFF&}fourteen{\r} you've got
+Dialogue: 0,0:07:54.17,0:07:55.71,Base,,0,0,0,,{\c&H50CDFF&}enough{\r} food to last past
+Dialogue: 0,0:07:55.71,0:07:56.46,Base,,0,0,0,,day {\c&H50CDFF&}sixty.{\r}
+Dialogue: 0,0:07:57.37,0:07:58.76,Base,,0,0,0,,The {\c&H50CDFF&}warehouse{\r} has clean water.
+Dialogue: 0,0:07:59.29,0:08:00.05,Base,,0,0,0,,Kit {\c&H50CDFF&}gets{\r} a note from
+Dialogue: 0,0:08:00.05,0:08:01.12,Base,,0,0,0,,his mother every {\c&H50CDFF&}morning.{\r}
+Dialogue: 0,0:08:02.87,0:08:03.26,Base,,0,0,0,,And {\c&H50CDFF&}then,{\r}
+Dialogue: 0,0:08:03.81,0:08:04.30,Base,,0,0,0,,one {\c&H50CDFF&}morning,{\r}
+Dialogue: 0,0:08:04.30,0:08:05.80,Base,,0,0,0,,the basket {\c&H50CDFF&}arrives{\r} with a
+Dialogue: 0,0:08:05.80,0:08:06.61,Base,,0,0,0,,bell {\c&H50CDFF&}inside.{\r}
+Dialogue: 0,0:08:09.72,0:08:11.00,Base,,0,0,0,,It's an old brass {\c&H50CDFF&}ship's{\r}
+Dialogue: 0,0:08:11.00,0:08:11.32,Base,,0,0,0,,{\c&H50CDFF&}bell.{\r}
+Dialogue: 0,0:08:11.94,0:08:13.04,Base,,0,0,0,,{\c&H50CDFF&}There's{\r} a strip of red
+Dialogue: 0,0:08:13.04,0:08:14.86,Base,,0,0,0,,tape {\c&H50CDFF&}around{\r} the handle and
+Dialogue: 0,0:08:14.86,0:08:15.68,Base,,0,0,0,,a {\c&H50CDFF&}note{\r} tied to the
+Dialogue: 0,0:08:15.68,0:08:16.26,Base,,0,0,0,,{\c&H50CDFF&}clapper.{\r}
+Dialogue: 0,0:08:17.98,0:08:19.36,Base,,0,0,0,,If you hear this {\c&H50CDFF&}underwater,{\r}
+Dialogue: 0,0:08:19.98,0:08:20.87,Base,,0,0,0,,open the {\c&H50CDFF&}door.{\r}
+Dialogue: 0,0:08:22.04,0:08:23.13,Base,,0,0,0,,You turn the note {\c&H50CDFF&}over.{\r}
+Dialogue: 0,0:08:23.99,0:08:25.03,Base,,0,0,0,,Nell {\c&H50CDFF&}takes{\r} it from you.
+Dialogue: 0,0:08:25.88,0:08:26.32,Base,,0,0,0,,For {\c&H50CDFF&}once,{\r}
+Dialogue: 0,0:08:26.32,0:08:27.94,Base,,0,0,0,,she has {\c&H50CDFF&}absolutely{\r} nothing to
+Dialogue: 0,0:08:27.94,0:08:28.27,Base,,0,0,0,,{\c&H50CDFF&}say.{\r}
+Dialogue: 0,0:08:30.42,0:08:31.22,Base,,0,0,0,,Day {\c&H50CDFF&}eighteen.{\r}
+Dialogue: 0,0:08:31.92,0:08:32.83,Base,,0,0,0,,You {\c&H50CDFF&}find{\r} the door on
+Dialogue: 0,0:08:32.83,0:08:34.01,Base,,0,0,0,,a {\c&H50CDFF&}drawing{\r} in the back
+Dialogue: 0,0:08:34.01,0:08:35.28,Base,,0,0,0,,of a filing {\c&H50CDFF&}cabinet.{\r}
+Dialogue: 0,0:08:35.40,0:08:36.41,Base,,0,0,0,,It's under the {\c&H50CDFF&}stairs,{\r}
+Dialogue: 0,0:08:36.41,0:08:37.78,Base,,0,0,0,,{\c&H50CDFF&}halfway{\r} down the lock wall.
+Dialogue: 0,0:08:38.85,0:08:40.03,Base,,0,0,0,,Behind it is a {\c&H50CDFF&}service{\r}
+Dialogue: 0,0:08:40.03,0:08:40.36,Base,,0,0,0,,{\c&H50CDFF&}tunnel.{\r}
+Dialogue: 0,0:08:40.79,0:08:42.24,Base,,0,0,0,,It runs {\c&H50CDFF&}underneath{\r} the river
+Dialogue: 0,0:08:42.34,0:08:43.10,Base,,0,0,0,,and {\c&H50CDFF&}comes{\r} up in the
+Dialogue: 0,0:08:43.10,0:08:43.98,Base,,0,0,0,,{\c&H50CDFF&}warehouse{\r} cellar.
+Dialogue: 0,0:08:45.16,0:08:46.41,Base,,0,0,0,,Kit {\c&H50CDFF&}wants{\r} to walk over
+Dialogue: 0,0:08:46.41,0:08:47.16,Base,,0,0,0,,to see his {\c&H50CDFF&}mother.{\r}
+Dialogue: 0,0:08:47.88,0:08:49.07,Base,,0,0,0,,Nell says the {\c&H50CDFF&}tunnel{\r} filled
+Dialogue: 0,0:08:49.07,0:08:50.44,Base,,0,0,0,,with {\c&H50CDFF&}water{\r} nine years ago.
+Dialogue: 0,0:08:50.85,0:08:51.54,Base,,0,0,0,,She was {\c&H50CDFF&}there{\r} when they
+Dialogue: 0,0:08:51.54,0:08:52.11,Base,,0,0,0,,{\c&H50CDFF&}sealed{\r} it.
+Dialogue: 0,0:08:53.32,0:08:54.32,Base,,0,0,0,,Then why send the {\c&H50CDFF&}bell?{\r}
+Dialogue: 0,0:08:55.49,0:08:56.38,Base,,0,0,0,,Nell {\c&H50CDFF&}doesn't{\r} answer.
+Dialogue: 0,0:08:57.00,0:08:57.96,Base,,0,0,0,,She takes the {\c&H50CDFF&}drawing{\r} up
+Dialogue: 0,0:08:57.96,0:08:59.34,Base,,0,0,0,,to the roof and {\c&H50CDFF&}stays{\r}
+Dialogue: 0,0:08:59.34,0:09:00.18,Base,,0,0,0,,{\c&H50CDFF&}there{\r} until dark.
+Dialogue: 0,0:09:02.07,0:09:02.92,Base,,0,0,0,,Day {\c&H50CDFF&}twenty-three.{\r}
+Dialogue: 0,0:09:03.79,0:09:04.87,Base,,0,0,0,,A {\c&H50CDFF&}storm{\r} comes in off
+Dialogue: 0,0:09:04.87,0:09:05.33,Base,,0,0,0,,the {\c&H50CDFF&}sea.{\r}
+Dialogue: 0,0:09:06.17,0:09:07.23,Base,,0,0,0,,The {\c&H50CDFF&}first{\r} wave tears the
+Dialogue: 0,0:09:07.23,0:09:08.53,Base,,0,0,0,,{\c&H50CDFF&}weather{\r} station off the pier.
+Dialogue: 0,0:09:09.56,0:09:10.77,Base,,0,0,0,,The second takes the {\c&H50CDFF&}trolley{\r}
+Dialogue: 0,0:09:10.77,0:09:11.11,Base,,0,0,0,,{\c&H50CDFF&}cable.{\r}
+Dialogue: 0,0:09:11.84,0:09:12.95,Base,,0,0,0,,You watch it whip {\c&H50CDFF&}across{\r}
+Dialogue: 0,0:09:12.95,0:09:13.45,Base,,0,0,0,,the {\c&H50CDFF&}water.{\r}
+Dialogue: 0,0:09:14.23,0:09:15.74,Base,,0,0,0,,The green basket {\c&H50CDFF&}disappears.{\r}
+Dialogue: 0,0:09:17.28,0:09:18.13,Base,,0,0,0,,Kit is {\c&H50CDFF&}standing{\r} at the
+Dialogue: 0,0:09:18.13,0:09:19.06,Base,,0,0,0,,{\c&H50CDFF&}window{\r} with a letter in
+Dialogue: 0,0:09:19.06,0:09:19.54,Base,,0,0,0,,his {\c&H50CDFF&}hand.{\r}
+Dialogue: 0,0:09:20.21,0:09:21.07,Base,,0,0,0,,He {\c&H50CDFF&}folds{\r} it up and
+Dialogue: 0,0:09:21.07,0:09:22.52,Base,,0,0,0,,slides it into his {\c&H50CDFF&}pocket.{\r}
+Dialogue: 0,0:09:23.73,0:09:24.89,Base,,0,0,0,,Then the radio {\c&H50CDFF&}crackles.{\r}
+Dialogue: 0,0:09:25.15,0:09:26.42,Base,,0,0,0,,A woman's voice comes {\c&H50CDFF&}through.{\r}
+Dialogue: 0,0:09:26.79,0:09:27.32,Base,,0,0,0,,{\c&H50CDFF&}North{\r} Cut,
+Dialogue: 0,0:09:27.32,0:09:28.17,Base,,0,0,0,,are you {\c&H50CDFF&}receiving?{\r}
+Dialogue: 0,0:09:29.56,0:09:30.88,Base,,0,0,0,,Kit grabs the {\c&H50CDFF&}microphone{\r} so
+Dialogue: 0,0:09:30.88,0:09:32.38,Base,,0,0,0,,fast he knocks the {\c&H50CDFF&}screwdriver{\r}
+Dialogue: 0,0:09:32.38,0:09:32.73,Base,,0,0,0,,{\c&H50CDFF&}loose.{\r}
+Dialogue: 0,0:09:32.73,0:09:33.89,Base,,0,0,0,,The {\c&H50CDFF&}radio{\r} dies.
+Dialogue: 0,0:09:34.74,0:09:36.02,Base,,0,0,0,,{\c&H50CDFF&}You've{\r} never seen twelve people
+Dialogue: 0,0:09:36.02,0:09:37.39,Base,,0,0,0,,look for a {\c&H50CDFF&}screwdriver{\r} that
+Dialogue: 0,0:09:37.39,0:09:37.82,Base,,0,0,0,,{\c&H50CDFF&}hard.{\r}
+Dialogue: 0,0:09:39.30,0:09:40.34,Base,,0,0,0,,When the {\c&H50CDFF&}voice{\r} comes back,
+Dialogue: 0,0:09:40.56,0:09:41.63,Base,,0,0,0,,it {\c&H50CDFF&}belongs{\r} to his mother.
+Dialogue: 0,0:09:42.33,0:09:43.20,Base,,0,0,0,,Her name is {\c&H50CDFF&}June.{\r}
+Dialogue: 0,0:09:44.19,0:09:45.26,Base,,0,0,0,,The storm has {\c&H50CDFF&}knocked{\r} the
+Dialogue: 0,0:09:45.26,0:09:46.53,Base,,0,0,0,,{\c&H50CDFF&}warehouse{\r} fence flat.
+Dialogue: 0,0:09:47.67,0:09:48.29,Base,,0,0,0,,The {\c&H50CDFF&}dead{\r} are in the
+Dialogue: 0,0:09:48.29,0:09:49.01,Base,,0,0,0,,{\c&H50CDFF&}loading{\r} bay.
+Dialogue: 0,0:09:49.67,0:09:51.03,Base,,0,0,0,,The twelve {\c&H50CDFF&}survivors{\r} have moved
+Dialogue: 0,0:09:51.03,0:09:51.63,Base,,0,0,0,,{\c&H50CDFF&}upstairs.{\r}
+Dialogue: 0,0:09:52.03,0:09:53.34,Base,,0,0,0,,{\c&H50CDFF&}There's{\r} a steel door between
+Dialogue: 0,0:09:53.34,0:09:54.43,Base,,0,0,0,,them and the {\c&H50CDFF&}stairs.{\r}
+Dialogue: 0,0:09:55.61,0:09:56.61,Base,,0,0,0,,You ask how long {\c&H50CDFF&}it'll{\r}
+Dialogue: 0,0:09:56.61,0:09:57.06,Base,,0,0,0,,{\c&H50CDFF&}hold.{\r}
+Dialogue: 0,0:09:57.43,0:09:58.02,Base,,0,0,0,,June {\c&H50CDFF&}says,{\r}
+Dialogue: 0,0:09:58.08,0:09:58.63,Base,,0,0,0,,{\c&H50CDFF&}hang{\r} on.
+Dialogue: 0,0:09:59.30,0:10:00.39,Base,,0,0,0,,You hear a chair {\c&H50CDFF&}scrape.{\r}
+Dialogue: 0,0:10:00.88,0:10:01.76,Base,,0,0,0,,Then a heavy {\c&H50CDFF&}knock.{\r}
+Dialogue: 0,0:10:03.08,0:10:03.98,Base,,0,0,0,,She {\c&H50CDFF&}comes{\r} back on.
+Dialogue: 0,0:10:04.93,0:10:05.93,Base,,0,0,0,,A {\c&H50CDFF&}little{\r} less time than
+Dialogue: 0,0:10:05.93,0:10:06.71,Base,,0,0,0,,when you {\c&H50CDFF&}asked.{\r}
+Dialogue: 0,0:10:08.30,0:10:09.44,Base,,0,0,0,,Nell {\c&H50CDFF&}spreads{\r} the drawing on
+Dialogue: 0,0:10:09.44,0:10:09.98,Base,,0,0,0,,the {\c&H50CDFF&}floor.{\r}
+Dialogue: 0,0:10:11.08,0:10:12.11,Base,,0,0,0,,There's {\c&H50CDFF&}something{\r} she didn't tell
+Dialogue: 0,0:10:12.11,0:10:12.95,Base,,0,0,0,,you about that {\c&H50CDFF&}tunnel.{\r}
+Dialogue: 0,0:10:16.06,0:10:17.11,Base,,0,0,0,,There are two {\c&H50CDFF&}tunnels.{\r}
+Dialogue: 0,0:10:17.32,0:10:18.09,Base,,0,0,0,,One for {\c&H50CDFF&}water.{\r}
+Dialogue: 0,0:10:18.31,0:10:18.97,Base,,0,0,0,,One for {\c&H50CDFF&}people.{\r}
+Dialogue: 0,0:10:19.63,0:10:20.73,Base,,0,0,0,,The lower one {\c&H50CDFF&}flooded.{\r}
+Dialogue: 0,0:10:20.73,0:10:22.08,Base,,0,0,0,,The upper one was {\c&H50CDFF&}supposed{\r}
+Dialogue: 0,0:10:22.08,0:10:22.91,Base,,0,0,0,,to {\c&H50CDFF&}stay{\r} dry.
+Dialogue: 0,0:10:23.95,0:10:25.10,Base,,0,0,0,,But nine {\c&H50CDFF&}years{\r} ago a
+Dialogue: 0,0:10:25.10,0:10:26.50,Base,,0,0,0,,{\c&H50CDFF&}survey{\r} crew went down the
+Dialogue: 0,0:10:26.50,0:10:27.99,Base,,0,0,0,,upper {\c&H50CDFF&}tunnel{\r} and never came
+Dialogue: 0,0:10:27.99,0:10:28.89,Base,,0,0,0,,back {\c&H50CDFF&}through{\r} this door.
+Dialogue: 0,0:10:30.16,0:10:31.33,Base,,0,0,0,,Nell was the last {\c&H50CDFF&}person{\r}
+Dialogue: 0,0:10:31.33,0:10:31.83,Base,,0,0,0,,to hear {\c&H50CDFF&}them.{\r}
+Dialogue: 0,0:10:32.06,0:10:33.58,Base,,0,0,0,,They rang the {\c&H50CDFF&}emergency{\r} bell.
+Dialogue: 0,0:10:34.21,0:10:35.33,Base,,0,0,0,,Her {\c&H50CDFF&}supervisor{\r} told her to
+Dialogue: 0,0:10:35.33,0:10:36.65,Base,,0,0,0,,wait for a {\c&H50CDFF&}pressure{\r} reading.
+Dialogue: 0,0:10:37.81,0:10:38.64,Base,,0,0,0,,By the {\c&H50CDFF&}time{\r} the dial
+Dialogue: 0,0:10:38.64,0:10:39.35,Base,,0,0,0,,{\c&H50CDFF&}reached{\r} zero,
+Dialogue: 0,0:10:39.35,0:10:40.59,Base,,0,0,0,,the ringing had {\c&H50CDFF&}stopped.{\r}
+Dialogue: 0,0:10:41.36,0:10:42.69,Base,,0,0,0,,Nell has {\c&H50CDFF&}spent{\r} nine years
+Dialogue: 0,0:10:42.69,0:10:44.01,Base,,0,0,0,,{\c&H50CDFF&}wondering{\r} what would have happened
+Dialogue: 0,0:10:44.01,0:10:45.20,Base,,0,0,0,,if she'd opened it {\c&H50CDFF&}sooner.{\r}
+Dialogue: 0,0:10:46.98,0:10:47.68,Base,,0,0,0,,{\c&H50CDFF&}June{\r} cuts in.
+Dialogue: 0,0:10:48.19,0:10:49.13,Base,,0,0,0,,She knows what {\c&H50CDFF&}happened{\r} to
+Dialogue: 0,0:10:49.13,0:10:49.60,Base,,0,0,0,,that {\c&H50CDFF&}crew.{\r}
+Dialogue: 0,0:10:49.97,0:10:50.76,Base,,0,0,0,,One of them is {\c&H50CDFF&}sitting{\r}
+Dialogue: 0,0:10:50.76,0:10:51.59,Base,,0,0,0,,{\c&H50CDFF&}right{\r} next to her.
+Dialogue: 0,0:10:53.02,0:10:54.19,Base,,0,0,0,,A {\c&H50CDFF&}man's{\r} voice comes on.
+Dialogue: 0,0:10:54.46,0:10:54.86,Base,,0,0,0,,He {\c&H50CDFF&}says,{\r}
+Dialogue: 0,0:10:54.86,0:10:55.21,Base,,0,0,0,,{\c&H50CDFF&}hello,{\r}
+Dialogue: 0,0:10:55.21,0:10:55.94,Base,,0,0,0,,little {\c&H50CDFF&}sister.{\r}
+Dialogue: 0,0:10:57.78,0:10:58.82,Base,,0,0,0,,Nell {\c&H50CDFF&}drops{\r} the cup she's
+Dialogue: 0,0:10:58.82,0:10:59.13,Base,,0,0,0,,{\c&H50CDFF&}holding.{\r}
+Dialogue: 0,0:10:59.33,0:11:00.37,Base,,0,0,0,,It {\c&H50CDFF&}rolls{\r} under the desk.
+Dialogue: 0,0:11:00.63,0:11:01.47,Base,,0,0,0,,{\c&H50CDFF&}Nobody{\r} picks it up.
+Dialogue: 0,0:11:02.77,0:11:03.93,Base,,0,0,0,,The crew had found {\c&H50CDFF&}another{\r}
+Dialogue: 0,0:11:03.93,0:11:04.31,Base,,0,0,0,,{\c&H50CDFF&}exit.{\r}
+Dialogue: 0,0:11:04.31,0:11:05.19,Base,,0,0,0,,A {\c&H50CDFF&}hatch{\r} in the old
+Dialogue: 0,0:11:05.19,0:11:05.88,Base,,0,0,0,,{\c&H50CDFF&}canteen.{\r}
+Dialogue: 0,0:11:06.29,0:11:07.17,Base,,0,0,0,,The {\c&H50CDFF&}company{\r} told them the
+Dialogue: 0,0:11:07.17,0:11:08.87,Base,,0,0,0,,lock crew had been {\c&H50CDFF&}evacuated.{\r}
+Dialogue: 0,0:11:09.19,0:11:10.45,Base,,0,0,0,,Each side {\c&H50CDFF&}thought{\r} the other
+Dialogue: 0,0:11:10.45,0:11:11.06,Base,,0,0,0,,had left {\c&H50CDFF&}them.{\r}
+Dialogue: 0,0:11:12.39,0:11:13.37,Base,,0,0,0,,The {\c&H50CDFF&}bell{\r} came from the
+Dialogue: 0,0:11:13.37,0:11:14.81,Base,,0,0,0,,{\c&H50CDFF&}canteen{\r} end of the tunnel.
+Dialogue: 0,0:11:15.23,0:11:16.50,Base,,0,0,0,,A {\c&H50CDFF&}matching{\r} bell hangs below
+Dialogue: 0,0:11:16.50,0:11:17.22,Base,,0,0,0,,your {\c&H50CDFF&}stairs.{\r}
+Dialogue: 0,0:11:17.54,0:11:19.02,Base,,0,0,0,,A long steel rod {\c&H50CDFF&}connects{\r}
+Dialogue: 0,0:11:19.02,0:11:19.68,Base,,0,0,0,,the two {\c&H50CDFF&}ends.{\r}
+Dialogue: 0,0:11:20.54,0:11:21.42,Base,,0,0,0,,If you pull the {\c&H50CDFF&}handle{\r}
+Dialogue: 0,0:11:21.42,0:11:22.04,Base,,0,0,0,,in the {\c&H50CDFF&}cellar,{\r}
+Dialogue: 0,0:11:22.23,0:11:23.20,Base,,0,0,0,,the bell {\c&H50CDFF&}rings{\r} here.
+Dialogue: 0,0:11:23.55,0:11:24.41,Base,,0,0,0,,It {\c&H50CDFF&}doesn't{\r} need power.
+Dialogue: 0,0:11:24.63,0:11:25.48,Base,,0,0,0,,It {\c&H50CDFF&}works{\r} even when the
+Dialogue: 0,0:11:25.48,0:11:27.06,Base,,0,0,0,,outside landing is {\c&H50CDFF&}underwater.{\r}
+Dialogue: 0,0:11:28.31,0:11:29.30,Base,,0,0,0,,You ask why {\c&H50CDFF&}June{\r} sent
+Dialogue: 0,0:11:29.30,0:11:30.48,Base,,0,0,0,,the spare bell {\c&H50CDFF&}instead{\r} of
+Dialogue: 0,0:11:30.48,0:11:31.38,Base,,0,0,0,,{\c&H50CDFF&}writing{\r} all that down.
+Dialogue: 0,0:11:32.07,0:11:33.01,Base,,0,0,0,,She {\c&H50CDFF&}says{\r} she did.
+Dialogue: 0,0:11:33.18,0:11:33.96,Base,,0,0,0,,Three {\c&H50CDFF&}pages.{\r}
+Dialogue: 0,0:11:33.96,0:11:34.94,Base,,0,0,0,,In the green {\c&H50CDFF&}basket{\r} with
+Dialogue: 0,0:11:34.94,0:11:35.60,Base,,0,0,0,,the red {\c&H50CDFF&}lid.{\r}
+Dialogue: 0,0:11:36.79,0:11:37.65,Base,,0,0,0,,You {\c&H50CDFF&}look{\r} over the side
+Dialogue: 0,0:11:37.65,0:11:38.18,Base,,0,0,0,,at the {\c&H50CDFF&}river.{\r}
+Dialogue: 0,0:11:38.53,0:11:39.53,Base,,0,0,0,,{\c&H50CDFF&}Somewhere{\r} down there is a
+Dialogue: 0,0:11:39.53,0:11:41.28,Base,,0,0,0,,very useful set of {\c&H50CDFF&}instructions.{\r}
+Dialogue: 0,0:11:43.24,0:11:43.96,Base,,0,0,0,,Day {\c&H50CDFF&}twenty-four.{\r}
+Dialogue: 0,0:11:45.01,0:11:46.18,Base,,0,0,0,,The {\c&H50CDFF&}warehouse{\r} crew gets down
+Dialogue: 0,0:11:46.18,0:11:47.20,Base,,0,0,0,,a back {\c&H50CDFF&}stairway{\r} into the
+Dialogue: 0,0:11:47.20,0:11:47.65,Base,,0,0,0,,{\c&H50CDFF&}cellar.{\r}
+Dialogue: 0,0:11:47.93,0:11:49.05,Base,,0,0,0,,But the storm has {\c&H50CDFF&}pushed{\r}
+Dialogue: 0,0:11:49.05,0:11:50.08,Base,,0,0,0,,the tide {\c&H50CDFF&}above{\r} the door
+Dialogue: 0,0:11:50.08,0:11:50.78,Base,,0,0,0,,on your {\c&H50CDFF&}side.{\r}
+Dialogue: 0,0:11:51.69,0:11:52.71,Base,,0,0,0,,The {\c&H50CDFF&}pressure{\r} on the outer
+Dialogue: 0,0:11:52.71,0:11:53.78,Base,,0,0,0,,{\c&H50CDFF&}hatch{\r} pins it shut.
+Dialogue: 0,0:11:54.19,0:11:55.34,Base,,0,0,0,,The next tide low {\c&H50CDFF&}enough{\r}
+Dialogue: 0,0:11:55.34,0:11:56.43,Base,,0,0,0,,to {\c&H50CDFF&}expose{\r} it comes in
+Dialogue: 0,0:11:56.43,0:11:57.57,Base,,0,0,0,,{\c&H50CDFF&}thirty-six{\r} days.
+Dialogue: 0,0:11:58.89,0:11:59.90,Base,,0,0,0,,June has {\c&H50CDFF&}food.{\r}
+Dialogue: 0,0:11:59.90,0:12:00.89,Base,,0,0,0,,Her {\c&H50CDFF&}brother{\r} has the lamps
+Dialogue: 0,0:12:00.89,0:12:01.33,Base,,0,0,0,,you {\c&H50CDFF&}sent.{\r}
+Dialogue: 0,0:12:01.60,0:12:02.41,Base,,0,0,0,,{\c&H50CDFF&}They{\r} can wait in the
+Dialogue: 0,0:12:02.41,0:12:03.04,Base,,0,0,0,,dry {\c&H50CDFF&}tunnel.{\r}
+Dialogue: 0,0:12:03.58,0:12:04.97,Base,,0,0,0,,{\c&H50CDFF&}There's{\r} just one thing.
+Dialogue: 0,0:12:05.80,0:12:06.98,Base,,0,0,0,,When they went {\c&H50CDFF&}downstairs,{\r}
+Dialogue: 0,0:12:07.36,0:12:08.34,Base,,0,0,0,,{\c&H50CDFF&}somebody{\r} followed them.
+Dialogue: 0,0:12:11.46,0:12:12.20,Base,,0,0,0,,{\c&H50CDFF&}It's{\r} the man from the
+Dialogue: 0,0:12:12.20,0:12:12.89,Base,,0,0,0,,{\c&H50CDFF&}loading{\r} bay.
+Dialogue: 0,0:12:13.42,0:12:14.38,Base,,0,0,0,,He's on the {\c&H50CDFF&}cellar{\r} side
+Dialogue: 0,0:12:14.38,0:12:15.11,Base,,0,0,0,,of the fire {\c&H50CDFF&}door.{\r}
+Dialogue: 0,0:12:15.50,0:12:16.50,Base,,0,0,0,,You can hear him {\c&H50CDFF&}hitting{\r}
+Dialogue: 0,0:12:16.50,0:12:17.53,Base,,0,0,0,,it {\c&H50CDFF&}through{\r} June's radio.
+Dialogue: 0,0:12:18.63,0:12:20.01,Base,,0,0,0,,One knock every few {\c&H50CDFF&}seconds.{\r}
+Dialogue: 0,0:12:20.52,0:12:21.62,Base,,0,0,0,,Then two sets of {\c&H50CDFF&}knocks.{\r}
+Dialogue: 0,0:12:21.62,0:12:22.95,Base,,0,0,0,,{\c&H50CDFF&}Then{\r} so many that June
+Dialogue: 0,0:12:22.95,0:12:23.73,Base,,0,0,0,,has to get {\c&H50CDFF&}right{\r} up
+Dialogue: 0,0:12:23.73,0:12:24.63,Base,,0,0,0,,against the {\c&H50CDFF&}microphone.{\r}
+Dialogue: 0,0:12:26.06,0:12:27.60,Base,,0,0,0,,Her brother leads {\c&H50CDFF&}everyone{\r} deeper
+Dialogue: 0,0:12:27.60,0:12:28.22,Base,,0,0,0,,into the {\c&H50CDFF&}tunnel.{\r}
+Dialogue: 0,0:12:28.68,0:12:30.36,Base,,0,0,0,,There are six steel {\c&H50CDFF&}partitions{\r}
+Dialogue: 0,0:12:30.36,0:12:30.96,Base,,0,0,0,,{\c&H50CDFF&}along{\r} the way.
+Dialogue: 0,0:12:30.96,0:12:32.34,Base,,0,0,0,,They close each one {\c&H50CDFF&}behind{\r}
+Dialogue: 0,0:12:32.34,0:12:32.54,Base,,0,0,0,,{\c&H50CDFF&}them.{\r}
+Dialogue: 0,0:12:33.80,0:12:35.16,Base,,0,0,0,,At the third {\c&H50CDFF&}partition{\r} the
+Dialogue: 0,0:12:35.16,0:12:36.07,Base,,0,0,0,,{\c&H50CDFF&}radio{\r} cuts out.
+Dialogue: 0,0:12:36.66,0:12:37.55,Base,,0,0,0,,{\c&H50CDFF&}That's{\r} the last time you
+Dialogue: 0,0:12:37.55,0:12:38.56,Base,,0,0,0,,hear {\c&H50CDFF&}June's{\r} voice for a
+Dialogue: 0,0:12:38.56,0:12:38.95,Base,,0,0,0,,{\c&H50CDFF&}month.{\r}
+Dialogue: 0,0:12:40.81,0:12:41.42,Base,,0,0,0,,Day {\c&H50CDFF&}thirty.{\r}
+Dialogue: 0,0:12:42.00,0:12:43.36,Base,,0,0,0,,Kit starts {\c&H50CDFF&}leaving{\r} his shoes
+Dialogue: 0,0:12:43.36,0:12:43.89,Base,,0,0,0,,at {\c&H50CDFF&}the{\r} top of the
+Dialogue: 0,0:12:43.89,0:12:44.44,Base,,0,0,0,,{\c&H50CDFF&}stairs.{\r}
+Dialogue: 0,0:12:44.85,0:12:45.47,Base,,0,0,0,,He says he {\c&H50CDFF&}wants{\r} to
+Dialogue: 0,0:12:45.47,0:12:45.97,Base,,0,0,0,,be {\c&H50CDFF&}ready.{\r}
+Dialogue: 0,0:12:47.42,0:12:48.24,Base,,0,0,0,,Day {\c&H50CDFF&}thirty-eight.{\r}
+Dialogue: 0,0:12:48.72,0:12:49.63,Base,,0,0,0,,The wind {\c&H50CDFF&}changes.{\r}
+Dialogue: 0,0:12:50.00,0:12:51.01,Base,,0,0,0,,All the {\c&H50CDFF&}floating{\r} wreckage in
+Dialogue: 0,0:12:51.01,0:12:52.30,Base,,0,0,0,,the harbor piles up {\c&H50CDFF&}against{\r}
+Dialogue: 0,0:12:52.30,0:12:52.92,Base,,0,0,0,,your sea {\c&H50CDFF&}gate.{\r}
+Dialogue: 0,0:12:54.07,0:12:55.12,Base,,0,0,0,,That {\c&H50CDFF&}includes{\r} the little white
+Dialogue: 0,0:12:55.12,0:12:55.73,Base,,0,0,0,,{\c&H50CDFF&}fishing{\r} boat.
+Dialogue: 0,0:12:56.37,0:12:57.57,Base,,0,0,0,,The cabin window is {\c&H50CDFF&}broken.{\r}
+Dialogue: 0,0:12:58.25,0:12:58.93,Base,,0,0,0,,The man who {\c&H50CDFF&}used{\r} to
+Dialogue: 0,0:12:58.93,0:13:00.02,Base,,0,0,0,,be {\c&H50CDFF&}inside{\r} it is gone.
+Dialogue: 0,0:13:01.35,0:13:01.93,Base,,0,0,0,,You {\c&H50CDFF&}find{\r} him on the
+Dialogue: 0,0:13:01.93,0:13:03.14,Base,,0,0,0,,service ladder that {\c&H50CDFF&}evening.{\r}
+Dialogue: 0,0:13:03.71,0:13:04.74,Base,,0,0,0,,His {\c&H50CDFF&}jacket{\r} is caught on
+Dialogue: 0,0:13:04.74,0:13:05.14,Base,,0,0,0,,a {\c&H50CDFF&}rung.{\r}
+Dialogue: 0,0:13:05.55,0:13:06.60,Base,,0,0,0,,His feet are still {\c&H50CDFF&}trying{\r}
+Dialogue: 0,0:13:06.60,0:13:07.12,Base,,0,0,0,,to {\c&H50CDFF&}walk.{\r}
+Dialogue: 0,0:13:08.53,0:13:09.41,Base,,0,0,0,,You fold the {\c&H50CDFF&}ladder{\r} up
+Dialogue: 0,0:13:09.41,0:13:10.07,Base,,0,0,0,,from the {\c&H50CDFF&}deck.{\r}
+Dialogue: 0,0:13:10.07,0:13:11.34,Base,,0,0,0,,The {\c&H50CDFF&}jacket{\r} tears.
+Dialogue: 0,0:13:11.78,0:13:13.11,Base,,0,0,0,,He {\c&H50CDFF&}drops{\r} into the tide
+Dialogue: 0,0:13:13.11,0:13:14.69,Base,,0,0,0,,and {\c&H50CDFF&}disappears{\r} under the walkway.
+Dialogue: 0,0:13:16.20,0:13:17.31,Base,,0,0,0,,That's when you realize {\c&H50CDFF&}something.{\r}
+Dialogue: 0,0:13:18.06,0:13:19.41,Base,,0,0,0,,Every dead {\c&H50CDFF&}person{\r} who walked
+Dialogue: 0,0:13:19.41,0:13:20.77,Base,,0,0,0,,off that pier is {\c&H50CDFF&}still{\r}
+Dialogue: 0,0:13:20.77,0:13:21.32,Base,,0,0,0,,down {\c&H50CDFF&}there.{\r}
+Dialogue: 0,0:13:22.43,0:13:23.48,Base,,0,0,0,,For weeks the {\c&H50CDFF&}current{\r} has
+Dialogue: 0,0:13:23.48,0:13:24.61,Base,,0,0,0,,been {\c&H50CDFF&}sweeping{\r} them against the
+Dialogue: 0,0:13:24.61,0:13:25.22,Base,,0,0,0,,lock {\c&H50CDFF&}wall.{\r}
+Dialogue: 0,0:13:26.09,0:13:27.09,Base,,0,0,0,,In two days the {\c&H50CDFF&}water{\r}
+Dialogue: 0,0:13:27.09,0:13:28.33,Base,,0,0,0,,drops low enough to {\c&H50CDFF&}uncover{\r}
+Dialogue: 0,0:13:28.33,0:13:29.17,Base,,0,0,0,,the first {\c&H50CDFF&}steps.{\r}
+Dialogue: 0,0:13:30.40,0:13:32.00,Base,,0,0,0,,On day sixty it'll {\c&H50CDFF&}uncover{\r}
+Dialogue: 0,0:13:32.00,0:13:32.56,Base,,0,0,0,,the {\c&H50CDFF&}door.{\r}
+Dialogue: 0,0:13:33.20,0:13:34.44,Base,,0,0,0,,And {\c&H50CDFF&}everything{\r} standing in front
+Dialogue: 0,0:13:34.44,0:13:34.67,Base,,0,0,0,,of {\c&H50CDFF&}it.{\r}
+Dialogue: 0,0:13:36.45,0:13:37.26,Base,,0,0,0,,Day {\c&H50CDFF&}fifty-nine.{\r}
+Dialogue: 0,0:13:38.24,0:13:39.43,Base,,0,0,0,,You spend the {\c&H50CDFF&}afternoon{\r} watching
+Dialogue: 0,0:13:39.43,0:13:40.23,Base,,0,0,0,,the {\c&H50CDFF&}water{\r} fall.
+Dialogue: 0,0:13:40.93,0:13:41.58,Base,,0,0,0,,At {\c&H50CDFF&}sunset,{\r}
+Dialogue: 0,0:13:41.86,0:13:42.86,Base,,0,0,0,,the first head {\c&H50CDFF&}breaks{\r} the
+Dialogue: 0,0:13:42.86,0:13:43.42,Base,,0,0,0,,{\c&H50CDFF&}surface.{\r}
+Dialogue: 0,0:13:44.55,0:13:45.17,Base,,0,0,0,,Then {\c&H50CDFF&}another.{\r}
+Dialogue: 0,0:13:45.88,0:13:47.55,Base,,0,0,0,,By midnight you count {\c&H50CDFF&}eighty-three.{\r}
+Dialogue: 0,0:13:48.02,0:13:49.29,Base,,0,0,0,,A solid crowd {\c&H50CDFF&}between{\r} you
+Dialogue: 0,0:13:49.29,0:13:49.88,Base,,0,0,0,,and the {\c&H50CDFF&}hatch.{\r}
+Dialogue: 0,0:13:51.25,0:13:52.12,Base,,0,0,0,,The {\c&H50CDFF&}electric{\r} alarm on the
+Dialogue: 0,0:13:52.12,0:13:53.23,Base,,0,0,0,,stairs keeps {\c&H50CDFF&}shorting{\r} in the
+Dialogue: 0,0:13:53.23,0:13:53.68,Base,,0,0,0,,{\c&H50CDFF&}spray.{\r}
+Dialogue: 0,0:13:54.23,0:13:54.80,Base,,0,0,0,,You cut the {\c&H50CDFF&}wire.{\r}
+Dialogue: 0,0:13:54.80,0:13:56.53,Base,,0,0,0,,At two in the {\c&H50CDFF&}morning{\r}
+Dialogue: 0,0:13:56.87,0:13:57.63,Base,,0,0,0,,you fall {\c&H50CDFF&}asleep{\r} in the
+Dialogue: 0,0:13:57.63,0:13:57.98,Base,,0,0,0,,{\c&H50CDFF&}chair.{\r}
+Dialogue: 0,0:13:59.44,0:14:00.94,Base,,0,0,0,,One hour {\c&H50CDFF&}later{\r} the bell
+Dialogue: 0,0:14:00.94,0:14:01.35,Base,,0,0,0,,{\c&H50CDFF&}rings.{\r}
+Dialogue: 0,0:14:02.11,0:14:02.55,Base,,0,0,0,,{\c&H50CDFF&}Twice.{\r}
+Dialogue: 0,0:14:03.35,0:14:04.11,Base,,0,0,0,,Then three {\c&H50CDFF&}times.{\r}
+Dialogue: 0,0:14:04.83,0:14:05.88,Base,,0,0,0,,Just like June's {\c&H50CDFF&}brother{\r} said
+Dialogue: 0,0:14:05.88,0:14:06.23,Base,,0,0,0,,it {\c&H50CDFF&}would.{\r}
+Dialogue: 0,0:14:07.59,0:14:08.07,Base,,0,0,0,,This {\c&H50CDFF&}time,{\r}
+Dialogue: 0,0:14:08.62,0:14:09.46,Base,,0,0,0,,you know who's {\c&H50CDFF&}pulling{\r} the
+Dialogue: 0,0:14:09.46,0:14:09.89,Base,,0,0,0,,{\c&H50CDFF&}handle.{\r}
+Dialogue: 0,0:14:13.00,0:14:13.86,Base,,0,0,0,,Day {\c&H50CDFF&}sixty.{\r}
+Dialogue: 0,0:14:14.47,0:14:15.31,Base,,0,0,0,,Three in the {\c&H50CDFF&}morning.{\r}
+Dialogue: 0,0:14:16.08,0:14:17.65,Base,,0,0,0,,The tide is still {\c&H50CDFF&}dropping.{\r}
+Dialogue: 0,0:14:18.27,0:14:19.83,Base,,0,0,0,,In forty {\c&H50CDFF&}minutes{\r} the hatch
+Dialogue: 0,0:14:19.83,0:14:20.81,Base,,0,0,0,,will clear the {\c&H50CDFF&}water.{\r}
+Dialogue: 0,0:14:22.43,0:14:23.70,Base,,0,0,0,,{\c&H50CDFF&}Eighty-three{\r} dead people on the
+Dialogue: 0,0:14:23.70,0:14:24.16,Base,,0,0,0,,{\c&H50CDFF&}landing.{\r}
+Dialogue: 0,0:14:24.75,0:14:26.41,Base,,0,0,0,,Another {\c&H50CDFF&}thousand{\r} on the pier.
+Dialogue: 0,0:14:27.09,0:14:28.17,Base,,0,0,0,,And {\c&H50CDFF&}twelve{\r} people behind a
+Dialogue: 0,0:14:28.17,0:14:30.15,Base,,0,0,0,,steel door {\c&H50CDFF&}waiting{\r} for you
+Dialogue: 0,0:14:30.15,0:14:30.64,Base,,0,0,0,,to {\c&H50CDFF&}open{\r} it.
+Dialogue: 0,0:14:32.49,0:14:33.76,Base,,0,0,0,,Nell {\c&H50CDFF&}picks{\r} up the brass
+Dialogue: 0,0:14:33.76,0:14:34.75,Base,,0,0,0,,bell June {\c&H50CDFF&}sent.{\r}
+Dialogue: 0,0:14:35.45,0:14:36.36,Base,,0,0,0,,She {\c&H50CDFF&}walks{\r} to the far
+Dialogue: 0,0:14:36.36,0:14:36.98,Base,,0,0,0,,end of the {\c&H50CDFF&}deck,{\r}
+Dialogue: 0,0:14:37.41,0:14:38.46,Base,,0,0,0,,holds it over the {\c&H50CDFF&}railing,{\r}
+Dialogue: 0,0:14:38.46,0:14:40.09,Base,,0,0,0,,and {\c&H50CDFF&}gives{\r} it one good
+Dialogue: 0,0:14:40.09,0:14:40.83,Base,,0,0,0,,{\c&H50CDFF&}swing.{\r}
+Dialogue: 0,0:14:42.46,0:14:43.58,Base,,0,0,0,,The {\c&H50CDFF&}heads{\r} below you turn.
+Dialogue: 0,0:14:43.58,0:14:45.68,Base,,0,0,0,,A few take a {\c&H50CDFF&}step.{\r}
+Dialogue: 0,0:14:46.37,0:14:47.76,Base,,0,0,0,,Then the {\c&H50CDFF&}tunnel{\r} bell rings
+Dialogue: 0,0:14:47.76,0:14:48.26,Base,,0,0,0,,{\c&H50CDFF&}again.{\r}
+Dialogue: 0,0:14:49.10,0:14:50.21,Base,,0,0,0,,They turn {\c&H50CDFF&}straight{\r} back.
+Dialogue: 0,0:14:51.79,0:14:53.24,Base,,0,0,0,,You need the {\c&H50CDFF&}sound{\r} to
+Dialogue: 0,0:14:53.24,0:14:53.71,Base,,0,0,0,,{\c&H50CDFF&}move.{\r}
+Dialogue: 0,0:14:54.97,0:14:55.83,Base,,0,0,0,,Kit {\c&H50CDFF&}looks{\r} at the empty
+Dialogue: 0,0:14:55.83,0:14:57.33,Base,,0,0,0,,{\c&H50CDFF&}trolley{\r} wheel above the cabin.
+Dialogue: 0,0:14:57.99,0:14:58.51,Base,,0,0,0,,Then he {\c&H50CDFF&}looks{\r} at the
+Dialogue: 0,0:14:58.51,0:14:59.15,Base,,0,0,0,,{\c&H50CDFF&}fishing{\r} boat.
+Dialogue: 0,0:15:00.64,0:15:01.71,Base,,0,0,0,,You {\c&H50CDFF&}still{\r} have the boat.
+Dialogue: 0,0:15:02.40,0:15:03.24,Base,,0,0,0,,You {\c&H50CDFF&}still{\r} have the mail
+Dialogue: 0,0:15:03.24,0:15:03.58,Base,,0,0,0,,{\c&H50CDFF&}line.{\r}
+Dialogue: 0,0:15:04.23,0:15:04.98,Base,,0,0,0,,And for the {\c&H50CDFF&}first{\r} time
+Dialogue: 0,0:15:04.98,0:15:06.07,Base,,0,0,0,,in two {\c&H50CDFF&}months{\r} the river
+Dialogue: 0,0:15:06.07,0:15:07.42,Base,,0,0,0,,is {\c&H50CDFF&}running{\r} hard out to
+Dialogue: 0,0:15:07.42,0:15:07.81,Base,,0,0,0,,{\c&H50CDFF&}sea.{\r}
+Dialogue: 0,0:15:09.80,0:15:10.92,Base,,0,0,0,,Nell {\c&H50CDFF&}hangs{\r} the spare bell
+Dialogue: 0,0:15:10.92,0:15:11.68,Base,,0,0,0,,from the {\c&H50CDFF&}mast.{\r}
+Dialogue: 0,0:15:12.01,0:15:13.20,Base,,0,0,0,,Kit ties the {\c&H50CDFF&}clapper{\r} to
+Dialogue: 0,0:15:13.20,0:15:14.28,Base,,0,0,0,,the loose {\c&H50CDFF&}window{\r} frame.
+Dialogue: 0,0:15:14.88,0:15:15.99,Base,,0,0,0,,Every time the boat {\c&H50CDFF&}rolls,{\r}
+Dialogue: 0,0:15:15.99,0:15:17.09,Base,,0,0,0,,the frame {\c&H50CDFF&}swings.{\r}
+Dialogue: 0,0:15:18.40,0:15:19.71,Base,,0,0,0,,The first ring {\c&H50CDFF&}brings{\r} six
+Dialogue: 0,0:15:19.71,0:15:20.83,Base,,0,0,0,,of them off the {\c&H50CDFF&}stairs.{\r}
+Dialogue: 0,0:15:21.47,0:15:22.87,Base,,0,0,0,,The next brings {\c&H50CDFF&}twenty.{\r}
+Dialogue: 0,0:15:24.41,0:15:25.27,Base,,0,0,0,,You let the {\c&H50CDFF&}line{\r} run
+Dialogue: 0,0:15:25.27,0:15:26.06,Base,,0,0,0,,{\c&H50CDFF&}through{\r} your hands.
+Dialogue: 0,0:15:26.48,0:15:27.78,Base,,0,0,0,,The {\c&H50CDFF&}fishing{\r} boat drifts along
+Dialogue: 0,0:15:27.78,0:15:28.82,Base,,0,0,0,,the {\c&H50CDFF&}outside{\r} of the wall.
+Dialogue: 0,0:15:29.64,0:15:30.41,Base,,0,0,0,,{\c&H50CDFF&}Thirty{\r} yards.
+Dialogue: 0,0:15:30.78,0:15:31.35,Base,,0,0,0,,{\c&H50CDFF&}Sixty.{\r}
+Dialogue: 0,0:15:31.84,0:15:32.30,Base,,0,0,0,,{\c&H50CDFF&}Ninety.{\r}
+Dialogue: 0,0:15:33.51,0:15:34.79,Base,,0,0,0,,The crowd {\c&H50CDFF&}follows{\r} the sound
+Dialogue: 0,0:15:34.79,0:15:36.30,Base,,0,0,0,,right down the {\c&H50CDFF&}sloping{\r} ramp.
+Dialogue: 0,0:15:37.00,0:15:38.32,Base,,0,0,0,,The last few {\c&H50CDFF&}vanish{\r} under
+Dialogue: 0,0:15:38.32,0:15:38.87,Base,,0,0,0,,the {\c&H50CDFF&}water,{\r}
+Dialogue: 0,0:15:39.16,0:15:40.43,Base,,0,0,0,,still {\c&H50CDFF&}reaching{\r} for that little
+Dialogue: 0,0:15:40.43,0:15:41.03,Base,,0,0,0,,{\c&H50CDFF&}white{\r} boat.
+Dialogue: 0,0:15:42.70,0:15:44.06,Base,,0,0,0,,The gauge {\c&H50CDFF&}touches{\r} zero.
+Dialogue: 0,0:15:44.80,0:15:45.56,Base,,0,0,0,,{\c&H50CDFF&}Nell's{\r} hand is on the
+Dialogue: 0,0:15:45.56,0:15:45.94,Base,,0,0,0,,{\c&H50CDFF&}wheel.{\r}
+Dialogue: 0,0:15:46.73,0:15:47.94,Base,,0,0,0,,This time {\c&H50CDFF&}nobody{\r} tells her
+Dialogue: 0,0:15:47.94,0:15:48.35,Base,,0,0,0,,to {\c&H50CDFF&}wait.{\r}
+Dialogue: 0,0:15:49.65,0:15:50.57,Base,,0,0,0,,The hatch {\c&H50CDFF&}opens.{\r}
+Dialogue: 0,0:15:51.36,0:15:52.71,Base,,0,0,0,,A work lamp shines {\c&H50CDFF&}straight{\r}
+Dialogue: 0,0:15:52.71,0:15:53.40,Base,,0,0,0,,into your {\c&H50CDFF&}eyes.{\r}
+Dialogue: 0,0:15:54.03,0:15:54.71,Base,,0,0,0,,A man {\c&H50CDFF&}with{\r} a gray
+Dialogue: 0,0:15:54.71,0:15:56.19,Base,,0,0,0,,beard steps {\c&H50CDFF&}through{\r} and pulls
+Dialogue: 0,0:15:56.19,0:15:57.20,Base,,0,0,0,,Nell into his {\c&H50CDFF&}arms.{\r}
+Dialogue: 0,0:15:58.33,0:15:59.40,Base,,0,0,0,,Kit is {\c&H50CDFF&}halfway{\r} down the
+Dialogue: 0,0:15:59.40,0:16:00.72,Base,,0,0,0,,{\c&H50CDFF&}stairs{\r} before his mother even
+Dialogue: 0,0:16:00.72,0:16:01.23,Base,,0,0,0,,{\c&H50CDFF&}sees{\r} him.
+Dialogue: 0,0:16:01.58,0:16:02.69,Base,,0,0,0,,He's {\c&H50CDFF&}wearing{\r} one shoe.
+Dialogue: 0,0:16:04.20,0:16:06.12,Base,,0,0,0,,At sunrise you count {\c&H50CDFF&}twenty-four{\r}
+Dialogue: 0,0:16:06.12,0:16:07.05,Base,,0,0,0,,{\c&H50CDFF&}people{\r} in the cabin.
+Dialogue: 0,0:16:07.75,0:16:08.57,Base,,0,0,0,,For the {\c&H50CDFF&}first{\r} time in
+Dialogue: 0,0:16:08.57,0:16:09.46,Base,,0,0,0,,{\c&H50CDFF&}sixty{\r} days,
+Dialogue: 0,0:16:09.95,0:16:10.67,Base,,0,0,0,,{\c&H50CDFF&}you're{\r} off duty.
+Dialogue: 0,0:16:12.01,0:16:13.17,Base,,0,0,0,,June puts a {\c&H50CDFF&}sandwich{\r} on
+Dialogue: 0,0:16:13.17,0:16:13.67,Base,,0,0,0,,the {\c&H50CDFF&}desk.{\r}
+Dialogue: 0,0:16:14.29,0:16:15.03,Base,,0,0,0,,You ask if {\c&H50CDFF&}she's{\r} got
+Dialogue: 0,0:16:15.03,0:16:15.53,Base,,0,0,0,,{\c&H50CDFF&}mustard.{\r}
+Dialogue: 0,0:16:16.11,0:16:16.75,Base,,0,0,0,,She {\c&H50CDFF&}laughs.{\r}
+Dialogue: 0,0:16:17.73,0:16:19.08,Base,,0,0,0,,Then the radio comes {\c&H50CDFF&}alive.{\r}
+Dialogue: 0,0:16:20.27,0:16:21.21,Base,,0,0,0,,It's the {\c&H50CDFF&}operator{\r} at the
+Dialogue: 0,0:16:21.21,0:16:21.97,Base,,0,0,0,,next {\c&H50CDFF&}lock,{\r}
+Dialogue: 0,0:16:21.97,0:16:23.28,Base,,0,0,0,,eight miles down the {\c&H50CDFF&}coast.{\r}
+Dialogue: 0,0:16:23.81,0:16:24.44,Base,,0,0,0,,He {\c&H50CDFF&}wants{\r} to know if
+Dialogue: 0,0:16:24.44,0:16:25.49,Base,,0,0,0,,you've lost a white {\c&H50CDFF&}fishing{\r}
+Dialogue: 0,0:16:25.49,0:16:25.80,Base,,0,0,0,,{\c&H50CDFF&}boat.{\r}
+Dialogue: 0,0:16:26.34,0:16:27.74,Base,,0,0,0,,You {\c&H50CDFF&}tell{\r} him yes.
+Dialogue: 0,0:16:28.42,0:16:29.34,Base,,0,0,0,,He asks if you {\c&H50CDFF&}could{\r}
+Dialogue: 0,0:16:29.34,0:16:30.36,Base,,0,0,0,,{\c&H50CDFF&}please{\r} come and get it.
+Dialogue: 0,0:16:31.72,0:16:32.41,Base,,0,0,0,,{\c&H50CDFF&}There's{\r} a pause.
+Dialogue: 0,0:16:33.06,0:16:33.64,Base,,0,0,0,,Then he {\c&H50CDFF&}says,{\r}
+Dialogue: 0,0:16:34.21,0:16:35.13,Base,,0,0,0,,it's been going {\c&H50CDFF&}around{\r} in
+Dialogue: 0,0:16:35.13,0:16:36.65,Base,,0,0,0,,circles for twenty {\c&H50CDFF&}minutes.{\r}
+Dialogue: 0,0:16:37.11,0:16:38.36,Base,,0,0,0,,And it's {\c&H50CDFF&}bringing{\r} half the
+Dialogue: 0,0:16:38.36,0:16:39.36,Base,,0,0,0,,{\c&H50CDFF&}city{\r} with it.

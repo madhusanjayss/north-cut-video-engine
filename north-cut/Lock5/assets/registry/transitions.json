@@ -1,0 +1,101 @@
+[
+  {
+    "id": "transition.cut",
+    "name": "cut",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.fade_in",
+    "name": "fade in",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.fade_out",
+    "name": "fade out",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.crossfade",
+    "name": "crossfade",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.wipe",
+    "name": "wipe",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.slide",
+    "name": "slide",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.iris",
+    "name": "iris",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.match_cut",
+    "name": "match cut",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  },
+  {
+    "id": "transition.flash",
+    "name": "flash",
+    "type": "transition",
+    "tags": [],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/index.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only"
+  }
+]

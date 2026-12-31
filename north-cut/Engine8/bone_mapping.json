@@ -1,0 +1,62 @@
+{
+  "Hips": [
+    "pelvis",
+    "Hips"
+  ],
+  "Head": [
+    "head",
+    "Head"
+  ],
+  "Spine": [
+    "spine_01",
+    "Spine"
+  ],
+  "UpperArm.L": [
+    "upperarm_l",
+    "LeftArm"
+  ],
+  "Forearm.L": [
+    "lowerarm_l",
+    "LeftForeArm"
+  ],
+  "Hand.L": [
+    "hand_l",
+    "LeftHand"
+  ],
+  "Thigh.L": [
+    "thigh_l",
+    "LeftUpLeg"
+  ],
+  "Shin.L": [
+    "calf_l",
+    "LeftLeg"
+  ],
+  "Foot.L": [
+    "foot_l",
+    "LeftFoot"
+  ],
+  "UpperArm.R": [
+    "upperarm_r",
+    "RightArm"
+  ],
+  "Forearm.R": [
+    "lowerarm_r",
+    "RightForeArm"
+  ],
+  "Hand.R": [
+    "hand_r",
+    "RightHand"
+  ],
+  "Thigh.R": [
+    "thigh_r",
+    "RightUpLeg"
+  ],
+  "Shin.R": [
+    "calf_r",
+    "RightLeg"
+  ],
+  "Foot.R": [
+    "foot_r",
+    "RightFoot"
+  ]
+}

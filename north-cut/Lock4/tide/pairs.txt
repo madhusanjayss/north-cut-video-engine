@@ -1,0 +1,7 @@
+file 'compare0.mp4'
+file 'compare1.mp4'
+file 'compare2.mp4'
+file 'compare3.mp4'
+file 'compare4.mp4'
+file 'compare5.mp4'
+file 'compare6.mp4'

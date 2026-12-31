@@ -1,0 +1,362 @@
+[
+  {
+    "id": "viseme.rest",
+    "name": "rest",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      11,
+      0
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.closed",
+    "name": "closed",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      13,
+      0
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.open",
+    "name": "open",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      9,
+      8
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.wide",
+    "name": "wide",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      16,
+      6
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.rounded",
+    "name": "rounded",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      6,
+      8
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.smiling",
+    "name": "smiling",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      15,
+      5
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.angry",
+    "name": "angry",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      14,
+      6
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.sad",
+    "name": "sad",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      10,
+      5
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.shout",
+    "name": "shout",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      16,
+      14
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.whisper",
+    "name": "whisper",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      6,
+      3
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.laugh",
+    "name": "laugh",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      15,
+      12
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.pause",
+    "name": "pause",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      0,
+      0
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.breath",
+    "name": "breath",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      5,
+      4
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.fv",
+    "name": "fv",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      12,
+      2
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.th",
+    "name": "th",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      10,
+      4
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.ee",
+    "name": "ee",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      15,
+      3
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.oo",
+    "name": "oo",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      4,
+      6
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.aa",
+    "name": "aa",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      12,
+      11
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.l",
+    "name": "l",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      8,
+      5
+    ],
+    "rig": "human.v1"
+  },
+  {
+    "id": "viseme.ch",
+    "name": "ch",
+    "type": "viseme",
+    "tags": [
+      "speech"
+    ],
+    "version": "1.0.0",
+    "status": "prototype",
+    "source": "assets/performance.js",
+    "origin": "Invasion City • proposed",
+    "license": "project use only",
+    "shape": [
+      7,
+      5
+    ],
+    "rig": "human.v1"
+  }
+]

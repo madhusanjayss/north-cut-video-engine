@@ -1,0 +1,4440 @@
+{
+  "definitions": {
+    "actor": {
+      "soleL": [
+        -20,
+        0
+      ],
+      "soleR": [
+        20,
+        0
+      ],
+      "toeL": [
+        -1,
+        -4
+      ],
+      "toeR": [
+        39,
+        -4
+      ],
+      "elbowL": [
+        -50,
+        -128
+      ],
+      "elbowR": [
+        50,
+        -128
+      ],
+      "palmL": [
+        -47,
+        -94
+      ],
+      "palmR": [
+        47,
+        -94
+      ],
+      "eyes": [
+        0,
+        -212
+      ],
+      "snag": [
+        -22,
+        -174
+      ]
+    },
+    "bridge": {
+      "ledgeL": [
+        614,
+        279
+      ],
+      "ledgeR": [
+        652,
+        279
+      ],
+      "bumperL": [
+        580,
+        323
+      ],
+      "bumperR": [
+        616,
+        314
+      ],
+      "hinge": [
+        428,
+        107
+      ]
+    },
+    "rescue": {
+      "eye": [
+        0,
+        -47
+      ],
+      "rimL": [
+        -42,
+        -22
+      ],
+      "rimR": [
+        -14,
+        -22
+      ]
+    },
+    "toolbox": {
+      "handle": [
+        0,
+        -41
+      ]
+    },
+    "lamp": {
+      "handle": [
+        0,
+        -44
+      ]
+    },
+    "cup": {
+      "handle": [
+        -18,
+        0
+      ]
+    },
+    "booth": {
+      "switch": [
+        614,
+        154
+      ],
+      "mic": [
+        414,
+        256
+      ]
+    },
+    "brake": {
+      "key": [
+        0,
+        0
+      ],
+      "pawl": [
+        33,
+        13
+      ]
+    },
+    "boat": {
+      "bow": [
+        231,
+        -84
+      ],
+      "mast": [
+        36,
+        -269
+      ],
+      "hinge": [
+        -66,
+        -137
+      ],
+      "guide": [
+        186,
+        -65
+      ],
+      "hornL": [
+        155,
+        -67
+      ],
+      "hornR": [
+        178,
+        -67
+      ]
+    },
+    "bell": {
+      "clapper": [
+        0,
+        35
+      ],
+      "hanger": [
+        0,
+        -39
+      ]
+    },
+    "wheel": {
+      "spoke": [
+        -41,
+        0
+      ]
+    },
+    "ladder": {
+      "rung0": [
+        0,
+        0
+      ],
+      "rung1": [
+        0,
+        30
+      ],
+      "rung2": [
+        0,
+        60
+      ],
+      "rung3": [
+        0,
+        90
+      ],
+      "rung4": [
+        0,
+        120
+      ],
+      "rung5": [
+        0,
+        150
+      ],
+      "rung6": [
+        0,
+        180
+      ],
+      "rung7": [
+        0,
+        210
+      ],
+      "rung8": [
+        0,
+        240
+      ],
+      "rung9": [
+        0,
+        270
+      ],
+      "rung10": [
+        0,
+        300
+      ],
+      "rung11": [
+        0,
+        330
+      ]
+    },
+    "stairs": {
+      "tread0": [
+        180,
+        202
+      ],
+      "tread1": [
+        231,
+        229
+      ],
+      "tread2": [
+        282,
+        256
+      ],
+      "tread3": [
+        333,
+        283
+      ],
+      "tread4": [
+        384,
+        310
+      ],
+      "tread5": [
+        435,
+        337
+      ],
+      "tread6": [
+        486,
+        364
+      ],
+      "tread7": [
+        537,
+        391
+      ],
+      "tread8": [
+        588,
+        418
+      ]
+    }
+  },
+  "assets": [
+    {
+      "id": "cast.lock_keeper.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.lock_keeper.three.png"
+    },
+    {
+      "id": "cast.lock_keeper.profile",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.lock_keeper.profile.png"
+    },
+    {
+      "id": "cast.lock_keeper.front",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.lock_keeper.front.png"
+    },
+    {
+      "id": "cast.lock_keeper.away",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.lock_keeper.away.png"
+    },
+    {
+      "id": "cast.lock_keeper.back",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.lock_keeper.back.png"
+    },
+    {
+      "id": "cast.nell.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.nell.three.png"
+    },
+    {
+      "id": "cast.nell.profile",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.nell.profile.png"
+    },
+    {
+      "id": "cast.nell.front",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.nell.front.png"
+    },
+    {
+      "id": "cast.nell.away",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.nell.away.png"
+    },
+    {
+      "id": "cast.nell.back",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.nell.back.png"
+    },
+    {
+      "id": "cast.kit.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.kit.three.png"
+    },
+    {
+      "id": "cast.kit.profile",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.kit.profile.png"
+    },
+    {
+      "id": "cast.kit.front",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.kit.front.png"
+    },
+    {
+      "id": "cast.kit.away",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.kit.away.png"
+    },
+    {
+      "id": "cast.kit.back",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.kit.back.png"
+    },
+    {
+      "id": "cast.Mira.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Mira.three.png"
+    },
+    {
+      "id": "cast.Sol.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Sol.three.png"
+    },
+    {
+      "id": "cast.Leo.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Leo.three.png"
+    },
+    {
+      "id": "cast.Rae.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Rae.three.png"
+    },
+    {
+      "id": "cast.Cal.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Cal.three.png"
+    },
+    {
+      "id": "cast.Bev.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Bev.three.png"
+    },
+    {
+      "id": "cast.Tom.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Tom.three.png"
+    },
+    {
+      "id": "cast.Gwen.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Gwen.three.png"
+    },
+    {
+      "id": "cast.Ash.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Ash.three.png"
+    },
+    {
+      "id": "cast.june.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.june.three.png"
+    },
+    {
+      "id": "cast.june.profile",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.june.profile.png"
+    },
+    {
+      "id": "cast.june.front",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.june.front.png"
+    },
+    {
+      "id": "cast.june.away",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.june.away.png"
+    },
+    {
+      "id": "cast.june.back",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.june.back.png"
+    },
+    {
+      "id": "cast.surveyor.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.surveyor.three.png"
+    },
+    {
+      "id": "cast.surveyor.profile",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.surveyor.profile.png"
+    },
+    {
+      "id": "cast.surveyor.front",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.surveyor.front.png"
+    },
+    {
+      "id": "cast.surveyor.away",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.surveyor.away.png"
+    },
+    {
+      "id": "cast.surveyor.back",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.surveyor.back.png"
+    },
+    {
+      "id": "cast.Jean.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Jean.three.png"
+    },
+    {
+      "id": "cast.Gil.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Gil.three.png"
+    },
+    {
+      "id": "cast.Ned.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Ned.three.png"
+    },
+    {
+      "id": "cast.Pat.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Pat.three.png"
+    },
+    {
+      "id": "cast.Lex.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Lex.three.png"
+    },
+    {
+      "id": "cast.Lou.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Lou.three.png"
+    },
+    {
+      "id": "cast.Em.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Em.three.png"
+    },
+    {
+      "id": "cast.Hal.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Hal.three.png"
+    },
+    {
+      "id": "cast.Vic.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Vic.three.png"
+    },
+    {
+      "id": "cast.Joy.three",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        270
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "NC137",
+      "status": "present / inspect view",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/cast.Joy.three.png"
+    },
+    {
+      "id": "face.listening",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.listening.png"
+    },
+    {
+      "id": "face.focused",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.focused.png"
+    },
+    {
+      "id": "face.annoyed",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.annoyed.png"
+    },
+    {
+      "id": "face.worried",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.worried.png"
+    },
+    {
+      "id": "face.shocked",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.shocked.png"
+    },
+    {
+      "id": "face.relieved",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.relieved.png"
+    },
+    {
+      "id": "face.happy",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.happy.png"
+    },
+    {
+      "id": "face.sad",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.sad.png"
+    },
+    {
+      "id": "face.confused",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.confused.png"
+    },
+    {
+      "id": "face.amused",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.amused.png"
+    },
+    {
+      "id": "face.recognition",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.recognition.png"
+    },
+    {
+      "id": "face.determined",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.determined.png"
+    },
+    {
+      "id": "face.tired",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.tired.png"
+    },
+    {
+      "id": "face.closed",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        119,
+        713
+      ],
+      "anchors": {
+        "soleL": [
+          -20,
+          0
+        ],
+        "soleR": [
+          20,
+          0
+        ],
+        "toeL": [
+          -1,
+          -4
+        ],
+        "toeR": [
+          39,
+          -4
+        ],
+        "elbowL": [
+          -50,
+          -128
+        ],
+        "elbowR": [
+          50,
+          -128
+        ],
+        "palmL": [
+          -47,
+          -94
+        ],
+        "palmR": [
+          47,
+          -94
+        ],
+        "eyes": [
+          0,
+          -212
+        ],
+        "snag": [
+          -22,
+          -174
+        ]
+      },
+      "example": "expression preset",
+      "status": "variant",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/face.closed.png"
+    },
+    {
+      "id": "hand.open.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.open.L.png"
+    },
+    {
+      "id": "hand.open.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.open.R.png"
+    },
+    {
+      "id": "hand.point.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.point.L.png"
+    },
+    {
+      "id": "hand.point.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.point.R.png"
+    },
+    {
+      "id": "hand.pinch.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.pinch.L.png"
+    },
+    {
+      "id": "hand.pinch.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.pinch.R.png"
+    },
+    {
+      "id": "hand.pencil.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.pencil.L.png"
+    },
+    {
+      "id": "hand.pencil.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.pencil.R.png"
+    },
+    {
+      "id": "hand.tool.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.tool.L.png"
+    },
+    {
+      "id": "hand.tool.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.tool.R.png"
+    },
+    {
+      "id": "hand.handle.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.handle.L.png"
+    },
+    {
+      "id": "hand.handle.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.handle.R.png"
+    },
+    {
+      "id": "hand.ledge.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.ledge.L.png"
+    },
+    {
+      "id": "hand.ledge.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.ledge.R.png"
+    },
+    {
+      "id": "hand.rung.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.rung.L.png"
+    },
+    {
+      "id": "hand.rung.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.rung.R.png"
+    },
+    {
+      "id": "hand.rope.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.rope.L.png"
+    },
+    {
+      "id": "hand.rope.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.rope.R.png"
+    },
+    {
+      "id": "hand.wheel.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.wheel.L.png"
+    },
+    {
+      "id": "hand.wheel.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.wheel.R.png"
+    },
+    {
+      "id": "hand.slip.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.slip.L.png"
+    },
+    {
+      "id": "hand.slip.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.slip.R.png"
+    },
+    {
+      "id": "hand.embrace.L",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.embrace.L.png"
+    },
+    {
+      "id": "hand.embrace.R",
+      "version": 5,
+      "source": "cast.mjs",
+      "pivot": [
+        120,
+        122
+      ],
+      "anchors": {
+        "wrist": [
+          0,
+          0
+        ]
+      },
+      "example": "grasp family",
+      "status": "shared finger geometry",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/hand.embrace.R.png"
+    },
+    {
+      "id": "prop.tide_bell",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {
+        "clapper": [
+          0,
+          35
+        ],
+        "hanger": [
+          0,
+          -39
+        ]
+      },
+      "example": "NC126",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.tide_bell.png"
+    },
+    {
+      "id": "prop.tide_wheel",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {
+        "spoke": [
+          -41,
+          0
+        ]
+      },
+      "example": "NC134",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.tide_wheel.png"
+    },
+    {
+      "id": "prop.mail_trolley",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {
+        "eye": [
+          0,
+          -47
+        ],
+        "rimL": [
+          -42,
+          -22
+        ],
+        "rimR": [
+          -14,
+          -22
+        ]
+      },
+      "example": "NC043",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.mail_trolley.png"
+    },
+    {
+      "id": "prop.square_key",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {},
+      "example": "NC056",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.square_key.png"
+    },
+    {
+      "id": "prop.flood_meter",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {},
+      "example": "NC104",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.flood_meter.png"
+    },
+    {
+      "id": "prop.lock_radio",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {},
+      "example": "NC084",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.lock_radio.png"
+    },
+    {
+      "id": "prop.work_lamp",
+      "version": 5,
+      "source": "../assets/harbor.js",
+      "pivot": [
+        120,
+        150
+      ],
+      "anchors": {
+        "handle": [
+          0,
+          -44
+        ]
+      },
+      "example": "NC135",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/prop.work_lamp.png"
+    },
+    {
+      "id": "minnow.rescue",
+      "version": 5,
+      "source": "stage.mjs",
+      "pivot": [
+        340,
+        421
+      ],
+      "anchors": {
+        "bow": [
+          231,
+          -84
+        ],
+        "mast": [
+          36,
+          -269
+        ],
+        "hinge": [
+          -66,
+          -137
+        ],
+        "guide": [
+          186,
+          -65
+        ],
+        "hornL": [
+          155,
+          -67
+        ],
+        "hornR": [
+          178,
+          -67
+        ]
+      },
+      "example": "NC045",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/minnow.rescue.png"
+    },
+    {
+      "id": "minnow.broken",
+      "version": 5,
+      "source": "stage.mjs",
+      "pivot": [
+        340,
+        421
+      ],
+      "anchors": {
+        "bow": [
+          231,
+          -84
+        ],
+        "mast": [
+          36,
+          -269
+        ],
+        "hinge": [
+          -66,
+          -137
+        ],
+        "guide": [
+          186,
+          -65
+        ],
+        "hornL": [
+          155,
+          -67
+        ],
+        "hornR": [
+          178,
+          -67
+        ]
+      },
+      "example": "NC113",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/minnow.broken.png"
+    },
+    {
+      "id": "minnow.rigged",
+      "version": 5,
+      "source": "stage.mjs",
+      "pivot": [
+        340,
+        421
+      ],
+      "anchors": {
+        "bow": [
+          231,
+          -84
+        ],
+        "mast": [
+          36,
+          -269
+        ],
+        "hinge": [
+          -66,
+          -137
+        ],
+        "guide": [
+          186,
+          -65
+        ],
+        "hornL": [
+          155,
+          -67
+        ],
+        "hornR": [
+          178,
+          -67
+        ]
+      },
+      "example": "NC131",
+      "status": "present",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/minnow.rigged.png"
+    },
+    {
+      "id": "harbor.night",
+      "version": 5,
+      "source": "quay.mjs",
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "ledgeL": [
+          614,
+          279
+        ],
+        "ledgeR": [
+          652,
+          279
+        ],
+        "bumperL": [
+          580,
+          323
+        ],
+        "bumperR": [
+          616,
+          314
+        ],
+        "hinge": [
+          428,
+          107
+        ]
+      },
+      "example": "NC003",
+      "status": "illustrative ensemble",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/harbor.night.png"
+    },
+    {
+      "id": "harbor.storm",
+      "version": 5,
+      "source": "quay.mjs",
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "ledgeL": [
+          614,
+          279
+        ],
+        "ledgeR": [
+          652,
+          279
+        ],
+        "bumperL": [
+          580,
+          323
+        ],
+        "bumperR": [
+          616,
+          314
+        ],
+        "hinge": [
+          428,
+          107
+        ]
+      },
+      "example": "NC003",
+      "status": "illustrative ensemble",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/harbor.storm.png"
+    },
+    {
+      "id": "harbor.morning",
+      "version": 5,
+      "source": "quay.mjs",
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "ledgeL": [
+          614,
+          279
+        ],
+        "ledgeR": [
+          652,
+          279
+        ],
+        "bumperL": [
+          580,
+          323
+        ],
+        "bumperR": [
+          616,
+          314
+        ],
+        "hinge": [
+          428,
+          107
+        ]
+      },
+      "example": "NC003",
+      "status": "illustrative ensemble",
+      "units": "960x540 scene units, x right, y down, clockwise degrees",
+      "orientation": 0,
+      "mask": "SVG alpha",
+      "preview": "plates/harbor.morning.png"
+    }
+  ]
+}
